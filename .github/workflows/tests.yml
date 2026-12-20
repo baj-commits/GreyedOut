@@ -1,0 +1,36 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  lua-tests:
+    name: Lua tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install Lua 5.1 and luacheck
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y lua5.1 lua-check
+
+      - name: Compile Lua files
+        run: find GreyedOut tests -name '*.lua' -print0 | xargs -0 -n1 luac5.1 -p
+
+      - name: Luacheck
+        run: luacheck .
+
+      - name: Run unit tests
+        run: |
+          lua5.1 tests/test_calc.lua
+          lua5.1 tests/test_wow_load.lua
+
+      - name: Package addon zip
+        run: python3 tools/package.py

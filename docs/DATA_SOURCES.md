@@ -27,7 +27,7 @@ Legend: **Verified** means confirmed in a primary source (Blizzard post or the c
 | Addon compartment (`AddonCompartmentFrame:RegisterAddon`) exists in Forever | Verified | `Blizzard_Minimap/Camelot/AddonCompartment.*` |
 | Difficulty colours `QuestDifficultyColors.standard/difficult/impossible/trivial` | Verified | `Blizzard_FrameXMLBase/Constants.lua` |
 | The client colours a mob grey when `playerLevel - mobLevel > UnitQuestTrivialLevelRange("player")` | Verified | `Blizzard_FrameXMLUtil/Mainline/DifficultyUtil.lua` |
-| Every widget method the addon calls exists in the 1.60.1 widget API | Verified by test | `tests/widget_methods.lua` is generated from `Simple*APIDocumentation.lua`, and the mock harness fails on any other method |
+| Every widget method the addon calls exists in the 1.60.1 widget API | Verified by test | [`tests/widget_methods.lua`](../tests/widget_methods.lua) is generated from `Simple*APIDocumentation.lua`, and the mock harness fails on any other method |
 
 ## 2. The group XP rule
 

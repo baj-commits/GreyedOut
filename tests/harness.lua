@@ -50,16 +50,21 @@ function H.finish()
 	end
 end
 
--- Directory of the addon (tests/..), from this file's path.
+-- Repository root (tests/..), from this file's path.
 function H.root()
 	local source = debug.getinfo(1, "S").source:sub(2)
 	local dir = source:match("^(.*)[/\\]tests[/\\]") or "."
 	return dir
 end
 
+-- Addon folder that is copied into Interface/AddOns/.
+function H.addon()
+	return H.root() .. "/GreyedOut"
+end
+
 -- Load a file the way the WoW client does: chunk(addonName, ns).
 function H.load(ns, relative)
-	local path = H.root() .. "/" .. relative:gsub("\\", "/")
+	local path = H.addon() .. "/" .. relative:gsub("\\", "/")
 	local chunk, err = loadfile(path)
 	if not chunk then
 		error("cannot load " .. path .. ": " .. tostring(err))

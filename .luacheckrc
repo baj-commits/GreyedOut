@@ -2,7 +2,7 @@
 std = "lua51"
 max_line_length = 160
 codes = true
-exclude_files = { "tests/**", "tools/**" }
+exclude_files = { "tests/**", "tools/**", "docs/**" }
 ignore = {
 	"212/self", -- unused self in methods
 }
@@ -38,4 +38,4 @@ read_globals = {
 	"SendChatMessage",
 }
 
-files["Locales/"] = { max_line_length = false }
+files["GreyedOut/Locales/"] = { max_line_length = false }

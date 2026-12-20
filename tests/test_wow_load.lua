@@ -237,7 +237,7 @@ end
 ---------------------------------------------------------------------------
 local function TocFiles()
 	local files, interface = {}, nil
-	for line in io.lines(ROOT .. "/GreyedOut_Forever.toc") do
+	for line in io.lines(ROOT .. "/GreyedOut/GreyedOut_Forever.toc") do
 		local value = line:match("^##%s*Interface:%s*(.+)$")
 		if value then interface = value end
 		if not line:match("^#") and line:match("%S") then
@@ -258,7 +258,7 @@ local function LoadAddon(beforeFiles)
 	local ns = {}
 	local files = TocFiles()
 	for _, file in ipairs(files) do
-		local chunk = assert(loadfile(ROOT .. "/" .. file))
+		local chunk = assert(loadfile(ROOT .. "/GreyedOut/" .. file))
 		chunk("GreyedOut", ns)
 	end
 	eventFrames = {}
@@ -322,7 +322,7 @@ test("TOC targets Forever and lists every Lua file", function()
 	eq(interface, "16001, 16002", "interface")
 	eq(#files, 9, "file count")
 	for _, file in ipairs(files) do
-		truthy(io.open(ROOT .. "/" .. file), "exists: " .. file)
+		truthy(io.open(ROOT .. "/GreyedOut/" .. file), "exists: " .. file)
 	end
 end)
 

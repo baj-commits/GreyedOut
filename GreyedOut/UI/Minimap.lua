@@ -9,7 +9,6 @@ local Minimap_ = {}
 ns.Minimap = Minimap_
 
 local ICON = "Interface\\Icons\\INV_Misc_PocketWatch_01"
-ns.ICON = ICON
 
 local function OnClick(button)
 	if button == "RightButton" then

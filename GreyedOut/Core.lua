@@ -10,8 +10,6 @@ local Rules, Calc, Data = ns.Rules, ns.Calc, ns.Data
 local format, tostring, ipairs, pairs, type = string.format, tostring, ipairs, pairs, type
 local tinsert, tconcat = table.insert, table.concat
 
-ns.VERSION = "0.1.0"
-
 ---------------------------------------------------------------------------
 -- Saved variables (account-wide, never keyed by realm: Forever realm APIs
 -- return empty values and all characters share one mega-realm).

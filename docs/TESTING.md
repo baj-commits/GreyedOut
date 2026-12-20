@@ -4,7 +4,7 @@ The code is linted and unit-tested outside the game, but nobody has run it in th
 
 Before you start:
 
-- Install as described in README.md, log in and type `/console scriptErrors 1` so Lua errors pop up.
+- Install as described in [README.md](../README.md), log in and type `/console scriptErrors 1` so Lua errors pop up.
 - Set **Options → AddOns → Greyed Out → Group XP cut-off** to 12 (the default).
 
 ## 1. Solo

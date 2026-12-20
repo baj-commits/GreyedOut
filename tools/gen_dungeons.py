@@ -84,7 +84,7 @@ w('''-- Greyed Out - dungeon data for World of Warcraft: Forever (patch 1.60.1).
 -- How the estimated mob bands were made (no verified per-mob data was found):
 --   mobMin = max(1, min - 3);  mobMax = max, plus 2 when max is 60 (elite bosses).
 -- Change EstimateMobBand below and regenerate if better data appears.
--- See DATA_SOURCES.md for every source and what is verified.
+-- See docs/DATA_SOURCES.md for every source and what is verified.
 local _, ns = ...
 ns = ns or {}
 
@@ -280,5 +280,5 @@ end
 
 return Data
 ''')
-open(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "..", "Data", "Dungeons.lua"),"w").write("\n".join(out))
+open(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "..", "GreyedOut", "Data", "Dungeons.lua"),"w").write("\n".join(out))
 print("ok", len(D))

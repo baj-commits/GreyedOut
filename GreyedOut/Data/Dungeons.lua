@@ -21,7 +21,7 @@
 -- How the estimated mob bands were made (no verified per-mob data was found):
 --   mobMin = max(1, min - 3);  mobMax = max, plus 2 when max is 60 (elite bosses).
 -- Change EstimateMobBand below and regenerate if better data appears.
--- See DATA_SOURCES.md for every source and what is verified.
+-- See docs/DATA_SOURCES.md for every source and what is verified.
 local _, ns = ...
 ns = ns or {}
 

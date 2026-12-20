@@ -66,7 +66,6 @@ local function OnTooltipSetUnit(tooltip)
 		tooltip:AddLine(line, r, g, b)
 	end
 end
-Tooltip.OnTooltipSetUnit = OnTooltipSetUnit
 
 function Tooltip:Init()
 	if self.hooked then

@@ -22,7 +22,6 @@ local function KnownLevel(member)
 	end
 	return nil
 end
-Calc.KnownLevel = KnownLevel
 
 local function Options(opts)
 	opts = opts or {}

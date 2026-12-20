@@ -1,4 +1,4 @@
-# Greyed Out
+# Greyed Out — created by Baj
 
 **Know before you go: is your group about to get greyed out?**
 
@@ -76,7 +76,7 @@ Both rules live in `Rules.lua`. If Blizzard changes the number, change the setti
 
 ## Known limits
 
-- **Mob levels are estimates.** No verified per-mob level data exists yet for Forever dungeons, so each band is worked out from the dungeon's recommended range, and the UI says "estimate". See `DATA_SOURCES.md` for the rule and how to add exact data.
+- **Mob levels are estimates.** No verified per-mob level data exists yet for Forever dungeons, so each band is worked out from the dungeon's recommended range, and the UI says "estimate". See [docs/DATA_SOURCES.md](docs/DATA_SOURCES.md) for the rule and how to add exact data.
 - **Level ranges differ between sites** (Wowhead and Icy Veins disagree on several). Wowhead's Forever guide is the main source.
 - **No addon communication.** Greyed Out reads levels with the normal unit APIs, so other players don't need it. It never sends hidden messages.
 - **Nothing in combat.** In combat the panel pauses, the tooltip line is skipped, and Share is disabled. It all updates again when combat ends. Midnight-era secret values are checked with `issecretvalue` and skipped quietly.
@@ -88,22 +88,28 @@ Both rules live in `Rules.lua`. If Blizzard changes the number, change the setti
 
 ## For developers
 
+Copy or zip the `GreyedOut/` folder into `Interface/AddOns/`. Everything else in this repository is for development.
+
 ```
-GreyedOut_Forever.toc   TOC (Interface 16001, 16002)
-Locales/enUS.lua        ns.L strings
-Rules.lua               group rule + grey rule (pure Lua)
-Data/Dungeons.lua       dungeon table, search, instance matching (pure Lua; generated)
-Calc.lua                verdicts, tooltip check, recommender (pure Lua)
-Core.lua                saved variables, roster, events, slash commands, share
-UI/Panel.lua            the panel
-UI/Tooltip.lua          mob tooltip line
-UI/Options.lua          Settings API page
-UI/Minimap.lua          minimap button + addon compartment entry
-tools/gen_dungeons.py   regenerates Data/Dungeons.lua
-tests/                  unit tests + mock WoW client
+GreyedOut/                    addon folder (copy into Interface/AddOns/)
+  GreyedOut_Forever.toc       TOC (Interface 16001, 16002)
+  Locales/enUS.lua            ns.L strings
+  Rules.lua                   group rule + grey rule (pure Lua)
+  Data/Dungeons.lua           dungeon table, search, instance matching (pure Lua; generated)
+  Calc.lua                    verdicts, tooltip check, recommender (pure Lua)
+  Core.lua                    saved variables, roster, events, slash commands, share
+  UI/Panel.lua                the panel
+  UI/Tooltip.lua              mob tooltip line
+  UI/Options.lua              Settings API page
+  UI/Minimap.lua              minimap button + addon compartment entry
+docs/DATA_SOURCES.md          sources and what is verified
+docs/TESTING.md               in-game test plan
+tools/gen_dungeons.py         regenerates GreyedOut/Data/Dungeons.lua
+tools/package.py              builds GreyedOut-vX.Y.Z.zip from GreyedOut/ only
+tests/                        unit tests + mock WoW client
 ```
 
-Compared with the layout in the brief, `UI/Minimap.lua` is extra (it keeps the optional minimap code apart from the panel), and `tools/` and `tests/` were added. `Rules.lua`, `Calc.lua` and `Data/Dungeons.lua` make no WoW API calls.
+`GreyedOut/Rules.lua`, `GreyedOut/Calc.lua` and `GreyedOut/Data/Dungeons.lua` make no WoW API calls.
 
 Run the checks (Lua 5.1 and luacheck):
 
@@ -111,9 +117,12 @@ Run the checks (Lua 5.1 and luacheck):
 luacheck .
 lua5.1 tests/test_calc.lua
 lua5.1 tests/test_wow_load.lua
+python3 tools/package.py
 ```
 
-`tests/test_wow_load.lua` loads every file in TOC order against a mock client. Widget methods are limited to the ones in the 1.60.1 API documentation (`tests/widget_methods.lua`). The test plays through login, grouping, instances, combat, secret values, sharing, slash commands, settings and `/reload`.
+`tests/test_wow_load.lua` loads every file in TOC order against a mock client. Widget methods are limited to the ones in the 1.60.1 API documentation (`tests/widget_methods.lua`). The test plays through login, grouping, instances, combat, secret values, sharing, slash commands, settings and `/reload`. The in-game checklist is in [docs/TESTING.md](docs/TESTING.md).
+
+`tools/package.py` writes `GreyedOut-vX.Y.Z.zip` with only the `GreyedOut/` folder.
 
 ## License
 
