@@ -1,0 +1,18 @@
+## Interface: 16001, 16002
+## Title: Greyed Out
+## Notes: Know before you go: is your group about to get greyed out? Dungeon XP checker for WoW Forever.
+## Author: Greyed Out contributors
+## Version: 0.1.0
+## Category: Dungeons & Raids
+## IconTexture: Interface\Icons\INV_Misc_PocketWatch_01
+## SavedVariables: GreyedOutDB
+
+Locales\enUS.lua
+Rules.lua
+Data\Dungeons.lua
+Calc.lua
+Core.lua
+UI\Panel.lua
+UI\Tooltip.lua
+UI\Options.lua
+UI\Minimap.lua
