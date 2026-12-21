@@ -30,7 +30,13 @@ jobs:
       - name: Run unit tests
         run: |
           lua5.1 tests/test_calc.lua
+          lua5.1 tests/test_regressions.lua
+          lua5.1 tests/test_audit.lua
+          lua5.1 tests/test_ui_audit.lua
           lua5.1 tests/test_wow_load.lua
+
+      - name: Differential test against the reference XP model
+        run: lua5.1 tests/test_oracle.lua
 
       - name: Package addon zip
         run: python3 tools/package.py

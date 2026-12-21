@@ -1,0 +1,1050 @@
+[
+  {
+    "key": "HallOfThanes",
+    "name": "The Hall of Thanes",
+    "recommended": {
+      "blizzard": "13-18",
+      "icyveins_news": "13-18",
+      "icyveins_guide": "13-18",
+      "wowhead_guide": "13-18",
+      "wiki": "13-18",
+      "metaforge": "13-18",
+      "warcrafttavern": "13-20",
+      "method": "13-20"
+    },
+    "bosses": [
+      {
+        "name": "Faldrim Anvilmar",
+        "level": 14
+      },
+      {
+        "name": "Magmatus",
+        "level": 16
+      },
+      {
+        "name": "Plunder",
+        "level": 16
+      },
+      {
+        "name": "Durgen Dirgehammer",
+        "level": 16
+      }
+    ],
+    "trash": [
+      {
+        "name": "Dark Iron Looter",
+        "minLevel": 14,
+        "maxLevel": 15,
+        "elite": true
+      },
+      {
+        "name": "Dark Iron Engineer",
+        "minLevel": 14,
+        "maxLevel": 15,
+        "elite": true
+      },
+      {
+        "name": "Dark Iron Summoner",
+        "minLevel": 14,
+        "maxLevel": 15,
+        "elite": true
+      },
+      {
+        "name": "Lesser Stone Golem",
+        "minLevel": 14,
+        "maxLevel": 15,
+        "elite": true
+      },
+      {
+        "name": "Bloodhound Runt",
+        "minLevel": 14,
+        "maxLevel": 15,
+        "elite": false
+      }
+    ],
+    "unverifiedTrash": [
+      "Tormented Soul",
+      "Enraged Apparition",
+      "Dark Iron Dwarf",
+      "Fire Elemental (summoned)"
+    ],
+    "trashMin": 14,
+    "trashMax": 15,
+    "bossMin": 14,
+    "bossMax": 16,
+    "lowestHostile": "Dark Iron Looter",
+    "entrance": "Old Ironforge beneath the High Seat; left corridor near [44.0,51.8]; no attunement",
+    "sources": [
+      "https://warcraft.wiki.gg/wiki/Hall_of_Thanes_(instance)",
+      "https://warcraft.wiki.gg/wiki/Faldrim_Anvilmar",
+      "https://warcraft.wiki.gg/wiki/Magmatus",
+      "https://warcraft.wiki.gg/wiki/Plunder_(boss)",
+      "https://warcraft.wiki.gg/wiki/Durgen_Dirgehammer",
+      "https://warcraft.wiki.gg/wiki/Dark_Iron_Looter",
+      "https://warcraft.wiki.gg/wiki/Dark_Iron_Engineer",
+      "https://warcraft.wiki.gg/wiki/Dark_Iron_Summoner",
+      "https://warcraft.wiki.gg/wiki/Lesser_Stone_Golem",
+      "https://warcraft.wiki.gg/wiki/Bloodhound_Runt",
+      "https://www.icy-veins.com/wow-forever/hall-of-thanes-guide",
+      "https://www.warcrafttavern.com/forever/guides/hall-of-thanes/",
+      "https://www.method.gg/wow-forever/dungeons/hall-of-thanes",
+      "https://www.icy-veins.com/wow/news/kroldok-stronghold-dungeon-level-range-change-all-9-dungeons-listed/",
+      "https://worldofwarcraft.blizzard.com/en-us/news/24301455/explore-the-new-dungeons-of-world-of-warcraft-forever",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+      "https://www.warcrafttavern.com/forever/guides/dungeons/",
+      "https://metaforge.app/wow-forever/database/dungeons"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "RuinsOfLordaeron",
+    "name": "Ruins of Lordaeron",
+    "recommended": {
+      "blizzard": "15-20",
+      "icyveins_news": "15-20",
+      "icyveins_guide": "15-20",
+      "wowhead_guide": "15-20",
+      "metaforge": "15-20",
+      "wiki": "15-22",
+      "warcrafttavern": "15-22",
+      "method": "15-22"
+    },
+    "bosses": [
+      {
+        "name": "Witherfang",
+        "level": 17
+      },
+      {
+        "name": "The Baron",
+        "level": 17
+      },
+      {
+        "name": "The Abandoned",
+        "level": 18,
+        "note": "secret gauntlet"
+      },
+      {
+        "name": "Viktor the Vile",
+        "level": 19,
+        "note": "secret gauntlet"
+      },
+      {
+        "name": "Bjork",
+        "level": 19
+      },
+      {
+        "name": "Rath'mael",
+        "level": 20,
+        "note": "final"
+      },
+      {
+        "name": "Lordaeron Captain",
+        "level": 19,
+        "note": "rare elite; hostile to Horde only"
+      }
+    ],
+    "trash": [
+      {
+        "name": "Deep Widow",
+        "minLevel": 15,
+        "maxLevel": 16,
+        "elite": true
+      },
+      {
+        "name": "Venom Lurker",
+        "minLevel": 16,
+        "maxLevel": 16,
+        "elite": true
+      },
+      {
+        "name": "Fallen Berserker",
+        "minLevel": 16,
+        "maxLevel": 17,
+        "elite": true
+      }
+    ],
+    "unverifiedTrash": [
+      "Broodling",
+      "Skeletal Soldier",
+      "Skeletal Mage",
+      "Ragged Ghoul (wiki page is Karazhan Crypts version)",
+      "Broodwidow (wiki page is Karazhan Crypts version)",
+      "Flesh Golem",
+      "Living Monstrosity",
+      "Plague Ghoul",
+      "Mindless Undead",
+      "Wailing/Shrieking Banshee (wiki pages are Stratholme versions)",
+      "Stone Watcher",
+      "Tarantula"
+    ],
+    "trashMin": 15,
+    "trashMax": 17,
+    "bossMin": 17,
+    "bossMax": 20,
+    "lowestHostile": "Deep Widow",
+    "entrance": "Uninstanced Ruins of Lordaeron above Undercity, ~[70.4,11.4]-[72.4,11.6]; no attunement; most quests min 16",
+    "sources": [
+      "https://warcraft.wiki.gg/wiki/Ruins_of_Lordaeron_(instance)",
+      "https://warcraft.wiki.gg/wiki/Witherfang",
+      "https://warcraft.wiki.gg/wiki/The_Baron",
+      "https://warcraft.wiki.gg/wiki/The_Abandoned",
+      "https://warcraft.wiki.gg/wiki/Viktor_the_Vile",
+      "https://warcraft.wiki.gg/wiki/Bjork",
+      "https://warcraft.wiki.gg/wiki/Rath'mael",
+      "https://warcraft.wiki.gg/wiki/Lordaeron_Captain",
+      "https://warcraft.wiki.gg/wiki/Deep_Widow",
+      "https://warcraft.wiki.gg/wiki/Venom_Lurker",
+      "https://warcraft.wiki.gg/wiki/Fallen_Berserker",
+      "https://www.icy-veins.com/wow-forever/ruins-of-lordaeron-guide",
+      "https://www.warcrafttavern.com/forever/guides/the-ruins-of-lordaeron/",
+      "https://www.method.gg/wow-forever/dungeons/ruins-of-lordaeron",
+      "https://www.icy-veins.com/wow/news/kroldok-stronghold-dungeon-level-range-change-all-9-dungeons-listed/",
+      "https://worldofwarcraft.blizzard.com/en-us/news/24301455/explore-the-new-dungeons-of-world-of-warcraft-forever",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+      "https://www.warcrafttavern.com/forever/guides/dungeons/",
+      "https://metaforge.app/wow-forever/database/dungeons"
+    ],
+    "confidence": "medium-high (bosses complete; trash partial, lowest trash could be <15 spiderlings/broodlings)"
+  },
+  {
+    "key": "ExcavationSiteWetlands",
+    "name": "Excavation Site: Wetlands",
+    "recommended": {
+      "blizzard": "24-29",
+      "icyveins_news": "24-29",
+      "wowhead_guide": "24-29",
+      "metaforge": "24-29",
+      "wiki": "26-32",
+      "warcrafttavern": "26-33",
+      "method": "26-33"
+    },
+    "bosses": [
+      {
+        "name": "Saltspine",
+        "level": 28
+      },
+      {
+        "name": "Shadetooth",
+        "level": 29
+      },
+      {
+        "name": "Highland Horror",
+        "level": 28,
+        "note": "Alliance quest boss, no loot; one also outside at Wetlands [49,62]"
+      },
+      {
+        "name": "Relic Guardian",
+        "level": 31,
+        "note": "final"
+      }
+    ],
+    "trash": [
+      {
+        "name": "Young Riptooth",
+        "minLevel": 26,
+        "maxLevel": 26,
+        "elite": false
+      },
+      {
+        "name": "Marsh Skulker",
+        "minLevel": 27,
+        "maxLevel": 27,
+        "elite": true
+      },
+      {
+        "name": "Dragonmaw Saboteur",
+        "minLevel": 27,
+        "maxLevel": 27,
+        "elite": true
+      },
+      {
+        "name": "Dragonmaw Thaumaturgist",
+        "minLevel": 27,
+        "maxLevel": 27,
+        "elite": true
+      },
+      {
+        "name": "Thicket Matriarch",
+        "minLevel": 27,
+        "maxLevel": 28,
+        "elite": true
+      },
+      {
+        "name": "Highland Spider",
+        "minLevel": 27,
+        "maxLevel": 28,
+        "elite": false
+      },
+      {
+        "name": "Highland Lurker",
+        "minLevel": 28,
+        "maxLevel": 29,
+        "elite": true
+      }
+    ],
+    "unverifiedTrash": [
+      "Elder Crocolisk",
+      "Thicket Hunter",
+      "Thicket Lurker",
+      "Thicket Stalker",
+      "Dragonmaw Warder",
+      "Fire Elemental (Thaumaturgist add)"
+    ],
+    "trashMin": 26,
+    "trashMax": 29,
+    "bossMin": 28,
+    "bossMax": 31,
+    "lowestHostile": "Young Riptooth",
+    "entrance": "Wetlands, via Whelgar's Excavation Site, instance line [53.4,65.3]; no attunement; quests from 24",
+    "sources": [
+      "https://warcraft.wiki.gg/wiki/Excavation_Site:_Wetlands",
+      "https://warcraft.wiki.gg/wiki/Saltspine",
+      "https://warcraft.wiki.gg/wiki/Shadetooth",
+      "https://warcraft.wiki.gg/wiki/Relic_Guardian",
+      "https://warcraft.wiki.gg/wiki/Highland_Horror",
+      "https://warcraft.wiki.gg/wiki/Young_Riptooth",
+      "https://warcraft.wiki.gg/wiki/Marsh_Skulker",
+      "https://warcraft.wiki.gg/wiki/Dragonmaw_Saboteur",
+      "https://warcraft.wiki.gg/wiki/Dragonmaw_Thaumaturgist",
+      "https://warcraft.wiki.gg/wiki/Thicket_Matriarch",
+      "https://warcraft.wiki.gg/wiki/Highland_Spider",
+      "https://warcraft.wiki.gg/wiki/Highland_Lurker",
+      "https://www.method.gg/wow-forever/dungeons/excavation-site-wetlands",
+      "https://www.icy-veins.com/wow/news/kroldok-stronghold-dungeon-level-range-change-all-9-dungeons-listed/",
+      "https://worldofwarcraft.blizzard.com/en-us/news/24301455/explore-the-new-dungeons-of-world-of-warcraft-forever",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+      "https://www.warcrafttavern.com/forever/guides/dungeons/",
+      "https://metaforge.app/wow-forever/database/dungeons"
+    ],
+    "confidence": "high (note: real mob levels 26-31 sit ABOVE Blizzard's 24-29 advertised range)"
+  },
+  {
+    "key": "CityOfDalaran",
+    "name": "City of Dalaran",
+    "recommended": {
+      "blizzard": "28-33",
+      "icyveins_news": "28-33",
+      "wowhead_guide": "28-33",
+      "metaforge": "28-33",
+      "wiki": "28-34",
+      "warcrafttavern": "28-35",
+      "method_stats": "28-35",
+      "method_intro": "26-33"
+    },
+    "bosses": [
+      {
+        "name": "Atrexis the Grave Knight",
+        "level": 29
+      },
+      {
+        "name": "Lyn the Ignored",
+        "level": 31,
+        "note": "rare elite / secret, needs Tome of Dalaran"
+      },
+      {
+        "name": "Arcane Anomaly",
+        "level": 30
+      },
+      {
+        "name": "Arcanic Enigma",
+        "level": 30
+      },
+      {
+        "name": "Unstable Sentinel",
+        "level": 31
+      },
+      {
+        "name": "Mana Devourer",
+        "level": 31
+      },
+      {
+        "name": "Fel Ancient",
+        "level": 32
+      },
+      {
+        "name": "Shade of the Archmage",
+        "level": 33,
+        "note": "final; wiki instance page text says final boss 31 - conflicts with NPC page"
+      }
+    ],
+    "trash": [
+      {
+        "name": "Mana Phantom",
+        "minLevel": 28,
+        "maxLevel": 28,
+        "elite": false
+      },
+      {
+        "name": "Kirin Tor Necromancer",
+        "minLevel": 29,
+        "maxLevel": 29,
+        "elite": true
+      },
+      {
+        "name": "Fallen Mage",
+        "minLevel": 29,
+        "maxLevel": 29,
+        "elite": true
+      },
+      {
+        "name": "Seeking Remnant",
+        "minLevel": 29,
+        "maxLevel": 29,
+        "elite": true
+      },
+      {
+        "name": "Saturated Remnant",
+        "minLevel": 29,
+        "maxLevel": 30,
+        "elite": true
+      },
+      {
+        "name": "Fragmented Sentry",
+        "minLevel": 30,
+        "maxLevel": 30,
+        "elite": true
+      }
+    ],
+    "unverifiedTrash": [
+      "Fallen Warrior (Forever page not read)",
+      "Phantasm"
+    ],
+    "trashMin": 28,
+    "trashMax": 30,
+    "bossMin": 29,
+    "bossMax": 33,
+    "lowestHostile": "Mana Phantom",
+    "entrance": "Sewer grate on W wall of Dalaran, Alterac Mtns [8,61]; ATTUNEMENT: Dalaran Sewer(s) Key. Alliance: Emissary Jacques, Southshore ('An Alarming Request') / Image of Archmage Modera, Silverpine [68.6,45.1]. Horde: Magus Wordeen Voidglare, Tarren Mill ('Key to the City', 'Prison Break-In', 5-quest chain)",
+    "sources": [
+      "https://warcraft.wiki.gg/wiki/City_of_Dalaran",
+      "https://warcraft.wiki.gg/wiki/Atrexis_the_Grave_Knight",
+      "https://warcraft.wiki.gg/wiki/Arcane_Anomaly_(Forever)",
+      "https://warcraft.wiki.gg/wiki/Arcanic_Enigma",
+      "https://warcraft.wiki.gg/wiki/Unstable_Sentinel",
+      "https://warcraft.wiki.gg/wiki/Lyn_the_Ignored",
+      "https://warcraft.wiki.gg/wiki/Fel_Ancient",
+      "https://warcraft.wiki.gg/wiki/Mana_Devourer_(Forever)",
+      "https://warcraft.wiki.gg/wiki/Shade_of_the_Archmage",
+      "https://warcraft.wiki.gg/wiki/Mana_Phantom",
+      "https://warcraft.wiki.gg/wiki/Kirin_Tor_Necromancer",
+      "https://warcraft.wiki.gg/wiki/Fallen_Mage",
+      "https://warcraft.wiki.gg/wiki/Seeking_Remnant",
+      "https://warcraft.wiki.gg/wiki/Saturated_Remnant",
+      "https://warcraft.wiki.gg/wiki/Fragmented_Sentry",
+      "https://www.method.gg/wow-forever/dungeons/city-of-dalaran",
+      "https://worldofwarcraft.blizzard.com/en-us/news/24301455/explore-the-new-dungeons-of-world-of-warcraft-forever",
+      "https://www.icy-veins.com/wow/news/kroldok-stronghold-dungeon-level-range-change-all-9-dungeons-listed/",
+      "https://worldofwarcraft.blizzard.com/en-us/news/24301455/explore-the-new-dungeons-of-world-of-warcraft-forever",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+      "https://www.warcrafttavern.com/forever/guides/dungeons/",
+      "https://metaforge.app/wow-forever/database/dungeons"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "DrownedCity",
+    "name": "The Drowned City",
+    "recommended": {
+      "blizzard": "35-40",
+      "icyveins_news": "35-40",
+      "wowhead_guide": "35-40",
+      "metaforge": "35-40",
+      "method": "35-40",
+      "wiki": "35-42",
+      "warcrafttavern": "35-42"
+    },
+    "bosses": [
+      {
+        "name": "Zul'Alai",
+        "level": 37
+      },
+      {
+        "name": "Var'Taka",
+        "level": 38
+      },
+      {
+        "name": "Primeval Elemental",
+        "level": 38
+      },
+      {
+        "name": "Captain Dreadrise",
+        "level": 38
+      },
+      {
+        "name": "Deathless Marrow",
+        "level": 39
+      },
+      {
+        "name": "Min'loth the Serpent",
+        "level": 40,
+        "note": "final"
+      },
+      {
+        "name": "\"Pyromancer\" Braxton",
+        "level": "37-38",
+        "note": "rare elite"
+      },
+      {
+        "name": "Umbra",
+        "level": "??",
+        "note": "rare elite; wiki level blank"
+      },
+      {
+        "name": "Gill",
+        "level": "??",
+        "note": "rare elite; wiki level blank"
+      }
+    ],
+    "trash": [
+      {
+        "name": "Chasm Crawler",
+        "minLevel": 36,
+        "maxLevel": 37,
+        "elite": true
+      },
+      {
+        "name": "Profane Necromancer",
+        "minLevel": 37,
+        "maxLevel": 38,
+        "elite": true
+      },
+      {
+        "name": "Risen Sentry",
+        "minLevel": 37,
+        "maxLevel": 38,
+        "elite": true
+      },
+      {
+        "name": "Brinescale Sorceress",
+        "minLevel": 37,
+        "maxLevel": 38,
+        "elite": true
+      },
+      {
+        "name": "Saltscale Muckdweller",
+        "minLevel": 37,
+        "maxLevel": 38,
+        "elite": false
+      }
+    ],
+    "unverifiedTrash": [
+      "Makrura Snapper (wiki page is a lvl-5 non-Forever mob)",
+      "Brinescale Explorer",
+      "Brinescale Priestess",
+      "Saltseer Coronor",
+      "Deathless Guardian",
+      "Deathless Sorcerer"
+    ],
+    "trashMin": 36,
+    "trashMax": 38,
+    "bossMin": 37,
+    "bossMax": 40,
+    "lowestHostile": "Chasm Crawler",
+    "entrance": "Underwater off Stranglethorn coast, west of Grom'gol, [21,28]; no attunement; quests from 30",
+    "sources": [
+      "https://warcraft.wiki.gg/wiki/The_Drowned_City",
+      "https://warcraft.wiki.gg/wiki/Zul'Alai",
+      "https://warcraft.wiki.gg/wiki/Var'Taka",
+      "https://warcraft.wiki.gg/wiki/Primeval_Elemental",
+      "https://warcraft.wiki.gg/wiki/Captain_Dreadrise",
+      "https://warcraft.wiki.gg/wiki/Deathless_Marrow",
+      "https://warcraft.wiki.gg/wiki/Min'loth_the_Serpent",
+      "https://warcraft.wiki.gg/wiki/%22Pyromancer%22_Braxton",
+      "https://warcraft.wiki.gg/wiki/Umbra",
+      "https://warcraft.wiki.gg/wiki/Gill",
+      "https://warcraft.wiki.gg/wiki/Chasm_Crawler",
+      "https://warcraft.wiki.gg/wiki/Profane_Necromancer",
+      "https://warcraft.wiki.gg/wiki/Risen_Sentry",
+      "https://warcraft.wiki.gg/wiki/Brinescale_Sorceress",
+      "https://warcraft.wiki.gg/wiki/Saltscale_Muckdweller",
+      "https://www.method.gg/wow-forever/dungeons/the-drowned-city",
+      "https://www.icy-veins.com/wow/news/kroldok-stronghold-dungeon-level-range-change-all-9-dungeons-listed/",
+      "https://worldofwarcraft.blizzard.com/en-us/news/24301455/explore-the-new-dungeons-of-world-of-warcraft-forever",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+      "https://www.warcrafttavern.com/forever/guides/dungeons/",
+      "https://metaforge.app/wow-forever/database/dungeons"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "KroldokStronghold",
+    "name": "Krol'dok Stronghold",
+    "recommended": {
+      "blizzard_original": "40-55 (announced, erroneous)",
+      "blizzard_corrected": "40-45 (Kaivax forum post)",
+      "icyveins_news": "40-45",
+      "icyveins_guide": "40-45",
+      "wowhead_guide": "40-45",
+      "wiki": "40-45",
+      "metaforge": "40-45",
+      "mobalytics": "40-45",
+      "method": "40-45",
+      "warcrafttavern": "40-47"
+    },
+    "bosses": [
+      {
+        "name": "Slavecrusher Grox",
+        "level": 42
+      },
+      {
+        "name": "Bossman Toof",
+        "level": 42
+      },
+      {
+        "name": "Twilight Commander Zarmok",
+        "level": 43
+      },
+      {
+        "name": "War Handler Ashka",
+        "level": 43,
+        "note": "with wolves Snarlfang & Terrorhowl (levels unread)"
+      },
+      {
+        "name": "Nar'gurk",
+        "level": 44
+      },
+      {
+        "name": "Kroog",
+        "level": "??",
+        "note": "rare elite; wiki level blank"
+      },
+      {
+        "name": "Overlord Mugg",
+        "level": 45,
+        "note": "final; drops Krol'dok Ogre Key"
+      }
+    ],
+    "trash": [
+      {
+        "name": "Twilight Peon",
+        "minLevel": 38,
+        "maxLevel": 39,
+        "elite": false
+      },
+      {
+        "name": "Krol'dok Shaman",
+        "minLevel": 40,
+        "maxLevel": 41,
+        "elite": true
+      },
+      {
+        "name": "Twilight Outrider",
+        "minLevel": 41,
+        "maxLevel": 42,
+        "elite": true
+      },
+      {
+        "name": "Krol'dok Centurion",
+        "minLevel": 42,
+        "maxLevel": 42,
+        "elite": true
+      }
+    ],
+    "unverifiedTrash": [
+      "Twilight Grunt",
+      "Krol'dok Brute",
+      "Twilight Warlock",
+      "Shadowhide Curseweaver",
+      "Redridge Prisoner (Grox summon)",
+      "Tunk (blacksmith)"
+    ],
+    "trashMin": 38,
+    "trashMax": 42,
+    "bossMin": 42,
+    "bossMax": 45,
+    "lowestHostile": "Twilight Peon",
+    "entrance": "Riverglades [39,39], north of Sunnyglade near Badlands/Redridge borders; FP Rogm'ar (H) / Farholde Keep (A); no attunement; Krol'dok Compound Key (quest 'Key Ingredients') opens internal shortcut",
+    "sources": [
+      "https://warcraft.wiki.gg/wiki/Krol'dok_Stronghold",
+      "https://warcraft.wiki.gg/wiki/Slavecrusher_Grox",
+      "https://warcraft.wiki.gg/wiki/Twilight_Commander_Zarmok",
+      "https://warcraft.wiki.gg/wiki/War_Handler_Ashka",
+      "https://warcraft.wiki.gg/wiki/Nar'gurk",
+      "https://warcraft.wiki.gg/wiki/Bossman_Toof",
+      "https://warcraft.wiki.gg/wiki/Overlord_Mugg",
+      "https://warcraft.wiki.gg/wiki/Kroog",
+      "https://warcraft.wiki.gg/wiki/Twilight_Peon",
+      "https://warcraft.wiki.gg/wiki/Krol'dok_Shaman",
+      "https://warcraft.wiki.gg/wiki/Twilight_Outrider",
+      "https://warcraft.wiki.gg/wiki/Krol'dok_Centurion",
+      "https://www.warcrafttavern.com/forever/news/kroldok-stronghold-dungeon-level-range-corrected/",
+      "https://www.icy-veins.com/wow-forever/kroldok-stronghold-guide",
+      "https://mobalytics.gg/wow-forever/dungeons/kroldok-stronghold-guide",
+      "https://www.method.gg/wow-forever/dungeons/kroldok-stronghold",
+      "https://www.icy-veins.com/wow/news/kroldok-stronghold-dungeon-level-range-change-all-9-dungeons-listed/",
+      "https://worldofwarcraft.blizzard.com/en-us/news/24301455/explore-the-new-dungeons-of-world-of-warcraft-forever",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+      "https://www.warcrafttavern.com/forever/guides/dungeons/",
+      "https://metaforge.app/wow-forever/database/dungeons"
+    ],
+    "confidence": "high (Twilight Peon 38-39 non-elite is below the 40 floor)"
+  },
+  {
+    "key": "AlcazPrison",
+    "name": "Alcaz Prison",
+    "recommended": {
+      "blizzard": "48-53",
+      "icyveins_news": "48-53",
+      "wowhead_guide": "48-53",
+      "metaforge": "48-53",
+      "icyveins_guide": "48-55",
+      "wiki": "48-55",
+      "warcrafttavern": "48-55 (as 'Alcaz Island Prison')"
+    },
+    "bosses": [
+      {
+        "name": "Tidemistress Ca'zass",
+        "level": 50
+      },
+      {
+        "name": "Overseer Wrex",
+        "level": 50
+      },
+      {
+        "name": "The Questioner",
+        "level": 51
+      },
+      {
+        "name": "Katerina the Cleaner",
+        "level": 52
+      },
+      {
+        "name": "Zarla Ober / Blazeroar",
+        "level": 53,
+        "note": "final; human form then drake; wiki instance text says final boss 51 - conflicts"
+      }
+    ],
+    "trash": [
+      {
+        "name": "Strashaz Enchantress",
+        "minLevel": 48,
+        "maxLevel": 49,
+        "elite": true
+      },
+      {
+        "name": "Strashaz Soldier",
+        "minLevel": 48,
+        "maxLevel": 49,
+        "elite": true
+      },
+      {
+        "name": "Alcaz Chaplain",
+        "minLevel": 48,
+        "maxLevel": 49,
+        "elite": true
+      }
+    ],
+    "unverifiedTrash": [
+      "Alcaz Jailer",
+      "Defias (various)"
+    ],
+    "trashMin": 48,
+    "trashMax": 49,
+    "bossMin": 50,
+    "bossMax": 53,
+    "lowestHostile": "Strashaz Enchantress",
+    "entrance": "Basement of keep on Alcaz Island, Dustwallow Marsh [75,15]; no attunement; outdoor elites around island; quests from 46-48",
+    "sources": [
+      "https://warcraft.wiki.gg/wiki/Alcaz_Prison",
+      "https://warcraft.wiki.gg/wiki/Tidemistress_Ca'zass",
+      "https://warcraft.wiki.gg/wiki/Overseer_Wrex",
+      "https://warcraft.wiki.gg/wiki/The_Questioner",
+      "https://warcraft.wiki.gg/wiki/Katerina_the_Cleaner",
+      "https://warcraft.wiki.gg/wiki/Blazeroar",
+      "https://warcraft.wiki.gg/wiki/Zarla_Ober",
+      "https://warcraft.wiki.gg/wiki/Strashaz_Enchantress",
+      "https://warcraft.wiki.gg/wiki/Strashaz_Soldier",
+      "https://warcraft.wiki.gg/wiki/Alcaz_Chaplain",
+      "https://www.icy-veins.com/wow-forever/alcaz-prison-guide",
+      "https://www.method.gg/wow-forever/dungeons/alcaz-prison",
+      "https://www.warcrafttavern.com/forever/guides/alcaz-island-prison/",
+      "https://www.icy-veins.com/wow/news/kroldok-stronghold-dungeon-level-range-change-all-9-dungeons-listed/",
+      "https://worldofwarcraft.blizzard.com/en-us/news/24301455/explore-the-new-dungeons-of-world-of-warcraft-forever",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+      "https://www.warcrafttavern.com/forever/guides/dungeons/",
+      "https://metaforge.app/wow-forever/database/dungeons"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "BlackmawHold",
+    "name": "Blackmaw Hold",
+    "recommended": {
+      "blizzard": "55-60",
+      "icyveins_news": "55-60",
+      "icyveins_guide": "55-60",
+      "wowhead_guide": "55-60",
+      "wiki": "55-60",
+      "metaforge": "55-60",
+      "warcrafttavern": "55-60",
+      "method": "55-60"
+    },
+    "bosses": [
+      {
+        "name": "Impaan the Imprisoner",
+        "level": null,
+        "note": "wiki page unreadable"
+      },
+      {
+        "name": "Withermaw",
+        "level": null,
+        "note": "wiki page unreadable"
+      },
+      {
+        "name": "Bonesnout the Unbroken",
+        "level": null,
+        "note": "wiki page unreadable"
+      },
+      {
+        "name": "Unbound Spirit",
+        "level": null,
+        "note": "wiki page unreadable"
+      },
+      {
+        "name": "Elder Shaman Bloodmane",
+        "level": null,
+        "note": "wiki page unreadable"
+      },
+      {
+        "name": "Clawbert",
+        "level": 58,
+        "note": "with Blackmaw Behemoth (level unread)"
+      },
+      {
+        "name": "Varrox Bleakhoof",
+        "level": 60,
+        "note": "final; wiki instance text says final boss 57 - conflicts"
+      },
+      {
+        "name": "Moontouched Wanderer",
+        "level": null,
+        "note": "rare"
+      },
+      {
+        "name": "Gortek the Apprentice",
+        "level": null,
+        "note": "rare"
+      },
+      {
+        "name": "Mopes",
+        "level": null,
+        "note": "rare"
+      },
+      {
+        "name": "Sabella No-Eyes",
+        "level": null,
+        "note": "rare"
+      },
+      {
+        "name": "Tunnelweb Matriarch",
+        "level": null,
+        "note": "rare"
+      }
+    ],
+    "trash": [
+      {
+        "name": "Swarming Imp",
+        "minLevel": 55,
+        "maxLevel": 56,
+        "elite": false
+      },
+      {
+        "name": "Legashi Summoner",
+        "minLevel": 55,
+        "maxLevel": 57,
+        "elite": true
+      },
+      {
+        "name": "Blackmaw Headhunter",
+        "minLevel": 55,
+        "maxLevel": 57,
+        "elite": true
+      },
+      {
+        "name": "Bloated Grizzly",
+        "minLevel": 55,
+        "maxLevel": 57,
+        "elite": true
+      },
+      {
+        "name": "Blackmaw Devotee",
+        "minLevel": 56,
+        "maxLevel": 57,
+        "elite": false
+      },
+      {
+        "name": "Blackmaw Champion",
+        "minLevel": 57,
+        "maxLevel": 57,
+        "elite": true
+      }
+    ],
+    "unverifiedTrash": [
+      "Legashi Ritualist",
+      "Legashi Plaguebringer",
+      "Blackmaw Druid",
+      "Depraved Owlbeast",
+      "Flesh Maggot (Withermaw add)",
+      "spectral spider/wolf/bear (Unbound Spirit adds)",
+      "swarming rats"
+    ],
+    "trashMin": 55,
+    "trashMax": 57,
+    "bossMin": 58,
+    "bossMax": 60,
+    "lowestHostile": "Swarming Imp",
+    "entrance": "Azshara, furbolg tunnel ~[38.7,33.4] behind the Furbolg Gates (N Azshara, near Timbermaw); portal on Winterspring map [66.6,84.4]; no attunement; quests from 45",
+    "sources": [
+      "https://warcraft.wiki.gg/wiki/Blackmaw_Hold_(instance)",
+      "https://warcraft.wiki.gg/wiki/Clawbert",
+      "https://warcraft.wiki.gg/wiki/Varrox_Bleakhoof",
+      "https://warcraft.wiki.gg/wiki/Swarming_Imp",
+      "https://warcraft.wiki.gg/wiki/Legashi_Summoner",
+      "https://warcraft.wiki.gg/wiki/Blackmaw_Headhunter",
+      "https://warcraft.wiki.gg/wiki/Bloated_Grizzly",
+      "https://warcraft.wiki.gg/wiki/Blackmaw_Devotee",
+      "https://warcraft.wiki.gg/wiki/Blackmaw_Champion",
+      "https://www.icy-veins.com/wow-forever/blackmaw-hold-guide",
+      "https://www.warcrafttavern.com/forever/guides/blackmaw-hold/",
+      "https://www.method.gg/wow-forever/dungeons/blackmaw-hold",
+      "https://timesaver.gg/blog/wow-forever-blackmaw-hold-guide",
+      "https://www.icy-veins.com/wow/news/kroldok-stronghold-dungeon-level-range-change-all-9-dungeons-listed/",
+      "https://worldofwarcraft.blizzard.com/en-us/news/24301455/explore-the-new-dungeons-of-world-of-warcraft-forever",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+      "https://www.warcrafttavern.com/forever/guides/dungeons/",
+      "https://metaforge.app/wow-forever/database/dungeons"
+    ],
+    "confidence": "medium (trash floor 55 solid; 5 bosses + 5 rares unverified)"
+  },
+  {
+    "key": "ShapersTerrace",
+    "name": "Shaper's Terrace",
+    "recommended": {
+      "blizzard": "58-60",
+      "icyveins_news": "58-60",
+      "metaforge": "58-60",
+      "warcrafttavern": "58-60",
+      "wiki_intro": "58-60",
+      "wiki_infobox": "55-60",
+      "method": "not stated (quests lvl 55)"
+    },
+    "bosses": [
+      {
+        "name": "Snowtalon",
+        "level": 62
+      },
+      {
+        "name": "Nanaya",
+        "level": 62
+      },
+      {
+        "name": "Titanosaur",
+        "level": 61,
+        "note": "optional"
+      },
+      {
+        "name": "Direhorn Matriarch",
+        "level": 61,
+        "note": "optional"
+      },
+      {
+        "name": "Izha'Rel",
+        "level": 61,
+        "note": "optional, with Tor'Rel"
+      },
+      {
+        "name": "Vitrix",
+        "level": "??",
+        "note": "wiki shows 'Elite' with blank level"
+      },
+      {
+        "name": "Cinder",
+        "level": null,
+        "note": "wiki page is unrelated Jade Forest NPC"
+      },
+      {
+        "name": "Bolt",
+        "level": null,
+        "note": "unread"
+      },
+      {
+        "name": "Venomridge",
+        "level": null,
+        "note": "optional; page unreadable"
+      },
+      {
+        "name": "Thunderhoof",
+        "level": null,
+        "note": "optional; wiki page unrelated"
+      },
+      {
+        "name": "Tor'Rel",
+        "level": null,
+        "note": "optional; unread"
+      },
+      {
+        "name": "King Op",
+        "level": null,
+        "note": "rare; unread"
+      }
+    ],
+    "trash": [
+      {
+        "name": "Ravasaur Stalker",
+        "minLevel": 58,
+        "maxLevel": 60,
+        "elite": true
+      },
+      {
+        "name": "Ravasaur Juvenile",
+        "minLevel": 59,
+        "maxLevel": 61,
+        "elite": false
+      },
+      {
+        "name": "Tar Walker",
+        "minLevel": 60,
+        "maxLevel": 60,
+        "elite": true
+      }
+    ],
+    "unverifiedTrash": [
+      "Devilsaur",
+      "Tyrannosaur",
+      "Ravasaur Hunter",
+      "Ravasaur Matriarch",
+      "Tar Lurker (Shaper's Terrace) - separate wiki page not read",
+      "Fire Elemental",
+      "Stone Guardian",
+      "Seeping Slime",
+      "gorillas",
+      "plant lashers"
+    ],
+    "trashMin": 58,
+    "trashMax": 61,
+    "bossMin": 61,
+    "bossMax": 62,
+    "lowestHostile": "Ravasaur Stalker",
+    "entrance": "Un'Goro Crater, northern hills above/E of Marshal's Refuge, instance line by northern pylon [56,12] (WT gives 48.1,6.1); no attunement; power crystals deposited at consoles summon bosses; 5 of 10 bosses required",
+    "sources": [
+      "https://warcraft.wiki.gg/wiki/Shaper's_Terrace_(instance)",
+      "https://warcraft.wiki.gg/wiki/Snowtalon",
+      "https://warcraft.wiki.gg/wiki/Nanaya",
+      "https://warcraft.wiki.gg/wiki/Titanosaur",
+      "https://warcraft.wiki.gg/wiki/Direhorn_Matriarch",
+      "https://warcraft.wiki.gg/wiki/Izha'Rel",
+      "https://warcraft.wiki.gg/wiki/Vitrix",
+      "https://warcraft.wiki.gg/wiki/Ravasaur_Stalker",
+      "https://warcraft.wiki.gg/wiki/Ravasaur_Juvenile",
+      "https://warcraft.wiki.gg/wiki/Tar_Walker",
+      "https://www.warcrafttavern.com/forever/guides/shapers-terrace/",
+      "https://www.method.gg/wow-forever/dungeons/shapers-terrace",
+      "https://www.icy-veins.com/wow/news/kroldok-stronghold-dungeon-level-range-change-all-9-dungeons-listed/",
+      "https://worldofwarcraft.blizzard.com/en-us/news/24301455/explore-the-new-dungeons-of-world-of-warcraft-forever",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+      "https://www.warcrafttavern.com/forever/guides/dungeons/",
+      "https://metaforge.app/wow-forever/database/dungeons"
+    ],
+    "confidence": "medium (several bosses unread; bosses run 61-62 above player cap)"
+  }
+]

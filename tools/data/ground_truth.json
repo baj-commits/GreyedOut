@@ -1,0 +1,422 @@
+[
+ {
+  "id": 1,
+  "date": "2026-11-14",
+  "source_url": "https://eu.forums.blizzard.com/en/wow/t/so-me-and-my-party-get-no-exp-if-someone-has-mobs-that-are-grey-in-dungeons-now/642741/14",
+  "quote": "we are getting 0 XP killing lvl 29-30 elite mobs. WHY?",
+  "party_levels": [
+   31,
+   34,
+   38
+  ],
+  "dungeon": "unnamed dungeon (EU forum, Raven)",
+  "mob_levels": [
+   29,
+   30
+  ],
+  "elite": true,
+  "outcome": "0 XP for whole party",
+  "xp_amount": 0,
+  "rule_era": "nov13_any_grey",
+  "reliability": "reliable",
+  "notes": "Read at source, post #14, 11:40 CET. Classic grey cutoff for level 38 is mob level 30 or lower, so this fits the any-grey rule. Under the 12-level rule (38-29=9) it should give XP."
+ },
+ {
+  "id": 2,
+  "date": "2026-11-14",
+  "source_url": "https://eu.forums.blizzard.com/en/wow/t/so-me-and-my-party-get-no-exp-if-someone-has-mobs-that-are-grey-in-dungeons-now/642741/14",
+  "quote": "without him we were getting 200 xp PER mob",
+  "party_levels": [
+   31,
+   34
+  ],
+  "dungeon": "unnamed dungeon (EU forum, Raven)",
+  "mob_levels": [
+   29,
+   30
+  ],
+  "elite": true,
+  "outcome": "got XP",
+  "xp_amount": 200,
+  "rule_era": "nov13_any_grey",
+  "reliability": "plausible",
+  "notes": "Same post. The control case: the level 38 is not in the group. It's an approximate per-mob figure, and it's unclear which character got it."
+ },
+ {
+  "id": 3,
+  "date": "2026-11-14",
+  "source_url": "https://eu.forums.blizzard.com/en/wow/t/so-me-and-my-party-get-no-exp-if-someone-has-mobs-that-are-grey-in-dungeons-now/642741?page=2",
+  "quote": "killing lvl 29/30 elites will give 0 XP to both",
+  "party_levels": [
+   36,
+   38
+  ],
+  "dungeon": "unnamed dungeon",
+  "mob_levels": [
+   29,
+   30
+  ],
+  "elite": true,
+  "outcome": "0 XP for both",
+  "xp_amount": 0,
+  "rule_era": "nov13_any_grey",
+  "reliability": "plausible",
+  "notes": "Post #24 by Raven, 12:13 CET. It reads as an example and may be a restatement rather than a new run. Mobs 29-30 are grey to 38 but not to 36."
+ },
+ {
+  "id": 4,
+  "date": "2026-11-14",
+  "source_url": "https://eu.forums.blizzard.com/en/wow/t/so-me-and-my-party-get-no-exp-if-someone-has-mobs-that-are-grey-in-dungeons-now/642741?page=2",
+  "quote": "lvl 38 ... others around 32-33 ... Dalaran dungeon ... no one got XP (this morning)",
+  "party_levels": [
+   32,
+   33,
+   38
+  ],
+  "dungeon": "City of Dalaran",
+  "mob_levels": [],
+  "elite": null,
+  "outcome": "0 XP for whole party",
+  "xp_amount": 0,
+  "rule_era": "nov13_any_grey",
+  "reliability": "plausible",
+  "notes": "Post #25 by Seeli, 12:36 CET. Paraphrased, not verbatim. Method.gg gives Dalaran's range as 28-33. Mob levels weren't stated."
+ },
+ {
+  "id": 5,
+  "date": "2026-11-14",
+  "source_url": "https://eu.forums.blizzard.com/en/wow/t/so-me-and-my-party-get-no-exp-if-someone-has-mobs-that-are-grey-in-dungeons-now/642741?page=3",
+  "quote": "one DPS slightly above suggested level ... none of the group got XP",
+  "party_levels": [],
+  "dungeon": "Wailing Caverns",
+  "mob_levels": [],
+  "elite": null,
+  "outcome": "0 XP for whole party",
+  "xp_amount": 0,
+  "rule_era": "nov13_any_grey",
+  "reliability": "plausible",
+  "notes": "Anzaman, 16:24 CET. Paraphrased. No levels given."
+ },
+ {
+  "id": 6,
+  "date": "2026-11-14",
+  "source_url": "https://eu.forums.blizzard.com/en/wow/t/so-me-and-my-party-get-no-exp-if-someone-has-mobs-that-are-grey-in-dungeons-now/642741?page=4",
+  "quote": "no XP except on bosses (because they have a higher level)",
+  "party_levels": [
+   14,
+   15,
+   21
+  ],
+  "dungeon": "unnamed low dungeon",
+  "mob_levels": [],
+  "elite": null,
+  "outcome": "0 XP from trash; XP from bosses",
+  "xp_amount": 0,
+  "rule_era": "nov13_any_grey",
+  "reliability": "plausible",
+  "notes": "Hoth, 19:10 CET. Party was 14-15 with a level 21 tank. Classic grey cutoff for 21 is 14 or lower. A good per-mob test: higher-level bosses still gave XP."
+ },
+ {
+  "id": 7,
+  "date": "2026-11-14",
+  "source_url": "https://us.forums.blizzard.com/en/wow/t/2415302?page=2",
+  "quote": "my whole group not getting xp cause of me",
+  "party_levels": [
+   19
+  ],
+  "dungeon": "Ragefire Chasm",
+  "mob_levels": [],
+  "elite": null,
+  "outcome": "0 XP for whole party after a member dinged",
+  "xp_amount": 0,
+  "rule_era": "nov13_any_grey",
+  "reliability": "plausible",
+  "notes": "Timo, post #31. The poster was level 18 and dinged 19 mid-run, after which about 20-25 grey mobs gave nobody XP. Shows the threshold uses current level, not level at entry. Other members' levels weren't given."
+ },
+ {
+  "id": 8,
+  "date": "2026-11-18",
+  "source_url": "https://egamers.io/?p=129591",
+  "quote": "When any group member was too high a level to get experience from the monsters, the whole group got none.",
+  "party_levels": [
+   37
+  ],
+  "dungeon": "Excavation Site: Wetlands",
+  "mob_levels": [],
+  "elite": null,
+  "outcome": "0 XP for whole party",
+  "xp_amount": 0,
+  "rule_era": "nov13_any_grey",
+  "reliability": "plausible",
+  "notes": "An eGamers article describing one group with a level 37 member. Method.gg gives the dungeon's range as 24-29."
+ },
+ {
+  "id": 9,
+  "date": "2026-11-14",
+  "source_url": "https://us.forums.blizzard.com/en/wow/t/2415302",
+  "quote": "a level 27 being in the group is going to make everyone else get zero XP",
+  "party_levels": [
+   27
+  ],
+  "dungeon": "Shadowfang Keep",
+  "mob_levels": [],
+  "elite": null,
+  "outcome": "0 XP until Odo the Blindwatcher (predicted)",
+  "xp_amount": 0,
+  "rule_era": "nov13_any_grey",
+  "reliability": "unclear",
+  "notes": "Hieb, 05:20. Reads as a prediction rather than an observed run."
+ },
+ {
+  "id": 10,
+  "date": "2026-11-14",
+  "source_url": "https://us.forums.blizzard.com/en/wow/t/2415302",
+  "quote": "A level 19 shouldn't torpedo a level 13, that is just silly.",
+  "party_levels": [
+   13,
+   19
+  ],
+  "dungeon": "unnamed",
+  "mob_levels": [],
+  "elite": null,
+  "outcome": "0 XP (complaint, likely hypothetical)",
+  "xp_amount": 0,
+  "rule_era": "nov13_any_grey",
+  "reliability": "unclear",
+  "notes": "Thread opening post by wayneglows, 05:01."
+ },
+ {
+  "id": 11,
+  "date": "2026-11-14",
+  "source_url": "https://us.forums.blizzard.com/en/wow/t/2415302?page=2",
+  "quote": "Everyone in the group was level 25+, except the one level 18.",
+  "party_levels": [
+   18,
+   25,
+   30
+  ],
+  "dungeon": "Ruins of Lordaeron",
+  "mob_levels": [],
+  "elite": null,
+  "outcome": "implied: level 18 got no XP",
+  "rule_era": "nov13_any_grey",
+  "reliability": "unclear",
+  "notes": "RogueRequest, post #32. The outcome wasn't stated explicitly."
+ },
+ {
+  "id": 12,
+  "date": "2026-11-14",
+  "source_url": "https://us.forums.blizzard.com/en/wow/t/2415302",
+  "quote": "at least one or two of them are for basically nothing",
+  "party_levels": [
+   38
+  ],
+  "dungeon": "Scarlet Monastery (all wings)",
+  "mob_levels": [],
+  "elite": null,
+  "outcome": "near-zero XP in lower wings (predicted)",
+  "rule_era": "nov13_any_grey",
+  "reliability": "unclear",
+  "notes": "Ruro, 05:07. Assumes a Cathedral-level (38+) member."
+ },
+ {
+  "id": 13,
+  "date": "2026-11-14",
+  "source_url": "https://www.icy-veins.com/wow-forever/news/wow-forever-players-push-back-on-zero-xp-for-trivial-dungeon-enemies/",
+  "quote": "The xp change to grey mobs makes no sense, example: The Stockades and my 31 warlock",
+  "party_levels": [
+   31
+  ],
+  "dungeon": "The Stockade",
+  "mob_levels": [],
+  "elite": null,
+  "outcome": "implied XP loss for the group (not stated)",
+  "rule_era": "nov13_any_grey",
+  "reliability": "unclear",
+  "notes": "Title of a Reddit post, via Icy Veins. Classic grey cutoff for 31 is 23 or lower."
+ },
+ {
+  "id": 14,
+  "date": "2026-11-14",
+  "source_url": "https://www.warcrafttavern.com/forever/news/wow-forever-players-reporting-dungeons-giving-no-exp-after-recent-change/",
+  "quote": "some of the earlier trash mobs are as low as level 34, and the recommended level range is 37-46",
+  "party_levels": [],
+  "dungeon": "Razorfen Downs",
+  "mob_levels": [
+   34
+  ],
+  "elite": null,
+  "outcome": "implied: early trash gives 0 XP to in-range groups",
+  "rule_era": "nov13_any_grey",
+  "reliability": "unclear",
+  "notes": "Reddit user tiny-tippy, via Warcraft Tavern. This is mob-level data, not a logged outcome. Daemonic on the US forum claims RFD's first mobs are 25, which conflicts."
+ },
+ {
+  "id": 15,
+  "date": "2026-11-14",
+  "source_url": "https://eu.forums.blizzard.com/en/wow/t/so-me-and-my-party-get-no-exp-if-someone-has-mobs-that-are-grey-in-dungeons-now/642741/31",
+  "quote": "this also affects any mobs outside of dungeons in the open world if you are in a group",
+  "party_levels": [],
+  "dungeon": "open world",
+  "mob_levels": [],
+  "elite": null,
+  "outcome": "0 XP when grouped (claimed)",
+  "xp_amount": 0,
+  "rule_era": "nov13_any_grey",
+  "reliability": "unclear",
+  "notes": "Lukas, 13:18 CET, said this was after testing. Raven (15:30) and Warcraft Tavern's unnamed Reddit users said the same. Blizzard's text limits the rule to dungeons."
+ },
+ {
+  "id": 16,
+  "date": "2026-11-13",
+  "source_url": "https://eu.forums.blizzard.com/en/wow/t/so-me-and-my-party-get-no-exp-if-someone-has-mobs-that-are-grey-in-dungeons-now/642741?page=2",
+  "quote": "got XP yesterday although mobs were all grey for a friend",
+  "party_levels": [],
+  "dungeon": "unnamed",
+  "mob_levels": [],
+  "elite": null,
+  "outcome": "got XP",
+  "rule_era": "before_nov13",
+  "reliability": "unclear",
+  "notes": "DonGeibla, post #26, paraphrased. Probably from before the hotfix, or from an instance already underway."
+ },
+ {
+  "id": 17,
+  "date": "2026-11-10",
+  "source_url": "https://www.iggm.com/news/wow-forever-dungeon-xp-changes-and-debate",
+  "quote": "individual enemies were providing around 45 XP each",
+  "party_levels": [],
+  "dungeon": "Blackfathom Deeps",
+  "mob_levels": [],
+  "elite": null,
+  "outcome": "got XP",
+  "xp_amount": 45,
+  "rule_era": "before_nov13",
+  "reliability": "plausible",
+  "notes": "IGGM, Nov 11, paraphrasing one player. About 7,000 XP from a one-hour run. Probably after the Nov 8 +50% hotfix, but that isn't confirmed. No levels given."
+ },
+ {
+  "id": 18,
+  "date": "2026-09-23",
+  "source_url": "https://us.forums.blizzard.com/en/wow/t/2359222",
+  "quote": "you cannot give us 36 XP for killing elites in dungeons",
+  "party_levels": [],
+  "dungeon": "unnamed (beta)",
+  "mob_levels": [],
+  "elite": true,
+  "outcome": "got XP",
+  "xp_amount": 36,
+  "rule_era": "before_nov13",
+  "reliability": "plausible",
+  "notes": "Beta, before the Oct 8 +20% and Nov 8 +50% changes. Dated about Sept 23 from neighbouring thread IDs. A reply blames untuned dungeons. Levels and party size unknown."
+ },
+ {
+  "id": 19,
+  "date": "2026-11-10",
+  "source_url": "https://us.forums.blizzard.com/en/wow/t/2410049",
+  "quote": "I did a nearly full clear of City of Dalaran and only got 25% of my level.",
+  "party_levels": [],
+  "dungeon": "City of Dalaran",
+  "mob_levels": [],
+  "elite": null,
+  "outcome": "got XP (25% of a level, quests unclear)",
+  "rule_era": "before_nov13",
+  "reliability": "plausible",
+  "notes": "Brotagonist, 20:05. The character's level isn't given."
+ },
+ {
+  "id": 20,
+  "date": "2026-11-08",
+  "source_url": "https://eu.forums.blizzard.com/en/wow/t/640598",
+  "quote": "Dalaran example went from 2 bars to 3",
+  "party_levels": [],
+  "dungeon": "City of Dalaran",
+  "mob_levels": [],
+  "elite": null,
+  "outcome": "got XP (about 2 to 3 bars per run after +50%)",
+  "rule_era": "before_nov13",
+  "reliability": "unclear",
+  "notes": "Pich, reply #3, paraphrased. Possibly arithmetic rather than a measured run."
+ },
+ {
+  "id": 21,
+  "date": "2026-10-11",
+  "source_url": "https://us.forums.blizzard.com/en/wow/t/lets-end-this-dungeon-xp-argument-with-real-numbers-updates-and-evidences/2379420",
+  "quote": "80% initial reduction + 20% subsequent buff = 76% net reduction in dungeon mob XP",
+  "party_levels": [],
+  "dungeon": "The Deadmines (full run, beta)",
+  "mob_levels": [],
+  "elite": null,
+  "outcome": "got XP: about 4,000 kill XP per full run vs 17,000 in Classic Anniversary",
+  "xp_amount": 4000,
+  "rule_era": "before_nov13",
+  "reliability": "plausible",
+  "notes": "LiWei, based on linked videos. Beta, after Oct 8 and before the Nov 8 +50%."
+ },
+ {
+  "id": 22,
+  "date": "2026-10-11",
+  "source_url": "https://us.forums.blizzard.com/en/wow/t/lets-end-this-dungeon-xp-argument-with-real-numbers-updates-and-evidences/2379420",
+  "quote": "LVL 42: 10 min, 2.6 bars of 100k per level, 5 runs/hour",
+  "party_levels": [
+   42,
+   43
+  ],
+  "dungeon": "Scarlet Monastery Cathedral (mage spellcleave)",
+  "mob_levels": [],
+  "elite": true,
+  "outcome": "got XP: about 60-65k XP/hour",
+  "rule_era": "before_nov13",
+  "reliability": "unclear",
+  "notes": "From the thread's update section; whether it's beta or live is unclear. Bars may include quests. A 4-mage + 1 healer group."
+ },
+ {
+  "id": 23,
+  "date": "2026-11-10",
+  "source_url": "https://kami-labs.fr/en/wow-forever/niveaux-30-a-40-wow-forever-donjons-murlocs/",
+  "quote": "about 18,000 XP in 1h10 ... level 33 tank",
+  "party_levels": [
+   33
+  ],
+  "dungeon": "Scarlet Monastery Graveyard",
+  "mob_levels": [],
+  "elite": null,
+  "outcome": "got XP: about 15,000 XP/hour, no quests",
+  "rule_era": "before_nov13",
+  "reliability": "plausible",
+  "notes": "Kami-labs reporting a NOHITJEROME video. A group with no AoE and no mage."
+ },
+ {
+  "id": 24,
+  "date": "2026-11-10",
+  "source_url": "https://kami-labs.fr/en/wow-forever/niveaux-30-a-40-wow-forever-donjons-murlocs/",
+  "quote": "Leveling in: 1h 29m (23K XP/Hour)",
+  "party_levels": [
+   33
+  ],
+  "dungeon": "Witch Hill murlocs (open world, control)",
+  "mob_levels": [
+   36,
+   37
+  ],
+  "elite": false,
+  "outcome": "got XP: about 23k XP/hour solo",
+  "rule_era": "before_nov13",
+  "reliability": "plausible",
+  "notes": "Open-world control, not a dungeon. The figure is an addon readout from a video."
+ },
+ {
+  "id": 25,
+  "date": "2026-10-05",
+  "source_url": "https://www.icy-veins.com/wow-forever/news/nerfed-experience-gains-from-low-level-mobs-in-wow-forever/",
+  "quote": "Lower-level (green) enemies give 4%-20% less XP per kill",
+  "party_levels": [],
+  "dungeon": "open world (beta)",
+  "mob_levels": [],
+  "elite": false,
+  "outcome": "got XP: same as Classic for same-level mobs, 4-20% less for green mobs",
+  "rule_era": "before_nov13",
+  "reliability": "plausible",
+  "notes": "Reddit analysis by u/Deadness, via Icy Veins. Quote paraphrased by the fetcher. Blizzard's Zirene called it intended ('Not A Bug'). This affects any XP-amount model for green mobs."
+ }
+]

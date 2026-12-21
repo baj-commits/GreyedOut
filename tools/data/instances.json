@@ -1,0 +1,1545 @@
+[
+  {
+    "key": "ragefire_chasm",
+    "name_enUS": "Ragefire Chasm",
+    "client_map_name_enUS": "Ragefire Chasm",
+    "instanceIDs": [
+      389
+    ],
+    "areaID": 2437,
+    "names": {
+      "deDE": "Ragefireabgrund",
+      "frFR": "Gouffre de Ragefeu",
+      "esES": "Sima Ígnea",
+      "esMX": "Sima Ígnea",
+      "ptBR": "Cavernas Ígneas",
+      "ruRU": "Огненная пропасть",
+      "koKR": "성난불길 협곡",
+      "zhCN": "怒焰裂谷",
+      "zhTW": "怒焰裂谷",
+      "itIT": "Ragefire Chasm"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://www.wowhead.com/forever/zone=2437",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "hall_of_thanes",
+    "name_enUS": "The Hall of Thanes",
+    "client_map_name_enUS": "The Hall of Thanes",
+    "instanceIDs": [
+      3065
+    ],
+    "areaID": 16919,
+    "names": {
+      "deDE": "Die Halle der Thanen",
+      "frFR": "La salle des Thanes",
+      "esES": "El Salón de los Feudales",
+      "esMX": "El Salón de Señores Feudales",
+      "ptBR": "Salão dos Thanes",
+      "ruRU": "Чертоги танов",
+      "koKR": "영주의 전당",
+      "zhCN": "领主大厅",
+      "zhTW": "族長之廳",
+      "itIT": "The Hall of Thanes"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://github.com/Zanzagar/azeroth-aquarium/blob/ff5fa76/docs/research/instances-and-bosses.md (wago.tools Map/LFGDungeons/Difficulty CSV, build 1.60.1.71139)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://www.wowhead.com/forever/zone=16919",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "ruins_of_lordaeron",
+    "name_enUS": "Ruins of Lordaeron",
+    "client_map_name_enUS": "Ruins of Lordaeron",
+    "instanceIDs": [
+      2999
+    ],
+    "areaID": null,
+    "names": {
+      "deDE": "Ruinen von Lordaeron",
+      "frFR": "Ruines de Lordaeron",
+      "esES": "Ruinas de Lordaeron",
+      "esMX": "Ruinas de Lordaeron",
+      "ptBR": "Ruínas de Lordaeron",
+      "ruRU": "Руины Лордерона",
+      "koKR": "로데론의 폐허",
+      "zhCN": "洛丹伦废墟",
+      "zhTW": "羅德隆廢墟",
+      "itIT": "Ruins of Lordaeron"
+    },
+    "area_name_variants_not_map_names": {
+      "deDE": "Die Ruinen von Lordaeron"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://github.com/Zanzagar/azeroth-aquarium/blob/ff5fa76/docs/research/instances-and-bosses.md (wago.tools Map/LFGDungeons/Difficulty CSV, build 1.60.1.71139)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://github.com/TankerALane/fellowship-ledger/blob/89abb23/docs/verify-reports/forever-2026-12-08-ruins.txt",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "wailing_caverns",
+    "name_enUS": "Wailing Caverns",
+    "client_map_name_enUS": "Wailing Caverns",
+    "instanceIDs": [
+      43
+    ],
+    "areaID": 718,
+    "names": {
+      "deDE": "Höhlen des Wehklagens",
+      "frFR": "Cavernes des Lamentations",
+      "esES": "Cuevas de los Lamentos",
+      "esMX": "Cuevas de los Lamentos",
+      "ptBR": "Caverna Ululante",
+      "ruRU": "Пещеры Стенаний",
+      "koKR": "통곡의 동굴",
+      "zhCN": "哀嚎洞穴",
+      "zhTW": "哀嚎洞穴",
+      "itIT": "Wailing Caverns"
+    },
+    "area_name_variants_not_map_names": {
+      "deDE": "Die Höhlen des Wehklagens",
+      "frFR": "Cavernes des lamentations"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://www.wowhead.com/forever/zone=718",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "deadmines",
+    "name_enUS": "The Deadmines",
+    "client_map_name_enUS": "Deadmines",
+    "instanceIDs": [
+      36
+    ],
+    "areaID": 1581,
+    "names": {
+      "deDE": "Todesminen",
+      "frFR": "Mortemines",
+      "esES": "Minas de la Muerte",
+      "esMX": "Minas de la Muerte",
+      "ptBR": "Minas Mortas",
+      "ruRU": "Мертвые копи",
+      "koKR": "죽음의 폐광",
+      "zhCN": "死亡矿井",
+      "zhTW": "死亡礦坑",
+      "itIT": "Deadmines"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "Client Map name (GetInstanceInfo name) is \"Deadmines\", not \"The Deadmines\".",
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://www.wowhead.com/forever/zone=1581",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "shadowfang_keep",
+    "name_enUS": "Shadowfang Keep",
+    "client_map_name_enUS": "Shadowfang Keep",
+    "instanceIDs": [
+      33
+    ],
+    "areaID": 209,
+    "names": {
+      "deDE": "Burg Shadowfang",
+      "frFR": "Donjon d'Ombrecroc",
+      "esES": "Castillo de Colmillo Oscuro",
+      "esMX": "Castillo de Colmillo Oscuro",
+      "ptBR": "Bastilha da Presa Negra",
+      "ruRU": "Крепость Темного Клыка",
+      "koKR": "그림자송곳니 성채",
+      "zhCN": "影牙城堡",
+      "zhTW": "影牙城堡",
+      "itIT": "Shadowfang Keep"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://www.wowhead.com/forever/zone=209",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "stockade",
+    "name_enUS": "The Stockade",
+    "client_map_name_enUS": "Stormwind Stockade",
+    "instanceIDs": [
+      34
+    ],
+    "areaID": 717,
+    "names": {
+      "deDE": "Verlies von Stormwind",
+      "frFR": "Prison de Hurlevent",
+      "esES": "Mazmorras de Ventormenta",
+      "esMX": "Mazmorras de Ventormenta",
+      "ptBR": "Cárcere de Ventobravo",
+      "ruRU": "Тюрьма Штормграда",
+      "koKR": "스톰윈드 지하감옥",
+      "zhCN": "暴风城监狱",
+      "zhTW": "暴風城監獄",
+      "itIT": "Stormwind Stockade"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "Client Map name (GetInstanceInfo name) is \"Stormwind Stockade\", not \"The Stockade\".",
+      "frFR was \"Prison de Stormwind\" in 1.60.1.70450 (Polestar); \"Prison de Hurlevent\" in 70959 (spoken-wow) and in DeathNotificationLib Forever. Match both.",
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://www.wowhead.com/forever/zone=717",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "excavation_site_wetlands",
+    "name_enUS": "Excavation Site: Wetlands",
+    "client_map_name_enUS": "Excavation Site: Wetlands",
+    "instanceIDs": [
+      2998
+    ],
+    "areaID": null,
+    "names": {
+      "deDE": "Ausgrabungsstätte: Sumpfland",
+      "frFR": "Excavations : les Paluns",
+      "esES": "Excavación: Los Humedales",
+      "esMX": "Sitio de Excavación: Los Humedales",
+      "ptBR": "Sítio de Escavação: Pantanal",
+      "ruRU": "Раскопки: Болотина",
+      "koKR": "발굴 현장: 저습지",
+      "zhCN": "挖掘场：湿地",
+      "zhTW": "挖掘場：濕地",
+      "itIT": "Excavation Site: Wetlands"
+    },
+    "area_name_variants_not_map_names": {
+      "frFR": "Excavations : les Paluns"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "frFR/other strings contain U+00A0 (no-break space before \":\") or U+2019 (typographic apostrophe); compare exact client bytes.",
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://github.com/Zanzagar/azeroth-aquarium/blob/ff5fa76/docs/research/instances-and-bosses.md (wago.tools Map/LFGDungeons/Difficulty CSV, build 1.60.1.71139)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "blackfathom_deeps",
+    "name_enUS": "Blackfathom Deeps",
+    "client_map_name_enUS": "Blackfathom Deeps",
+    "instanceIDs": [
+      48
+    ],
+    "areaID": 719,
+    "names": {
+      "deDE": "Blackfathom-Tiefe",
+      "frFR": "Profondeurs de Brassenoire",
+      "esES": "Cavernas de Brazanegra",
+      "esMX": "Cavernas de Brazanegra",
+      "ptBR": "Profundezas Negras",
+      "ruRU": "Непроглядная Пучина",
+      "koKR": "검은심연 나락",
+      "zhCN": "黑暗深渊",
+      "zhTW": "黑澗深淵",
+      "itIT": "Blackfathom Deeps"
+    },
+    "area_name_variants_not_map_names": {
+      "koKR": "검은심연의 나락"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://github.com/TankerALane/fellowship-ledger/blob/89abb23/docs/verify-reports/forever-2026-11-12-1.11.txt",
+      "https://www.wowhead.com/forever/zone=719",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "city_of_dalaran",
+    "name_enUS": "City of Dalaran",
+    "client_map_name_enUS": "City of Dalaran",
+    "instanceIDs": [
+      2959
+    ],
+    "areaID": null,
+    "names": {
+      "deDE": "Dalaran",
+      "frFR": "Cité de Dalaran",
+      "esES": "Ciudad de Dalaran",
+      "esMX": "Ciudad de Dalaran",
+      "ptBR": "Dalaran",
+      "ruRU": "Даларан",
+      "koKR": "달라란",
+      "zhCN": "达拉然城",
+      "zhTW": "達拉然城",
+      "itIT": "City of Dalaran"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://github.com/Zanzagar/azeroth-aquarium/blob/ff5fa76/docs/research/instances-and-bosses.md (wago.tools Map/LFGDungeons/Difficulty CSV, build 1.60.1.71139)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "scarlet_monastery",
+    "name_enUS": "Scarlet Monastery",
+    "client_map_name_enUS": "Scarlet Monastery",
+    "wing": "Graveyard",
+    "instanceIDs": [
+      189
+    ],
+    "areaID": 796,
+    "names": {
+      "deDE": "Scharlachrotes Kloster",
+      "frFR": "Monastère écarlate",
+      "esES": "Monasterio Escarlata",
+      "esMX": "Monasterio Escarlata",
+      "ptBR": "Monastério Escarlate",
+      "ruRU": "Монастырь Алого ордена",
+      "koKR": "붉은십자군 수도원",
+      "zhCN": "血色修道院",
+      "zhTW": "血色修道院",
+      "itIT": "Scarlet Monastery"
+    },
+    "area_name_variants_not_map_names": {
+      "deDE": "Das Scharlachrote Kloster",
+      "ruRU": "Монастырь Алого Ордена"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "Wing shares map 189 with the other Scarlet Monastery wings; GetInstanceInfo() returns the same name and ID for every wing. Tell wings apart by entrance door, boss kills or GetSubZoneText(); for SM, C_Map.GetBestMapForUnit gives no map inside (fellowship-ledger).",
+      "Group-finder activity ID 805 (GroupFinderActivity, 1.60.1.70450; it is not a map ID).",
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://github.com/TankerALane/fellowship-ledger/blob/89abb23/docs/verify-reports/forever-2026-11-24-wings.txt (live, build 71309)",
+      "https://www.wowhead.com/forever/zone=796",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+      "https://github.com/TankerALane/fellowship-ledger/blob/89abb23/FellowshipLedger/Core/Wings.lua",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar/Dungeons/Finder.lua (GroupFinderActivity ids per wing, 1.60.1.70450)"
+    ],
+    "confidence": "high (ID); wing split by other means"
+  },
+  {
+    "key": "scarlet_monastery",
+    "name_enUS": "Scarlet Monastery",
+    "client_map_name_enUS": "Scarlet Monastery",
+    "wing": "Library",
+    "instanceIDs": [
+      189
+    ],
+    "areaID": 796,
+    "names": {
+      "deDE": "Scharlachrotes Kloster",
+      "frFR": "Monastère écarlate",
+      "esES": "Monasterio Escarlata",
+      "esMX": "Monasterio Escarlata",
+      "ptBR": "Monastério Escarlate",
+      "ruRU": "Монастырь Алого ордена",
+      "koKR": "붉은십자군 수도원",
+      "zhCN": "血色修道院",
+      "zhTW": "血色修道院",
+      "itIT": "Scarlet Monastery"
+    },
+    "area_name_variants_not_map_names": {
+      "deDE": "Das Scharlachrote Kloster",
+      "ruRU": "Монастырь Алого Ордена"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "Wing shares map 189 with the other Scarlet Monastery wings; GetInstanceInfo() returns the same name and ID for every wing. Tell wings apart by entrance door, boss kills or GetSubZoneText(); for SM, C_Map.GetBestMapForUnit gives no map inside (fellowship-ledger).",
+      "Group-finder activity ID 829 (GroupFinderActivity, 1.60.1.70450; it is not a map ID).",
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://github.com/TankerALane/fellowship-ledger/blob/89abb23/docs/verify-reports/forever-2026-11-24-wings.txt (live, build 71309)",
+      "https://www.wowhead.com/forever/zone=796",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+      "https://github.com/TankerALane/fellowship-ledger/blob/89abb23/FellowshipLedger/Core/Wings.lua",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar/Dungeons/Finder.lua (GroupFinderActivity ids per wing, 1.60.1.70450)"
+    ],
+    "confidence": "high (ID); wing split by other means"
+  },
+  {
+    "key": "scarlet_monastery",
+    "name_enUS": "Scarlet Monastery",
+    "client_map_name_enUS": "Scarlet Monastery",
+    "wing": "Armory",
+    "instanceIDs": [
+      189
+    ],
+    "areaID": 796,
+    "names": {
+      "deDE": "Scharlachrotes Kloster",
+      "frFR": "Monastère écarlate",
+      "esES": "Monasterio Escarlata",
+      "esMX": "Monasterio Escarlata",
+      "ptBR": "Monastério Escarlate",
+      "ruRU": "Монастырь Алого ордена",
+      "koKR": "붉은십자군 수도원",
+      "zhCN": "血色修道院",
+      "zhTW": "血色修道院",
+      "itIT": "Scarlet Monastery"
+    },
+    "area_name_variants_not_map_names": {
+      "deDE": "Das Scharlachrote Kloster",
+      "ruRU": "Монастырь Алого Ордена"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "Wing shares map 189 with the other Scarlet Monastery wings; GetInstanceInfo() returns the same name and ID for every wing. Tell wings apart by entrance door, boss kills or GetSubZoneText(); for SM, C_Map.GetBestMapForUnit gives no map inside (fellowship-ledger).",
+      "Group-finder activity ID 827 (GroupFinderActivity, 1.60.1.70450; it is not a map ID).",
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://github.com/TankerALane/fellowship-ledger/blob/89abb23/docs/verify-reports/forever-2026-11-24-wings.txt (live, build 71309)",
+      "https://www.wowhead.com/forever/zone=796",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+      "https://github.com/TankerALane/fellowship-ledger/blob/89abb23/FellowshipLedger/Core/Wings.lua",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar/Dungeons/Finder.lua (GroupFinderActivity ids per wing, 1.60.1.70450)"
+    ],
+    "confidence": "high (ID); wing split by other means"
+  },
+  {
+    "key": "scarlet_monastery",
+    "name_enUS": "Scarlet Monastery",
+    "client_map_name_enUS": "Scarlet Monastery",
+    "wing": "Cathedral",
+    "instanceIDs": [
+      189
+    ],
+    "areaID": 796,
+    "names": {
+      "deDE": "Scharlachrotes Kloster",
+      "frFR": "Monastère écarlate",
+      "esES": "Monasterio Escarlata",
+      "esMX": "Monasterio Escarlata",
+      "ptBR": "Monastério Escarlate",
+      "ruRU": "Монастырь Алого ордена",
+      "koKR": "붉은십자군 수도원",
+      "zhCN": "血色修道院",
+      "zhTW": "血色修道院",
+      "itIT": "Scarlet Monastery"
+    },
+    "area_name_variants_not_map_names": {
+      "deDE": "Das Scharlachrote Kloster",
+      "ruRU": "Монастырь Алого Ордена"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "Wing shares map 189 with the other Scarlet Monastery wings; GetInstanceInfo() returns the same name and ID for every wing. Tell wings apart by entrance door, boss kills or GetSubZoneText(); for SM, C_Map.GetBestMapForUnit gives no map inside (fellowship-ledger).",
+      "Group-finder activity ID 828 (GroupFinderActivity, 1.60.1.70450; it is not a map ID).",
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://github.com/TankerALane/fellowship-ledger/blob/89abb23/docs/verify-reports/forever-2026-11-24-wings.txt (live, build 71309)",
+      "https://www.wowhead.com/forever/zone=796",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+      "https://github.com/TankerALane/fellowship-ledger/blob/89abb23/FellowshipLedger/Core/Wings.lua",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar/Dungeons/Finder.lua (GroupFinderActivity ids per wing, 1.60.1.70450)"
+    ],
+    "confidence": "high (ID); wing split by other means"
+  },
+  {
+    "key": "gnomeregan",
+    "name_enUS": "Gnomeregan",
+    "client_map_name_enUS": "Gnomeregan",
+    "instanceIDs": [
+      90
+    ],
+    "areaID": 721,
+    "names": {
+      "deDE": "Gnomeregan",
+      "frFR": "Gnomeregan",
+      "esES": "Gnomeregan",
+      "esMX": "Gnomeregan",
+      "ptBR": "Gnomeregan",
+      "ruRU": "Гномреган",
+      "koKR": "놈리건",
+      "zhCN": "诺莫瑞根",
+      "zhTW": "諾姆瑞根",
+      "itIT": "Gnomeregan"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://www.wowhead.com/forever/zone=721",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "razorfen_kraul",
+    "name_enUS": "Razorfen Kraul",
+    "client_map_name_enUS": "Razorfen Kraul",
+    "instanceIDs": [
+      47
+    ],
+    "areaID": 491,
+    "names": {
+      "deDE": "Kral von Razorfen",
+      "frFR": "Kraal de Tranchebauge",
+      "esES": "Horado Rajacieno",
+      "esMX": "Horado Rajacieno",
+      "ptBR": "Urzal dos Tuscos",
+      "ruRU": "Лабиринты Иглошкурых",
+      "koKR": "가시덩굴 우리",
+      "zhCN": "剃刀沼泽",
+      "zhTW": "剃刀沼澤",
+      "itIT": "Razorfen Kraul"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://www.wowhead.com/forever/zone=491",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "drowned_city",
+    "name_enUS": "The Drowned City",
+    "client_map_name_enUS": "The Drowned City",
+    "instanceIDs": [
+      2970
+    ],
+    "areaID": 16550,
+    "names": {
+      "deDE": "Die Versunkene Stadt",
+      "frFR": "La cité Submergée",
+      "esES": "La Ciudad Sumergida",
+      "esMX": "La Ciudad Anegada",
+      "ptBR": "A Cidade Afogada",
+      "ruRU": "Затонувший город",
+      "koKR": "가라앉은 도시",
+      "zhCN": "沉没之城",
+      "zhTW": "沉沒之城",
+      "itIT": "The Drowned City"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://github.com/Zanzagar/azeroth-aquarium/blob/ff5fa76/docs/research/instances-and-bosses.md (wago.tools Map/LFGDungeons/Difficulty CSV, build 1.60.1.71139)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://www.wowhead.com/forever/zone=16550",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "razorfen_downs",
+    "name_enUS": "Razorfen Downs",
+    "client_map_name_enUS": "Razorfen Downs",
+    "instanceIDs": [
+      129
+    ],
+    "areaID": 722,
+    "names": {
+      "deDE": "Hügel von Razorfen",
+      "frFR": "Souilles de Tranchebauge",
+      "esES": "Zahúrda Rajacieno",
+      "esMX": "Zahúrda Rajacieno",
+      "ptBR": "Urzal dos Mortos",
+      "ruRU": "Курганы Иглошкурых",
+      "koKR": "가시덩굴 구릉",
+      "zhCN": "剃刀高地",
+      "zhTW": "剃刀高地",
+      "itIT": "Razorfen Downs"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://www.wowhead.com/forever/zone=722",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "kroldok_stronghold",
+    "name_enUS": "Krol'dok Stronghold",
+    "client_map_name_enUS": "Krol'dok Stronghold",
+    "instanceIDs": [
+      3039
+    ],
+    "areaID": 16842,
+    "names": {
+      "deDE": "Feste Krol'dok",
+      "frFR": "Bastion Krol’dok",
+      "esES": "Bastión Krol'dok",
+      "esMX": "Bastión de Krol'dok",
+      "ptBR": "Fortaleza de Krol'Dok",
+      "ruRU": "Крепость Крол'док",
+      "koKR": "크롤도크 보루",
+      "zhCN": "克罗多克要塞",
+      "zhTW": "克羅多克要塞",
+      "itIT": "Krol'dok Stronghold"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "frFR/other strings contain U+00A0 (no-break space before \":\") or U+2019 (typographic apostrophe); compare exact client bytes.",
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://github.com/Zanzagar/azeroth-aquarium/blob/ff5fa76/docs/research/instances-and-bosses.md (wago.tools Map/LFGDungeons/Difficulty CSV, build 1.60.1.71139)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://github.com/gordcurrie/forever-run-tracker/blob/395cf92/DESIGN.md (live probe, build 71309)",
+      "https://www.wowhead.com/forever/zone=16842",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "uldaman",
+    "name_enUS": "Uldaman",
+    "client_map_name_enUS": "Uldaman",
+    "instanceIDs": [
+      70
+    ],
+    "areaID": 1337,
+    "names": {
+      "deDE": "Uldaman",
+      "frFR": "Uldaman",
+      "esES": "Uldaman",
+      "esMX": "Uldaman",
+      "ptBR": "Uldaman",
+      "ruRU": "Ульдаман",
+      "koKR": "울다만",
+      "zhCN": "奥达曼",
+      "zhTW": "奧達曼",
+      "itIT": "Uldaman"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://www.wowhead.com/forever/zone=1337",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "zulfarrak",
+    "name_enUS": "Zul'Farrak",
+    "client_map_name_enUS": "Zul'Farrak",
+    "instanceIDs": [
+      209
+    ],
+    "areaID": 1176,
+    "names": {
+      "deDE": "Zul'Farrak",
+      "frFR": "Zul'Farrak",
+      "esES": "Zul'Farrak",
+      "esMX": "Zul'Farrak",
+      "ptBR": "Zul'Farrak",
+      "ruRU": "Зул'Фаррак",
+      "koKR": "줄파락",
+      "zhCN": "祖尔法拉克",
+      "zhTW": "祖爾法拉克",
+      "itIT": "Zul'Farrak"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://www.wowhead.com/forever/zone=1176",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "maraudon",
+    "name_enUS": "Maraudon",
+    "client_map_name_enUS": "Maraudon",
+    "wing": "Wicked Grotto",
+    "instanceIDs": [
+      349
+    ],
+    "areaID": 2100,
+    "names": {
+      "deDE": "Maraudon",
+      "frFR": "Maraudon",
+      "esES": "Maraudon",
+      "esMX": "Maraudon",
+      "ptBR": "Maraudon",
+      "ruRU": "Мародон",
+      "koKR": "마라우돈",
+      "zhCN": "玛拉顿",
+      "zhTW": "瑪拉頓",
+      "itIT": "Maraudon"
+    },
+    "area_name_variants_not_map_names": {
+      "ruRU": "Марадон"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "Wing shares map 349 with the other Maraudon wings; GetInstanceInfo() returns the same name and ID for every wing. Tell wings apart by entrance door, boss kills or GetSubZoneText(); for SM, C_Map.GetBestMapForUnit gives no map inside (fellowship-ledger).",
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://www.wowhead.com/forever/zone=2100",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)"
+    ],
+    "confidence": "high (ID shared per Map rows + Polestar single entry); wing sharing inferred, not observed live for each wing"
+  },
+  {
+    "key": "maraudon",
+    "name_enUS": "Maraudon",
+    "client_map_name_enUS": "Maraudon",
+    "wing": "Foulspore Cavern",
+    "instanceIDs": [
+      349
+    ],
+    "areaID": 2100,
+    "names": {
+      "deDE": "Maraudon",
+      "frFR": "Maraudon",
+      "esES": "Maraudon",
+      "esMX": "Maraudon",
+      "ptBR": "Maraudon",
+      "ruRU": "Мародон",
+      "koKR": "마라우돈",
+      "zhCN": "玛拉顿",
+      "zhTW": "瑪拉頓",
+      "itIT": "Maraudon"
+    },
+    "area_name_variants_not_map_names": {
+      "ruRU": "Марадон"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "Wing shares map 349 with the other Maraudon wings; GetInstanceInfo() returns the same name and ID for every wing. Tell wings apart by entrance door, boss kills or GetSubZoneText(); for SM, C_Map.GetBestMapForUnit gives no map inside (fellowship-ledger).",
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://www.wowhead.com/forever/zone=2100",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)"
+    ],
+    "confidence": "high (ID shared per Map rows + Polestar single entry); wing sharing inferred, not observed live for each wing"
+  },
+  {
+    "key": "maraudon",
+    "name_enUS": "Maraudon",
+    "client_map_name_enUS": "Maraudon",
+    "wing": "Earth Song Falls",
+    "instanceIDs": [
+      349
+    ],
+    "areaID": 2100,
+    "names": {
+      "deDE": "Maraudon",
+      "frFR": "Maraudon",
+      "esES": "Maraudon",
+      "esMX": "Maraudon",
+      "ptBR": "Maraudon",
+      "ruRU": "Мародон",
+      "koKR": "마라우돈",
+      "zhCN": "玛拉顿",
+      "zhTW": "瑪拉頓",
+      "itIT": "Maraudon"
+    },
+    "area_name_variants_not_map_names": {
+      "ruRU": "Марадон"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "Wing shares map 349 with the other Maraudon wings; GetInstanceInfo() returns the same name and ID for every wing. Tell wings apart by entrance door, boss kills or GetSubZoneText(); for SM, C_Map.GetBestMapForUnit gives no map inside (fellowship-ledger).",
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://www.wowhead.com/forever/zone=2100",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)"
+    ],
+    "confidence": "high (ID shared per Map rows + Polestar single entry); wing sharing inferred, not observed live for each wing"
+  },
+  {
+    "key": "alcaz_prison",
+    "name_enUS": "Alcaz Prison",
+    "client_map_name_enUS": "Alcaz Prison",
+    "instanceIDs": [
+      2994
+    ],
+    "areaID": 16620,
+    "names": {
+      "deDE": "Gefängnis von Alcaz",
+      "frFR": "Prison d’Alcaz",
+      "esES": "Prisión de Alcaz",
+      "esMX": "Prisión de Alcaz",
+      "ptBR": "Prisão de Alcaz",
+      "ruRU": "Тюрьма Алькац",
+      "koKR": "알카즈 감옥",
+      "zhCN": "奥卡兹监狱",
+      "zhTW": "奧卡茲監獄",
+      "itIT": "Alcaz Prison"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "frFR/other strings contain U+00A0 (no-break space before \":\") or U+2019 (typographic apostrophe); compare exact client bytes.",
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://github.com/Zanzagar/azeroth-aquarium/blob/ff5fa76/docs/research/instances-and-bosses.md (wago.tools Map/LFGDungeons/Difficulty CSV, build 1.60.1.71139)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://www.wowhead.com/forever/zone=16620",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "sunken_temple",
+    "name_enUS": "Sunken Temple",
+    "client_map_name_enUS": "Sunken Temple",
+    "instanceIDs": [
+      109
+    ],
+    "areaID": 1477,
+    "names": {
+      "deDE": "Versunkener Tempel",
+      "frFR": "Temple englouti",
+      "esES": "Templo Sumergido",
+      "esMX": "Templo Sumergido",
+      "ptBR": "Templo Submerso",
+      "ruRU": "Затонувший храм",
+      "koKR": "가라앉은 사원",
+      "zhCN": "沉没的神庙",
+      "zhTW": "沉沒的神廟",
+      "itIT": "Sunken Temple"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://www.wowhead.com/forever/zone=1477",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "blackrock_depths",
+    "name_enUS": "Blackrock Depths",
+    "client_map_name_enUS": "Blackrock Depths",
+    "instanceIDs": [
+      230
+    ],
+    "areaID": 1584,
+    "names": {
+      "deDE": "Blackrocktiefen",
+      "frFR": "Profondeurs de Rochenoire",
+      "esES": "Profundidades de Roca Negra",
+      "esMX": "Profundidades de Roca Negra",
+      "ptBR": "Abismo Rocha Negra",
+      "ruRU": "Глубины Черной горы",
+      "koKR": "검은바위 나락",
+      "zhCN": "黑石深渊",
+      "zhTW": "黑石深淵",
+      "itIT": "Blackrock Depths"
+    },
+    "area_name_variants_not_map_names": {
+      "ruRU": "Глубины Черной Горы"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://www.wowhead.com/forever/zone=1584",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "blackmaw_hold",
+    "name_enUS": "Blackmaw Hold",
+    "client_map_name_enUS": "Blackmaw Hold",
+    "instanceIDs": [
+      2974
+    ],
+    "areaID": 16554,
+    "names": {
+      "deDE": "Die Schwarzschlundfeste",
+      "frFR": "Repaire des Noiregueules",
+      "esES": "Bastión Faucenegra",
+      "esMX": "Bastión Faucenegra",
+      "ptBR": "Gruta Bocanera",
+      "ruRU": "Крепость Черночревов",
+      "koKR": "검은아귀 요새",
+      "zhCN": "黑喉要塞",
+      "zhTW": "黑喉要塞",
+      "itIT": "Blackmaw Hold"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://github.com/Zanzagar/azeroth-aquarium/blob/ff5fa76/docs/research/instances-and-bosses.md (wago.tools Map/LFGDungeons/Difficulty CSV, build 1.60.1.71139)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://www.wowhead.com/forever/zone=16554",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "blackrock_spire",
+    "name_enUS": "Blackrock Spire",
+    "client_map_name_enUS": "Blackrock Spire",
+    "wing": "Lower",
+    "instanceIDs": [
+      229
+    ],
+    "areaID": 1583,
+    "names": {
+      "deDE": "Blackrockspitze",
+      "frFR": "Pic Rochenoire",
+      "esES": "Cumbre de Roca Negra",
+      "esMX": "Cumbre de Roca Negra",
+      "ptBR": "Pico da Rocha Negra",
+      "ruRU": "Вершина Черной горы",
+      "koKR": "검은바위 첨탑",
+      "zhCN": "黑石塔",
+      "zhTW": "黑石塔",
+      "itIT": "Blackrock Spire"
+    },
+    "area_name_variants_not_map_names": {
+      "ruRU": "Вершина Черной Горы"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "Wing shares map 229 with the other Blackrock Spire wings; GetInstanceInfo() returns the same name and ID for every wing. Tell wings apart by entrance door, boss kills or GetSubZoneText(); for SM, C_Map.GetBestMapForUnit gives no map inside (fellowship-ledger).",
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://www.wowhead.com/forever/zone=1583",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)"
+    ],
+    "confidence": "high (ID shared per Map rows + Polestar single entry); wing sharing inferred, not observed live for each wing"
+  },
+  {
+    "key": "blackrock_spire",
+    "name_enUS": "Blackrock Spire",
+    "client_map_name_enUS": "Blackrock Spire",
+    "wing": "Upper",
+    "instanceIDs": [
+      229
+    ],
+    "areaID": 1583,
+    "names": {
+      "deDE": "Blackrockspitze",
+      "frFR": "Pic Rochenoire",
+      "esES": "Cumbre de Roca Negra",
+      "esMX": "Cumbre de Roca Negra",
+      "ptBR": "Pico da Rocha Negra",
+      "ruRU": "Вершина Черной горы",
+      "koKR": "검은바위 첨탑",
+      "zhCN": "黑石塔",
+      "zhTW": "黑石塔",
+      "itIT": "Blackrock Spire"
+    },
+    "area_name_variants_not_map_names": {
+      "ruRU": "Вершина Черной Горы"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "Wing shares map 229 with the other Blackrock Spire wings; GetInstanceInfo() returns the same name and ID for every wing. Tell wings apart by entrance door, boss kills or GetSubZoneText(); for SM, C_Map.GetBestMapForUnit gives no map inside (fellowship-ledger).",
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://www.wowhead.com/forever/zone=1583",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)"
+    ],
+    "confidence": "high (ID shared per Map rows + Polestar single entry); wing sharing inferred, not observed live for each wing"
+  },
+  {
+    "key": "dire_maul",
+    "name_enUS": "Dire Maul",
+    "client_map_name_enUS": "Dire Maul",
+    "wing": "East",
+    "instanceIDs": [
+      429
+    ],
+    "areaID": 2557,
+    "names": {
+      "deDE": "Düsterbruch",
+      "frFR": "Hache-tripes",
+      "esES": "La Masacre",
+      "esMX": "La Masacre",
+      "ptBR": "Gládio Cruel",
+      "ruRU": "Забытый Город",
+      "koKR": "혈투의 전장",
+      "zhCN": "厄运之槌",
+      "zhTW": "厄運之槌",
+      "itIT": "Dire Maul"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "Wing shares map 429 with the other Dire Maul wings; GetInstanceInfo() returns the same name and ID for every wing. Tell wings apart by entrance door, boss kills or GetSubZoneText(); for SM, C_Map.GetBestMapForUnit gives no map inside (fellowship-ledger).",
+      "Group-finder activity ID 813 (GroupFinderActivity, 1.60.1.70450; it is not a map ID).",
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://www.wowhead.com/forever/zone=2557",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar/Dungeons/Finder.lua (GroupFinderActivity ids per wing, 1.60.1.70450)"
+    ],
+    "confidence": "high (ID shared; recordings of entries per wing all report this map)"
+  },
+  {
+    "key": "dire_maul",
+    "name_enUS": "Dire Maul",
+    "client_map_name_enUS": "Dire Maul",
+    "wing": "West",
+    "instanceIDs": [
+      429
+    ],
+    "areaID": 2557,
+    "names": {
+      "deDE": "Düsterbruch",
+      "frFR": "Hache-tripes",
+      "esES": "La Masacre",
+      "esMX": "La Masacre",
+      "ptBR": "Gládio Cruel",
+      "ruRU": "Забытый Город",
+      "koKR": "혈투의 전장",
+      "zhCN": "厄运之槌",
+      "zhTW": "厄運之槌",
+      "itIT": "Dire Maul"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "Wing shares map 429 with the other Dire Maul wings; GetInstanceInfo() returns the same name and ID for every wing. Tell wings apart by entrance door, boss kills or GetSubZoneText(); for SM, C_Map.GetBestMapForUnit gives no map inside (fellowship-ledger).",
+      "Group-finder activity ID 814 (GroupFinderActivity, 1.60.1.70450; it is not a map ID).",
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://www.wowhead.com/forever/zone=2557",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar/Dungeons/Finder.lua (GroupFinderActivity ids per wing, 1.60.1.70450)"
+    ],
+    "confidence": "high (ID shared; recordings of entries per wing all report this map)"
+  },
+  {
+    "key": "dire_maul",
+    "name_enUS": "Dire Maul",
+    "client_map_name_enUS": "Dire Maul",
+    "wing": "North",
+    "instanceIDs": [
+      429
+    ],
+    "areaID": 2557,
+    "names": {
+      "deDE": "Düsterbruch",
+      "frFR": "Hache-tripes",
+      "esES": "La Masacre",
+      "esMX": "La Masacre",
+      "ptBR": "Gládio Cruel",
+      "ruRU": "Забытый Город",
+      "koKR": "혈투의 전장",
+      "zhCN": "厄运之槌",
+      "zhTW": "厄運之槌",
+      "itIT": "Dire Maul"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "Wing shares map 429 with the other Dire Maul wings; GetInstanceInfo() returns the same name and ID for every wing. Tell wings apart by entrance door, boss kills or GetSubZoneText(); for SM, C_Map.GetBestMapForUnit gives no map inside (fellowship-ledger).",
+      "Group-finder activity ID 815 (GroupFinderActivity, 1.60.1.70450; it is not a map ID).",
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://www.wowhead.com/forever/zone=2557",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar/Dungeons/Finder.lua (GroupFinderActivity ids per wing, 1.60.1.70450)"
+    ],
+    "confidence": "high (ID shared; recordings of entries per wing all report this map)"
+  },
+  {
+    "key": "scholomance",
+    "name_enUS": "Scholomance",
+    "client_map_name_enUS": "Scholomance",
+    "instanceIDs": [
+      289
+    ],
+    "areaID": 2057,
+    "names": {
+      "deDE": "Scholomance",
+      "frFR": "Scholomance",
+      "esES": "Scholomance",
+      "esMX": "Scholomance",
+      "ptBR": "Scolomântia",
+      "ruRU": "Некроситет",
+      "koKR": "스칼로맨스",
+      "zhCN": "通灵学院",
+      "zhTW": "通靈學院",
+      "itIT": "Scholomance"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://www.wowhead.com/forever/zone=2057",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+    ],
+    "confidence": "high"
+  },
+  {
+    "key": "stratholme",
+    "name_enUS": "Stratholme",
+    "client_map_name_enUS": "Stratholme",
+    "wing": "Live (Main Gate)",
+    "instanceIDs": [
+      329
+    ],
+    "areaID": 2017,
+    "names": {
+      "deDE": "Stratholme",
+      "frFR": "Stratholme",
+      "esES": "Stratholme",
+      "esMX": "Stratholme",
+      "ptBR": "Stratholme",
+      "ruRU": "Стратхольм",
+      "koKR": "스트라솔름",
+      "zhCN": "斯坦索姆",
+      "zhTW": "斯坦索姆",
+      "itIT": "Stratholme"
+    },
+    "area_name_variants_not_map_names": {
+      "koKR": "스트라솔룸"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "Wing shares map 329 with the other Stratholme wings; GetInstanceInfo() returns the same name and ID for every wing. Tell wings apart by entrance door, boss kills or GetSubZoneText(); for SM, C_Map.GetBestMapForUnit gives no map inside (fellowship-ledger).",
+      "Group-finder activity ID 816 (GroupFinderActivity, 1.60.1.70450; it is not a map ID).",
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://www.wowhead.com/forever/zone=2017",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar/Dungeons/Finder.lua (GroupFinderActivity ids per wing, 1.60.1.70450)"
+    ],
+    "confidence": "high (ID shared; recordings of entries per wing all report this map)"
+  },
+  {
+    "key": "stratholme",
+    "name_enUS": "Stratholme",
+    "client_map_name_enUS": "Stratholme",
+    "wing": "Undead (Service Entrance)",
+    "instanceIDs": [
+      329
+    ],
+    "areaID": 2017,
+    "names": {
+      "deDE": "Stratholme",
+      "frFR": "Stratholme",
+      "esES": "Stratholme",
+      "esMX": "Stratholme",
+      "ptBR": "Stratholme",
+      "ruRU": "Стратхольм",
+      "koKR": "스트라솔름",
+      "zhCN": "斯坦索姆",
+      "zhTW": "斯坦索姆",
+      "itIT": "Stratholme"
+    },
+    "area_name_variants_not_map_names": {
+      "koKR": "스트라솔룸"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "Wing shares map 329 with the other Stratholme wings; GetInstanceInfo() returns the same name and ID for every wing. Tell wings apart by entrance door, boss kills or GetSubZoneText(); for SM, C_Map.GetBestMapForUnit gives no map inside (fellowship-ledger).",
+      "Group-finder activity ID 1603 (GroupFinderActivity, 1.60.1.70450; it is not a map ID).",
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://warcraft.wiki.gg/wiki/InstanceID (Classic table)",
+      "https://github.com/Polestar-Guides/polestar/tree/15cb918/addon (Polestar_<locale>/Names.lua R(\"map\") chunk, client Map table 1.60.1.70450)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://www.wowhead.com/forever/zone=2017",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar/Dungeons/Finder.lua (GroupFinderActivity ids per wing, 1.60.1.70450)"
+    ],
+    "confidence": "high (ID shared; recordings of entries per wing all report this map)"
+  },
+  {
+    "key": "shapers_terrace",
+    "name_enUS": "The Shaper's Terrace",
+    "client_map_name_enUS": "The Shaper's Terrace",
+    "instanceIDs": [
+      3001
+    ],
+    "areaID": null,
+    "names": {
+      "deDE": "Die Terrasse des Formers",
+      "frFR": "La terrasse du Façonneur",
+      "esES": "El Bancal del Creador",
+      "esMX": "El Bancal del Creador",
+      "ptBR": "O Terraço do Moldador",
+      "ruRU": "Терраса Создателя",
+      "koKR": "구체자의 정원",
+      "zhCN": "塑造者之台",
+      "zhTW": "塑造者殿堂",
+      "itIT": "The Shaper's Terrace"
+    },
+    "difficultyIDs": [
+      1,
+      0
+    ],
+    "notes": [
+      "itIT: Forever (Classic-family) client has no Italian locale as far as found; DeathNotificationLib itIT table = English. itIT value = enUS fallback, UNVERIFIED."
+    ],
+    "source_urls": [
+      "https://github.com/rusty-key/spoken-wow/blob/3276bad/addons/Spoken/Data/Dungeons.lua (client Map.MapName_lang, Forever 1.60.1.70959, via wago.tools)",
+      "https://github.com/Deathwing/DeathNotificationLib/tree/5016213/Instances (instance_to_id_<locale>.lua, IS_FOREVER block)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/addon/Polestar_Options/Dungeons/Options.lua (ROUTE: Map id per Forever dungeon)",
+      "https://github.com/Zanzagar/azeroth-aquarium/blob/ff5fa76/docs/research/instances-and-bosses.md (wago.tools Map/LFGDungeons/Difficulty CSV, build 1.60.1.71139)",
+      "https://github.com/Polestar-Guides/polestar/blob/15cb918/data/codex/entrances.json (players' in-game recordings of GetInstanceInfo map ids)",
+      "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+    ],
+    "confidence": "high"
+  }
+]

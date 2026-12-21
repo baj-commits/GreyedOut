@@ -32,10 +32,12 @@ read_globals = {
 	"UnitExists", "UnitName", "UnitLevel", "UnitClass", "UnitIsConnected", "UnitIsPlayer",
 	"UnitCanAttack", "UnitAffectingCombat", "UnitQuestTrivialLevelRange",
 	"IsInGroup", "IsInRaid", "GetNumGroupMembers", "LE_PARTY_CATEGORY_INSTANCE",
-	"InCombatLockdown", "GetInstanceInfo",
+	"InCombatLockdown", "GetInstanceInfo", "UnitIsUnit", "UnitEffectiveLevel", "GetSubZoneText", "GetMinimapZoneText",
+	"GetBuildInfo", "C_PlayerInfo", "UnitClassification",
 	-- Namespaces
 	"C_Timer", "C_ChatInfo", "C_ClassColor", "C_GameRules",
 	"SendChatMessage",
 }
 
 files["GreyedOut/Locales/"] = { max_line_length = false }
+files["GreyedOut/Data/"] = { max_line_length = false } -- generated: long localized-name lists

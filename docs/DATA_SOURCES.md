@@ -1,6 +1,8 @@
 # Greyed Out: data sources
 
-Research date: 2026-12-21. Game version checked: WoW Forever 1.60.1 (build 71542, FrameXML mirror dated 2026-12-18).
+Research date: 2026-12-21 (updated for v0.2.0 on 2026-12-22). Game version checked: WoW Forever 1.60.1 (build 71542, FrameXML mirror dated 2026-12-18).
+
+The research behind v0.2.0 (XP rules, an independent reference model, mob levels, instance IDs, player reports) is kept with the generator in `tools/data/` and `tools/oracle/`. [MATH.md](MATH.md) explains the model in plain English. **Section 8 lists every place where sources disagreed and what was decided.**
 
 Legend: **Verified** means confirmed in a primary source (Blizzard post or the client's own UI code) or in two independent secondary sources that agree. **Reported** means one secondary source. **Estimated** means we worked it out ourselves, and the addon labels it as an estimate.
 
@@ -18,16 +20,18 @@ Legend: **Verified** means confirmed in a primary source (Blizzard post or the c
 | Combat log events aren't available to addons | Verified | Patch 12.0.0 API notes |
 | Chat is locked down during encounters (`C_ChatInfo.InChatMessagingLockdown`) | Verified | Patch 12.0.0 notes; `ChatInfoDocumentation.lua` |
 | `C_ChatInfo.SendChatMessage` (the global `SendChatMessage` is deprecated) | Verified | `ChatInfoDocumentation.lua`, `Blizzard_DeprecatedChatInfo` |
-| `UnitLevel`, `UnitClass`, `UnitName`, `UnitIsConnected`, `UnitCanAttack`, `UnitIsPlayer`, `UnitQuestTrivialLevelRange`, `GetInstanceInfo`, `C_GameRules.IsHardcoreActive`, `C_ClassColor.GetClassColor` | Verified | `Blizzard_APIDocumentationGenerated` in the forever branch |
+| `UnitLevel`, `UnitEffectiveLevel`, `UnitClass`, `UnitName`, `UnitIsConnected`, `UnitCanAttack`, `UnitIsPlayer`, `UnitQuestTrivialLevelRange`, `C_PlayerInfo.GetContentDifficultyCreatureForPlayer`, `GetInstanceInfo`, `GetSubZoneText`, `C_GameRules.IsHardcoreActive`, `C_ClassColor.GetClassColor` | Verified | `Blizzard_APIDocumentationGenerated` in the forever branch |
 | `GetNumGroupMembers`, `IsInGroup`, `IsInRaid`, `LE_PARTY_CATEGORY_INSTANCE` | Verified by use | Not in the generated docs, but called by Forever FrameXML (`UnitPopupSharedButtonMixins.lua`, `GamepadRadial.lua`) |
-| Events `GROUP_ROSTER_UPDATE`, `GROUP_JOINED`, `GROUP_LEFT`, `UNIT_LEVEL`, `PLAYER_LEVEL_UP`, `UNIT_CONNECTION`, `ZONE_CHANGED_NEW_AREA`, `PLAYER_ENTERING_WORLD`, `PLAYER_REGEN_ENABLED/DISABLED`, `ADDON_LOADED`, `PLAYER_LOGIN` | Verified | Generated API docs (`LiteralName`) |
+| Events `GROUP_ROSTER_UPDATE`, `GROUP_JOINED`, `GROUP_LEFT`, `UNIT_LEVEL`, `PLAYER_LEVEL_UP`, `UNIT_CONNECTION`, `ZONE_CHANGED_NEW_AREA`, `ZONE_CHANGED`, `ZONE_CHANGED_INDOORS`, `ENCOUNTER_END` (payload `encounterID, encounterName, …`), `PLAYER_ENTERING_WORLD`, `PLAYER_REGEN_ENABLED/DISABLED`, `ADDON_LOADED`, `PLAYER_LOGIN` | Verified | Generated API docs (`LiteralName`); `ENCOUNTER_END` also seen firing in Forever dungeons (forever-run-tracker probe, build 71309) |
+| `UnitIsUnit`, `UnitEffectiveLevel`, `GetSubZoneText`, `GetMinimapZoneText`, `GetBuildInfo` | Verified | `UnitDocumentation.lua`, `ZoneScriptDocumentation.lua`, `BuildDocumentation.lua` (forever branch) |
 | Settings API: `RegisterVerticalLayoutCategory`, `RegisterAddOnSetting(category, variable, key, table, type, name, default)`, `CreateCheckbox`, `CreateSlider`, `CreateSliderOptions`, `RegisterAddOnCategory`, `OpenToCategory(categoryID)` | Verified | `Blizzard_Settings_Shared/Blizzard_Settings.lua` (forever branch); [Settings API](https://warcraft.wiki.gg/wiki/Settings_API) |
 | Templates `DefaultPanelTemplate`, `UIPanelCloseButtonDefaultAnchors`, `InsetFrameTemplate`, `UIPanelButtonTemplate`, `WowStyle1DropdownTemplate`, `WowScrollBoxList`, `MinimalScrollBar` | Verified | `Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.xml`, `Blizzard_Menu/Mainline/MenuTemplates.xml`, `Blizzard_SharedXML/Shared/Scroll/*` (all loaded for the `camelot`/Forever game type) |
 | `TooltipDataProcessor.AddTooltipPostCall(Enum.TooltipDataType.Unit, …)` | Verified | `Blizzard_SharedXMLGame/Tooltip/TooltipDataHandler.lua`; used the same way by `Blizzard_PTRFeedback` |
 | Addon compartment (`AddonCompartmentFrame:RegisterAddon`) exists in Forever | Verified | `Blizzard_Minimap/Camelot/AddonCompartment.*` |
 | Difficulty colours `QuestDifficultyColors.standard/difficult/impossible/trivial` | Verified | `Blizzard_FrameXMLBase/Constants.lua` |
-| The client colours a mob grey when `playerLevel - mobLevel > UnitQuestTrivialLevelRange("player")` | Verified | `Blizzard_FrameXMLUtil/Mainline/DifficultyUtil.lua` |
-| Every widget method the addon calls exists in the 1.60.1 widget API | Verified by test | [`tests/widget_methods.lua`](../tests/widget_methods.lua) is generated from `Simple*APIDocumentation.lua`, and the mock harness fails on any other method |
+| The client colours a mob grey when `UnitEffectiveLevel("player") - mobLevel > UnitQuestTrivialLevelRange("player")` | Verified | `Blizzard_FrameXMLUtil/Mainline/DifficultyUtil.lua` (`GetRelativeDifficultyColor`) |
+| The target frame colours attackable units with `C_PlayerInfo.GetContentDifficultyCreatureForPlayer(unit)` (`Enum.RelativeContentDifficulty.Trivial` = grey) | Verified | `Blizzard_UnitFrame/Mainline/TargetFrame.lua` (`CheckLevel`) |
+| Every widget method the addon calls exists in the 1.60.1 widget API | Verified by test | `tests/widget_methods.lua` is generated from `Simple*APIDocumentation.lua`, and the mock harness fails on any other method |
 
 ## 2. The group XP rule
 
@@ -41,18 +45,22 @@ Legend: **Verified** means confirmed in a primary source (Blizzard post or the c
 | It doesn't apply to instances that were already running when it was deployed | Verified | Kaivax post |
 | Earlier version (Nov 13 to 14): XP was removed if mobs were trivial (grey) to anyone | Verified | Wowhead; Warcraft Tavern |
 | No later change up to 2026-12-21 | Checked | Searched the December 2026 hotfix coverage and found no further change |
-| Dungeon **kill** XP raised 50% on Nov 8 (relative: from 40% to 60% of Classic Era) | Verified | [Icy Veins](https://www.icy-veins.com/wow-forever/news/wow-forever-players-blame-dungeon-xp-nerfs-for-toxic-groups-and-healer-shortages/); [guided.news](https://guided.news/en/news/wow-forever-dungeon-xp-boost-group-fix/) |
-| Individual XP: since an October beta fix, each character's own level against the enemy sets its own reward (not the group's highest) | Reported | guided.news, citing Josh Greenfield |
+| Dungeon **kill** XP raised 50% on Nov 8: "took dungeon kill XP from 40% of the values in Classic Era to 60% of the values in Classic Era". The addon uses **0.60** (`Rules.DUNGEON_KILL_MULTIPLIER`). | Verified (Blizzard post) | Kaivax, [US forums t/2406555 post #254](https://us.forums.blizzard.com/en/wow/t/2406555/254), 2026-11-10 9:35pm; [Icy Veins](https://www.icy-veins.com/wow-forever/news/wow-forever-players-blame-dungeon-xp-nerfs-for-toxic-groups-and-healer-shortages/); [guided.news](https://guided.news/en/news/wow-forever-dungeon-xp-boost-group-fix/). See section 8.1. |
+| Individual XP: since an October beta fix, each character's own level against the enemy sets its own reward (not the group's highest). Beta notes, Oct 8: "We've reverted the calculation to the Classic Era behavior, where only the individual's level matters." | Verified (Blizzard notes) | [Beta Development Notes, Oct 8](https://eu.forums.blizzard.com/en/wow/t/631316/5); guided.news, citing Josh Greenfield |
+| Vanilla kill XP formulas (base `45 + 5L`, +5%/level up to +20%, zero-difference table, party bonus 1/1/1.166/1.3/1.4, split by level share, rounding) | Verified (emulator source) | cmangos/mangos-classic `src/game/Tools/Formulas.h` and `Groups/Group.cpp`, commit `e3e1c68`; matches [warcraft.wiki.gg Mob experience](https://warcraft.wiki.gg/wiki/Mob_experience) |
+| Elites ×2.5 in 5-player dungeons (×2 elsewhere) | Emulator only (cmangos `45273322b`); the wiki calls 2.5 a community observation. **Estimate.** | cmangos `Formulas.h`; warcraft.wiki.gg |
 | The forum thread "The majority WANTS increased dungeon XP" (~6,900 replies) | Exists (linked by guided.news). Reply count **not verified** | n/a |
 
 ## 3. The individual grey rule
 
 | Fact | Status | Source |
 |---|---|---|
-| Grey mobs give that player no XP | Verified | [Warcraft Tavern XP guide](https://www.warcrafttavern.com/forever/guides/experience/) |
-| Grey level formula: 1–5: none; 6–39: `L − floor(L/10) − 5`; 40–59: `L − floor(L/5) − 1` | Long-standing formula, **not confirmed for Forever** | [warcraft.wiki.gg Mob experience](https://warcraft.wiki.gg/wiki/Mob_experience) (itself marked "not fully confirmed"); [games.gg](https://games.gg/world-of-warcraft/guides/wow-forever-no-xp-in-dungeons-why-grey-mobs-give-your-group-nothing/) table (10→4, 20→13, 30→22, 40→31, 50→39) |
-| Level 60 → grey at 47 | **Assumption** | The 40–59 formula extended to 60. TBC later changed it to 51. |
-| Runtime correction | Implemented | The addon reads `UnitQuestTrivialLevelRange("player")`, the value the client uses to colour mobs grey. It stores the result per level, and that stored value overrides the formula for those levels. `/greyed where` shows which source applies. |
+| Grey mobs give that player no XP, solo or grouped | Verified | cmangos `BaseGain` returns 0 when `IsTrivialLevelDifference` is true; [Warcraft Tavern XP guide](https://www.warcrafttavern.com/forever/guides/experience/); forum report (US t/2415267, a 33 got 0 XP in BFD "because the mobs were gray for me") |
+| Grey level = `L − trivialRange(L) − 1`, trivial range 4 (1–9), 5 (10–19), 6 (20–29), 7 (30–39), 8 (40–44), 9 (45–49), 10 (50–54), 11 (55–59), 12 (60) | Verified | cmangos `IsTrivialLevelDifference` (commit `b597760ac`: "identical result to array lookup found within client"); the Forever client's `DifficultyUtil.lua` uses the same comparison with `UnitQuestTrivialLevelRange`; [API_UnitQuestTrivialLevelRange](https://warcraft.wiki.gg/wiki/API_UnitQuestTrivialLevelRange) (50 → 10, 60 → 12) |
+| Same as the wiki formula (6–39: `L − floor(L/10) − 5`; 40–59: `L − floor(L/5) − 1`) for every level 1–59 | Verified (checked in tests) | [warcraft.wiki.gg Mob experience](https://warcraft.wiki.gg/wiki/Mob_experience) |
+| Level 60 → grey at **47** | Verified (client table + emulator) | The wiki's 51 is the Burning Crusade value. See section 8.3. |
+| Forever changed grey levels | No evidence (no patch note or hotfix mentions it) | Hotfix lists Nov 8 – Dec 18 checked |
+| Runtime check | Implemented | For your own character the addon reads `UnitQuestTrivialLevelRange("player")` (only when `UnitEffectiveLevel` equals `UnitLevel` and no level-up is pending) and uses it if it is within 2 levels of the table. In the tooltip it also asks `C_PlayerInfo.GetContentDifficultyCreatureForPlayer`. Other members always use the table. `/greyed where` shows which source applies. |
 
 ## 4. Hardcore ruleset
 
@@ -100,17 +108,103 @@ Primary list: [Wowhead "Dungeons overview" for Forever](https://www.wowhead.com/
 
 Locations and access notes: Wowhead and Icy Veins. Dalaran needs an attunement chain (Alliance: "An Alarming Request" in Southshore; Horde: "Key to the City" in Tarren Mill). Shaper's Terrace needs power crystals from Un'Goro. The Drowned City has an underwater entrance. The Hall of Thanes is in Alliance territory and Ruins of Lordaeron in Horde territory.
 
-## 6. Mob levels: all estimated
+## 6. Mob levels: real NPC levels
 
-No source gives verified per-mob levels for Forever dungeons. Wowhead and Icy Veins guides list bosses but not their levels, and warcraft.wiki.gg shows the retail versions of the original dungeons. So **every** mob band is estimated, the data marks it `estimated = true`, and the UI shows "estimate".
+Every dungeon and wing now lists its hostile NPC types with their level ranges and elite/boss flags. `tools/gen_dungeons.py` writes `Data/Dungeons.lua` from:
 
-The estimate rule (`Data.EstimateMobBand`):
+| Data | Source | Coverage |
+|---|---|---|
+| `tools/data/mob_levels.json` | Wowhead **Forever** zone NPC tabs (the level column of each zone's NPC list, e.g. [RFC](https://www.wowhead.com/forever/zone=2437)), scraped 2026-12-21. NPCs flagged as summons, adds or event-only are left out. | The 19 classic dungeons and all their wings (28 entries) |
+| `tools/data/mob_levels_new9.json` | warcraft.wiki.gg NPC infoboxes for each boss and trash type, cross-checked with Icy Veins, Warcraft Tavern, Method and Metaforge guides | The 9 new Forever dungeons |
 
-- `mobMin = max(1, min − 3)`: dungeon trash usually starts a few levels below the recommended minimum.
-- `mobMax = max`, plus 2 when `max` is 60, because endgame dungeons have level 61–62 elite bosses.
+Rules the generator follows:
 
-The addon assumes mob levels are spread evenly across the band. If you get real per-mob levels (from Wowhead NPC pages or your own `/greyed` checks in game), add them to the entry as `mobs = { { level = 17, count = 12 }, … }`. Calc then uses the exact data and the estimate label goes away.
+- **Weighting.** Spawn counts are not published, so each NPC type counts once, spread evenly over its level range. The data format accepts a `count` if real counts appear later.
+- **Elite.** Wowhead's "elite", "boss" and "rare" classifications count as elite. Dungeon rares are rare elites in Classic; this only changes amounts.
+- **Skull (`??`) bosses.** Wowhead Forever lists some UBRS bosses as "?? Boss". Their database level (60–62) is kept and they are flagged `skull`. In the tooltip a mob whose level reads `-1` is treated as level 63. Either way such a mob is never grey to anyone, and never 13+ levels below anyone, so it gives XP to everyone below 60.
+- **Unknown levels.** Bosses whose level is blank on the wiki (Umbra and Gill in The Drowned City, Kroog in Krol'dok, five bosses and five rares in Blackmaw Hold (10 of its 12), seven of Shaper's Terrace's 12) are **skipped**, not guessed. The generator prints each one and stores them as `unknownBosses`; the panel and `/greyed check` add "N boss(es) here have no published level and are not counted" for those dungeons. This can skew "bosses only" and the percentages there, but not eligibility for anyone up to 60 if those bosses are at least as high as the trash.
+- **Levels 61–62** (Shaper's Terrace, Dire Maul, Scholomance, Stratholme, UBRS) are kept.
+- `estimated = true` remains only as a fallback for an entry with no mob list. No entry uses it today.
 
-## 7. Instance IDs
+Resulting mob ranges (lowest–highest NPC):
 
-`classicMapID` values are the Classic Era instance IDs (RFC 389, WC 43, DM 36, SFK 33, Stockade 34, BFD 48, Gnomeregan 90, RFK 47, SM 189, RFD 129, Uldaman 70, ZF 209, Maraudon 349, ST 109, BRD 230, BRS 229, Dire Maul 429, Scholomance 289, Stratholme 329). They come from memory and are **unverified for Forever**. They are used only as a fallback when the instance name doesn't match. The new dungeons have no known IDs. The addon learns the real ID whenever a name match succeeds and saves it in `GreyedOutDB.learnedInstanceIDs`. Type `/greyed where` in a dungeon to see it.
+| Dungeon | Mobs | Dungeon | Mobs |
+|---|---|---|---|
+| Ragefire Chasm | 13–16 | Razorfen Downs | 34–42 |
+| The Hall of Thanes | 14–16 | Krol'dok Stronghold | 38–45 |
+| Ruins of Lordaeron | 15–20 | Uldaman | 35–47 |
+| Wailing Caverns | 17–22 | Zul'Farrak | 42–48 |
+| The Deadmines | 16–21 | Maraudon: Wicked Grotto / Foulspore / Earth Song Falls | 42–49 / 44–48 / 45–51 |
+| Shadowfang Keep | 18–26 | Alcaz Prison | 48–53 |
+| The Stockade | 23–29 | Sunken Temple | 45–55 |
+| Excavation Site: Wetlands | 26–31 | Blackrock Depths | 48–59 |
+| Blackfathom Deeps | 22–28 | Blackmaw Hold | 55–60 |
+| City of Dalaran | 28–33 | Blackrock Spire: Lower / Upper | 52–60 / 56–62 |
+| SM: Graveyard / Library / Armory / Cathedral | 30–34 / 33–37 / 35–40 / 37–42 | Shaper's Terrace | 58–62 |
+| Gnomeregan | 25–34 | Dire Maul: East / West / North | 54–59 / 55–61 / 57–62 |
+| Razorfen Kraul | 22–33 | Scholomance | 57–62 |
+| The Drowned City | 36–40 | Stratholme: Live / Undead | 55–62 / 55–62 |
+
+## 7. Instance IDs and names
+
+| Data | Status | Source |
+|---|---|---|
+| Instance IDs (8th return of `GetInstanceInfo`) for all 28 dungeons: the classic ones keep their Classic Era IDs (RFC 389, WC 43, DM 36, SFK 33, Stockade 34, BFD 48, Gnomeregan 90, RFK 47, SM 189, RFD 129, Uldaman 70, ZF 209, Maraudon 349, ST 109, BRD 230, BRS 229, Dire Maul 429, Scholomance 289, Stratholme 329); new: Hall of Thanes 3065, Ruins of Lordaeron 2999, Excavation Site 2998, Dalaran 2959, Drowned City 2970, Krol'dok 3039, Alcaz 2994, Blackmaw 2974, Shaper's Terrace 3001 | Verified (up to 6 sources agree; 14 confirmed by in-game recordings) | `tools/data/instances.json`: Polestar, spoken-wow, DeathNotificationLib, forever-run-tracker, fellowship-ledger addon data; warcraft.wiki.gg InstanceID |
+| Client instance names in deDE, frFR, esES, esMX, ptBR, ruRU, koKR, zhCN, zhTW | Verified (client `Map.MapName_lang`, 1.60.1.70959; two sources match on all 252 values) | spoken-wow `Data/Dungeons.lua`; DeathNotificationLib |
+| itIT | **Unverified** (no Italian Forever client found). English names are used. | n/a |
+| English client names differ from common names: "Deadmines", "Stormwind Stockade", "Sunken Temple" | Verified | Same |
+| Wings share one instance ID and name on Forever (SM 189, Dire Maul 429, Maraudon 349, BRS 229, Stratholme 329); inside SM `C_Map` returns no map | Verified (SM, DM, Strat); likely (Maraudon, BRS) | Polestar recordings; fellowship-ledger `Wings.lua` |
+| Wing detection hints: English subzone names per wing | **Unverified** for Forever (Classic layout, from memory). Only used as hints, together with NPC names from the mob data, boss kills, and subzones learned in game. | n/a |
+
+Detection order: verified instance ID → client name in any locale → IDs learned in game (`GreyedOutDB.learnedInstanceIDs`). For a winged instance: subzone text (including subzones learned in game, in any locale) → an NPC you mouse over that lives in only one wing → a boss kill → otherwise "pick your wing", showing the wing that fits the group best.
+
+## 8. Where sources disagreed, and what was decided
+
+### 8.1 Dungeon kill multiplier: 0.60, not ~0.36
+
+- `xp_rules.md` quoted Kaivax: "from 40% … to 60%" of Classic Era. The ground-truth research could not find that wording in a Blizzard post and listed player measurements of roughly 24% → 36%.
+- **Checked the primary source:** Kaivax, US forums, thread t/2406555 ("The majority WANTS increased dungeon XP"), **post #254, 2026-11-10 9:35pm**: the hotfix "took dungeon kill XP from 40% of the values in Classic Era to 60% of the values in Classic Era". (The page was read through a summarising fetch tool; the quoted wording, post number and date came back consistently.)
+- **Decision:** 0.60, in one constant (`Rules.DUNGEON_KILL_MULTIPLIER`). Every XP number in the UI is marked "~".
+- The lower player figures may include things Blizzard's 60% does not: the reported 4–20% cut for lower-level (green) mobs, the party split, and missing rested XP. They affect amounts only, never whether XP is zero.
+
+### 8.2 Mob levels of the 9 new dungeons: wiki levels, not guide estimates
+
+`mob_levels.json` had only `guide_estimate` values for the 9 new dungeons (Wowhead Forever publishes no levels for them). `mob_levels_new9.json` has real per-NPC levels from warcraft.wiki.gg. **Decision:** use `mob_levels_new9.json`.
+
+| Dungeon | Guide estimate (trash / bosses) | Wiki NPC levels (trash / bosses) |
+|---|---|---|
+| The Hall of Thanes | 13–16 / 15–18 | 14–15 / 14–16 |
+| Ruins of Lordaeron | 15–18 / 17–20 | 15–17 / 17–20 |
+| Excavation Site: Wetlands | 24–28 / 26–29 | 26–29 / 28–31 (above the advertised 24–29) |
+| City of Dalaran | 28–31 / 30–33 | 28–30 / 29–33 |
+| The Drowned City | 35–38 / 37–40 | 36–38 / 37–40 |
+| Krol'dok Stronghold | 40–44 / 42–45 | 38–42 / 42–45 (non-elite Twilight Peons at 38–39) |
+| Alcaz Prison | 48–51 / 50–53 | 48–49 / 50–53 |
+| Blackmaw Hold | 55–59 / 58–60 | 55–57 / 58–60 (several bosses unknown) |
+| Shaper's Terrace | 58–60 / 60–62 | 58–61 / 61–62 (several bosses unknown) |
+
+Where the wiki's instance page and its NPC pages disagree on a final boss's level (Dalaran 31 vs 33, Alcaz 51 vs 53, Blackmaw 57 vs 60), the NPC page is used.
+
+### 8.3 Grey level at 60: 47, not 51
+
+The wiki's level-60 grey level (51) is the Burning Crusade rule. The client's trivial table and the vanilla emulator's XP code both give 47, and `UnitQuestTrivialLevelRange` returns 12 at level 60. **Decision:** 47. It only matters for the grey colour; a 60 gets no kill XP anyway.
+
+### 8.4 Open world: no party rule by default
+
+`xp_rules.md` (section 5, step 3) suggests, as a conservative guess, that in the open world nobody gets XP when the mob is grey to the highest member. The reference model does not apply any party rule outside dungeons. Blizzard's beta note says a "vastly higher" member stops everyone's XP but gives no threshold, and only one player report (Barrens, Nov 16) supports the guess. **Decision:** off by default, matching the reference model and Blizzard's dungeon-only hotfix wording. It exists as an option (`worldGreyHighest`) in `Rules.MemberGetsXP`. The addon's tooltip and verdicts are for dungeons only, so players don't see a difference.
+
+### 8.5 Vanilla "half + 1" party penalty: not applied
+
+In the vanilla emulator, when the mob is grey to the highest member the others get roughly half. Forever's Oct 8 notes say "only the individual's level matters". **Decision:** each member's XP comes from their own level, with no penalty (same as the reference model). Amounts only.
+
+### 8.6 "38/34/31 vs level 29–30 elites → 0 XP for all"
+
+That outcome is the reliable forum report from Nov 14, made under the Nov 13 "trivial to anyone" rule. Under the current rule (since Nov 14/15) the gap is only 8–9, so the 34 and 31 get XP and only the 38 (for whom the mobs are grey) gets nothing. **Decision:** the addon follows the current rule. The test suite checks both: the Nov 13 rule reproduces "0 for all", and the current rule gives 0 / ~72–83 / ~88–97. No player report under the current rule exists yet.
+
+### 8.7 Razorfen Downs recommended range
+
+The mob research lists 40–50 (Wowhead's summary table). Wowhead's own RFD section and Icy Veins say 37–46. **Decision:** keep 37–46. Recommended ranges only affect the dungeon list's level fit, never XP.
+
+### 8.8 Rounding of worked examples
+
+`xp_rules.md` quotes unrounded amounts (e.g. 21.6). The server rounds each kill's XP before splitting it, so the addon (and the reference model) give 21 there. Both agree exactly.

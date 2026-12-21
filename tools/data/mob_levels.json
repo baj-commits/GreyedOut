@@ -1,0 +1,7438 @@
+{
+ "generated": "2026-12-21",
+ "game": "World of Warcraft: Forever 1.60.1",
+ "method": "Wowhead Forever zone NPC tabs scraped via browser (listview Level column). Classification 'boss' = dungeon boss (Wowhead lists them as Elite). Ranges exclude NPCs flagged excludedFromRange (summons, adds, event-only). eliteShareTrashTypes is share of trash NPC TYPES that are elite/rare, not spawn-weighted.",
+ "dungeons": [
+  {
+   "key": "RFC",
+   "name": "Ragefire Chasm",
+   "wing": null,
+   "recommendedRange": {
+    "min": 13,
+    "max": 18,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "wowheadZoneInfobox": "15-25",
+    "warcraftTavern": "13-18"
+   },
+   "npcs": [
+    {
+     "name": "Ragefire Trogg",
+     "id": 11318,
+     "minLevel": 13,
+     "maxLevel": 15,
+     "classification": "elite"
+    },
+    {
+     "name": "Ragefire Shaman",
+     "id": 11319,
+     "minLevel": 13,
+     "maxLevel": 15,
+     "classification": "elite"
+    },
+    {
+     "name": "Earthborer",
+     "id": 11320,
+     "minLevel": 13,
+     "maxLevel": 14,
+     "classification": "elite"
+    },
+    {
+     "name": "Molten Elemental",
+     "id": 11321,
+     "minLevel": 13,
+     "maxLevel": 15,
+     "classification": "elite"
+    },
+    {
+     "name": "Searing Blade Cultist",
+     "id": 11322,
+     "minLevel": 13,
+     "maxLevel": 15,
+     "classification": "elite"
+    },
+    {
+     "name": "Searing Blade Enforcer",
+     "id": 11323,
+     "minLevel": 13,
+     "maxLevel": 15,
+     "classification": "elite"
+    },
+    {
+     "name": "Searing Blade Warlock",
+     "id": 11324,
+     "minLevel": 13,
+     "maxLevel": 15,
+     "classification": "elite"
+    },
+    {
+     "name": "Maur Grimtotem",
+     "id": 11834,
+     "minLevel": 14,
+     "maxLevel": 14,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "quest corpse NPC"
+    },
+    {
+     "name": "Oggleflint",
+     "id": 11517,
+     "minLevel": 16,
+     "maxLevel": 16,
+     "classification": "boss"
+    },
+    {
+     "name": "Jergosh the Invoker",
+     "id": 11518,
+     "minLevel": 16,
+     "maxLevel": 16,
+     "classification": "boss"
+    },
+    {
+     "name": "Bazzalan",
+     "id": 11519,
+     "minLevel": 16,
+     "maxLevel": 16,
+     "classification": "boss",
+     "note": "Forever: type changed"
+    },
+    {
+     "name": "Taragaman the Hungerer",
+     "id": 11520,
+     "minLevel": 16,
+     "maxLevel": 16,
+     "classification": "boss"
+    }
+   ],
+   "trashMin": 13,
+   "trashMax": 15,
+   "bossMin": 16,
+   "bossMax": 16,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=2437",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "All trash 13-15 elite; all 4 bosses 16. Matches Classic.",
+   "eliteShareTrashTypes": 1.0,
+   "oldEstimate": {
+    "min": 10,
+    "max": 18
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 3,
+    "overallMax": -2
+   }
+  },
+  {
+   "key": "HOT",
+   "name": "The Hall of Thanes",
+   "wing": null,
+   "recommendedRange": {
+    "min": 13,
+    "max": 18,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "wowheadStrategyGuide": "13-20",
+    "warcraftWiki": "13-18",
+    "warcraftTavern": "13-20",
+    "icyVeins": "13-18"
+   },
+   "npcs": [
+    {
+     "name": "Dark Iron Looter",
+     "id": 263396,
+     "minLevel": 13,
+     "maxLevel": 16,
+     "classification": "elite",
+     "note": "level not published on Wowhead; estimated"
+    },
+    {
+     "name": "Dark Iron Engineer",
+     "id": 263397,
+     "minLevel": 13,
+     "maxLevel": 16,
+     "classification": "elite",
+     "note": "level not published on Wowhead; estimated"
+    },
+    {
+     "name": "Dark Iron Summoner",
+     "id": 263438,
+     "minLevel": 13,
+     "maxLevel": 16,
+     "classification": "elite",
+     "note": "level not published on Wowhead; estimated"
+    },
+    {
+     "name": "Lesser Stone Golem",
+     "id": 263466,
+     "minLevel": 13,
+     "maxLevel": 16,
+     "classification": "elite",
+     "note": "level not published on Wowhead; estimated"
+    },
+    {
+     "name": "Enraged Apparition",
+     "id": 263389,
+     "minLevel": 13,
+     "maxLevel": 16,
+     "classification": "elite",
+     "note": "level not published on Wowhead; estimated"
+    },
+    {
+     "name": "Tormented Soul",
+     "id": 263390,
+     "minLevel": 13,
+     "maxLevel": 16,
+     "classification": "elite",
+     "note": "level not published on Wowhead; estimated"
+    },
+    {
+     "name": "Bloodhound Runt",
+     "id": 263470,
+     "minLevel": 13,
+     "maxLevel": 16,
+     "classification": "normal",
+     "note": "level not published on Wowhead; estimated"
+    },
+    {
+     "name": "Faldrim Anvilmar",
+     "id": 261306,
+     "minLevel": 15,
+     "maxLevel": 18,
+     "classification": "boss",
+     "note": "level not published on Wowhead; estimated"
+    },
+    {
+     "name": "Magmatus",
+     "id": 261316,
+     "minLevel": 15,
+     "maxLevel": 18,
+     "classification": "boss",
+     "note": "level not published on Wowhead; estimated"
+    },
+    {
+     "name": "Plunder",
+     "id": 261311,
+     "minLevel": 15,
+     "maxLevel": 18,
+     "classification": "boss",
+     "note": "level not published on Wowhead; estimated"
+    },
+    {
+     "name": "Durgen Dirgehammer",
+     "id": 261319,
+     "minLevel": 15,
+     "maxLevel": 18,
+     "classification": "boss",
+     "note": "level not published on Wowhead; estimated"
+    }
+   ],
+   "trashMin": 13,
+   "trashMax": 16,
+   "bossMin": 15,
+   "bossMax": 18,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=16919",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+    "https://www.wowhead.com/forever/guide/hall-of-thanes-dungeon-overview-location-rewards",
+    "https://warcraft.wiki.gg/wiki/The_Hall_of_Thanes",
+    "https://www.warcrafttavern.com/forever/guides/hall-of-thanes/"
+   ],
+   "source_kind": "guide_estimate",
+   "notes": "NEW dungeon. Wowhead Forever lists these NPCs (ids real) but publishes NO levels (blank level column, empty Quick Facts, tooltip API shows only 'Humanoid (Elite)'). Levels are an estimate: trash recMin..recMax-2, bosses recMin+2..recMax, mirroring RFC (same 13-18 band: trash 13-15, bosses 16). Fiery Assistant 263467 is a summon. Blizzard says no level scaling in Forever, so levels are fixed but unknown.",
+   "eliteShareTrashTypes": 0.86,
+   "oldEstimate": {
+    "min": 10,
+    "max": 18
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 3,
+    "overallMax": 0
+   }
+  },
+  {
+   "key": "ROL",
+   "name": "Ruins of Lordaeron",
+   "wing": null,
+   "recommendedRange": {
+    "min": 15,
+    "max": 20,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "warcraftTavern": "15-22",
+    "icyVeins": "15-20"
+   },
+   "npcs": [
+    {
+     "name": "(trash, unnamed in sources)",
+     "id": null,
+     "minLevel": 15,
+     "maxLevel": 18,
+     "classification": "elite",
+     "note": "estimated"
+    },
+    {
+     "name": "Witherfang",
+     "id": null,
+     "minLevel": 17,
+     "maxLevel": 20,
+     "classification": "boss",
+     "note": "estimated"
+    },
+    {
+     "name": "The Baron",
+     "id": null,
+     "minLevel": 17,
+     "maxLevel": 20,
+     "classification": "boss",
+     "note": "estimated"
+    },
+    {
+     "name": "Viktor the Vile",
+     "id": null,
+     "minLevel": 17,
+     "maxLevel": 20,
+     "classification": "boss",
+     "note": "estimated"
+    },
+    {
+     "name": "The Abandoned",
+     "id": null,
+     "minLevel": 17,
+     "maxLevel": 20,
+     "classification": "boss",
+     "note": "estimated"
+    },
+    {
+     "name": "Bjork",
+     "id": null,
+     "minLevel": 17,
+     "maxLevel": 20,
+     "classification": "boss",
+     "note": "estimated"
+    },
+    {
+     "name": "Rath'mael",
+     "id": null,
+     "minLevel": 17,
+     "maxLevel": 20,
+     "classification": "boss",
+     "note": "estimated"
+    }
+   ],
+   "trashMin": 15,
+   "trashMax": 18,
+   "bossMin": 17,
+   "bossMax": 20,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=16611",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+    "https://www.warcrafttavern.com/forever/guides/the-ruins-of-lordaeron/"
+   ],
+   "source_kind": "guide_estimate",
+   "notes": "NEW dungeon; no published mob levels (Wowhead blank). Estimate trash recMin..recMax-2, bosses recMin+2..recMax. Wowhead comment: dungeon finder opens at 15, 17+ comfortable.",
+   "eliteShareTrashTypes": 1.0,
+   "oldEstimate": {
+    "min": 12,
+    "max": 20
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 3,
+    "overallMax": 0
+   }
+  },
+  {
+   "key": "WC",
+   "name": "Wailing Caverns",
+   "wing": null,
+   "recommendedRange": {
+    "min": 15,
+    "max": 25,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "wowheadZoneInfobox": "17-27",
+    "warcraftTavern": "15-24"
+   },
+   "npcs": [
+    {
+     "name": "Deviate Guardian",
+     "id": 3637,
+     "minLevel": 18,
+     "maxLevel": 19,
+     "classification": "elite"
+    },
+    {
+     "name": "Deviate Ravager",
+     "id": 3636,
+     "minLevel": 18,
+     "maxLevel": 19,
+     "classification": "elite"
+    },
+    {
+     "name": "Deviate Crocolisk",
+     "id": 5053,
+     "minLevel": 18,
+     "maxLevel": 19,
+     "classification": "normal"
+    },
+    {
+     "name": "Deviate Adder",
+     "id": null,
+     "minLevel": 18,
+     "maxLevel": 19,
+     "classification": "elite"
+    },
+    {
+     "name": "Deviate Python",
+     "id": null,
+     "minLevel": 18,
+     "maxLevel": 19,
+     "classification": "normal"
+    },
+    {
+     "name": "Evolving Ectoplasm",
+     "id": null,
+     "minLevel": 17,
+     "maxLevel": 18,
+     "classification": "elite"
+    },
+    {
+     "name": "Druid of the Fang",
+     "id": 3840,
+     "minLevel": 19,
+     "maxLevel": 20,
+     "classification": "elite"
+    },
+    {
+     "name": "Deviate Viper",
+     "id": 5755,
+     "minLevel": 19,
+     "maxLevel": 20,
+     "classification": "elite"
+    },
+    {
+     "name": "Deviate Shambler",
+     "id": null,
+     "minLevel": 19,
+     "maxLevel": 20,
+     "classification": "elite"
+    },
+    {
+     "name": "Deviate Dreadfang",
+     "id": 5056,
+     "minLevel": 20,
+     "maxLevel": 21,
+     "classification": "elite"
+    },
+    {
+     "name": "Deviate Venomwing",
+     "id": 5756,
+     "minLevel": 20,
+     "maxLevel": 21,
+     "classification": "elite"
+    },
+    {
+     "name": "Deviate Moccasin",
+     "id": null,
+     "minLevel": 20,
+     "maxLevel": 21,
+     "classification": "elite"
+    },
+    {
+     "name": "Deviate Lasher",
+     "id": null,
+     "minLevel": 19,
+     "maxLevel": 20,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "Naralex event spawn"
+    },
+    {
+     "name": "Nightmare Ectoplasm",
+     "id": null,
+     "minLevel": 20,
+     "maxLevel": 21,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "Naralex event spawn"
+    },
+    {
+     "name": "Disciple of Naralex",
+     "id": 3678,
+     "minLevel": 20,
+     "maxLevel": 20,
+     "classification": "elite",
+     "excludedFromRange": true,
+     "note": "escort NPC"
+    },
+    {
+     "name": "Deviate Faerie Dragon",
+     "id": 5912,
+     "minLevel": 20,
+     "maxLevel": 20,
+     "classification": "rare"
+    },
+    {
+     "name": "Lady Anacondra",
+     "id": 3671,
+     "minLevel": 20,
+     "maxLevel": 20,
+     "classification": "boss"
+    },
+    {
+     "name": "Kresh",
+     "id": 3653,
+     "minLevel": 20,
+     "maxLevel": 20,
+     "classification": "boss"
+    },
+    {
+     "name": "Lord Cobrahn",
+     "id": 3669,
+     "minLevel": 20,
+     "maxLevel": 20,
+     "classification": "boss"
+    },
+    {
+     "name": "Lord Pythas",
+     "id": 3670,
+     "minLevel": 21,
+     "maxLevel": 21,
+     "classification": "boss"
+    },
+    {
+     "name": "Skum",
+     "id": 3674,
+     "minLevel": 21,
+     "maxLevel": 21,
+     "classification": "boss"
+    },
+    {
+     "name": "Lord Serpentis",
+     "id": 3673,
+     "minLevel": 21,
+     "maxLevel": 21,
+     "classification": "boss"
+    },
+    {
+     "name": "Verdan the Everliving",
+     "id": 5775,
+     "minLevel": 21,
+     "maxLevel": 21,
+     "classification": "boss"
+    },
+    {
+     "name": "Mutanus the Devourer",
+     "id": 3654,
+     "minLevel": 22,
+     "maxLevel": 22,
+     "classification": "boss"
+    }
+   ],
+   "trashMin": 17,
+   "trashMax": 21,
+   "bossMin": 20,
+   "bossMax": 22,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=718",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "All Unchanged vs Classic. Trash 17-21.",
+   "eliteShareTrashTypes": 0.85,
+   "oldEstimate": {
+    "min": 12,
+    "max": 25
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 5,
+    "overallMax": -3
+   }
+  },
+  {
+   "key": "DM_VC",
+   "name": "The Deadmines",
+   "wing": null,
+   "recommendedRange": {
+    "min": 18,
+    "max": 23,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "wowheadZoneInfobox": "15-25",
+    "warcraftTavern": "17-26"
+   },
+   "npcs": [
+    {
+     "name": "Defias Watchman",
+     "id": 1725,
+     "minLevel": 16,
+     "maxLevel": 18,
+     "classification": "elite",
+     "note": "Forever: level changed"
+    },
+    {
+     "name": "Defias Miner",
+     "id": 598,
+     "minLevel": 17,
+     "maxLevel": 18,
+     "classification": "normal"
+    },
+    {
+     "name": "Defias Evoker",
+     "id": 1729,
+     "minLevel": 17,
+     "maxLevel": 18,
+     "classification": "elite"
+    },
+    {
+     "name": "Defias Overseer",
+     "id": 634,
+     "minLevel": 17,
+     "maxLevel": 18,
+     "classification": "elite"
+    },
+    {
+     "name": "Defias Strip Miner",
+     "id": 4416,
+     "minLevel": 18,
+     "maxLevel": 19,
+     "classification": "normal"
+    },
+    {
+     "name": "Defias Taskmaster",
+     "id": 4417,
+     "minLevel": 18,
+     "maxLevel": 19,
+     "classification": "elite"
+    },
+    {
+     "name": "Defias Wizard",
+     "id": 4418,
+     "minLevel": 18,
+     "maxLevel": 19,
+     "classification": "elite"
+    },
+    {
+     "name": "Goblin Craftsman",
+     "id": 1731,
+     "minLevel": 18,
+     "maxLevel": 19,
+     "classification": "elite"
+    },
+    {
+     "name": "Goblin Engineer",
+     "id": 622,
+     "minLevel": 18,
+     "maxLevel": 19,
+     "classification": "elite"
+    },
+    {
+     "name": "Goblin Woodcarver",
+     "id": 641,
+     "minLevel": 18,
+     "maxLevel": 19,
+     "classification": "elite"
+    },
+    {
+     "name": "Remote-Controlled Golem",
+     "id": 2520,
+     "minLevel": 18,
+     "maxLevel": 18,
+     "classification": "elite"
+    },
+    {
+     "name": "Defias Blackguard",
+     "id": 636,
+     "minLevel": 19,
+     "maxLevel": 20,
+     "classification": "elite"
+    },
+    {
+     "name": "Defias Pirate",
+     "id": 657,
+     "minLevel": 19,
+     "maxLevel": 20,
+     "classification": "elite"
+    },
+    {
+     "name": "Defias Squallshaper",
+     "id": 1732,
+     "minLevel": 19,
+     "maxLevel": 20,
+     "classification": "elite"
+    },
+    {
+     "name": "Goblin Shipbuilder",
+     "id": 3947,
+     "minLevel": 19,
+     "maxLevel": 20,
+     "classification": "elite"
+    },
+    {
+     "name": "Defias Companion",
+     "id": 3450,
+     "minLevel": 14,
+     "maxLevel": 15,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "parrot pet of pirates"
+    },
+    {
+     "name": "Miner Johnson",
+     "id": 3586,
+     "minLevel": 19,
+     "maxLevel": 19,
+     "classification": "rare"
+    },
+    {
+     "name": "Rhahk'Zor",
+     "id": 644,
+     "minLevel": 19,
+     "maxLevel": 19,
+     "classification": "boss"
+    },
+    {
+     "name": "Sneed's Shredder",
+     "id": null,
+     "minLevel": 20,
+     "maxLevel": 20,
+     "classification": "boss"
+    },
+    {
+     "name": "Sneed",
+     "id": null,
+     "minLevel": 20,
+     "maxLevel": 20,
+     "classification": "boss"
+    },
+    {
+     "name": "Gilnid",
+     "id": 1763,
+     "minLevel": 20,
+     "maxLevel": 20,
+     "classification": "boss"
+    },
+    {
+     "name": "Mr. Smite",
+     "id": 646,
+     "minLevel": 20,
+     "maxLevel": 20,
+     "classification": "boss"
+    },
+    {
+     "name": "Captain Greenskin",
+     "id": 647,
+     "minLevel": 20,
+     "maxLevel": 20,
+     "classification": "boss"
+    },
+    {
+     "name": "Cookie",
+     "id": 645,
+     "minLevel": 20,
+     "maxLevel": 20,
+     "classification": "boss"
+    },
+    {
+     "name": "Edwin VanCleef",
+     "id": 639,
+     "minLevel": 21,
+     "maxLevel": 21,
+     "classification": "boss",
+     "note": "Forever: type changed"
+    }
+   ],
+   "trashMin": 16,
+   "trashMax": 20,
+   "bossMin": 19,
+   "bossMax": 21,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=1581",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "Defias Watchman level changed in Forever (now 16-18). Trash 16-20; parrots 14-15 excluded.",
+   "eliteShareTrashTypes": 0.88,
+   "oldEstimate": {
+    "min": 15,
+    "max": 23
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 1,
+    "overallMax": -2
+   }
+  },
+  {
+   "key": "SFK",
+   "name": "Shadowfang Keep",
+   "wing": null,
+   "recommendedRange": {
+    "min": 22,
+    "max": 30,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "wowheadZoneInfobox": "22-30",
+    "warcraftTavern": "20-30"
+   },
+   "npcs": [
+    {
+     "name": "Shadowfang Whitescalp",
+     "id": null,
+     "minLevel": 18,
+     "maxLevel": 19,
+     "classification": "elite"
+    },
+    {
+     "name": "Bleak Worg",
+     "id": 3861,
+     "minLevel": 18,
+     "maxLevel": 25,
+     "classification": "elite"
+    },
+    {
+     "name": "Slavering Worg",
+     "id": null,
+     "minLevel": 18,
+     "maxLevel": 25,
+     "classification": "elite"
+    },
+    {
+     "name": "Fel Steed",
+     "id": 3864,
+     "minLevel": 19,
+     "maxLevel": 20,
+     "classification": "elite"
+    },
+    {
+     "name": "Shadowfang Moonwalker",
+     "id": null,
+     "minLevel": 19,
+     "maxLevel": 20,
+     "classification": "elite"
+    },
+    {
+     "name": "Haunted Servitor",
+     "id": 3875,
+     "minLevel": 20,
+     "maxLevel": 21,
+     "classification": "elite"
+    },
+    {
+     "name": "Shadow Charger",
+     "id": null,
+     "minLevel": 20,
+     "maxLevel": 21,
+     "classification": "elite"
+    },
+    {
+     "name": "Shadowfang Darksoul",
+     "id": null,
+     "minLevel": 20,
+     "maxLevel": 21,
+     "classification": "elite"
+    },
+    {
+     "name": "Shadowfang Wolfguard",
+     "id": null,
+     "minLevel": 20,
+     "maxLevel": 21,
+     "classification": "elite"
+    },
+    {
+     "name": "Wolfguard Worg",
+     "id": null,
+     "minLevel": 20,
+     "maxLevel": 21,
+     "classification": "normal"
+    },
+    {
+     "name": "Haunting Spirit",
+     "id": 4958,
+     "minLevel": 21,
+     "maxLevel": 22,
+     "classification": "normal"
+    },
+    {
+     "name": "Shadowfang Glutton",
+     "id": null,
+     "minLevel": 21,
+     "maxLevel": 22,
+     "classification": "elite"
+    },
+    {
+     "name": "Wailing Guardsman",
+     "id": null,
+     "minLevel": 21,
+     "maxLevel": 22,
+     "classification": "elite"
+    },
+    {
+     "name": "Vile Bat",
+     "id": null,
+     "minLevel": 22,
+     "maxLevel": 23,
+     "classification": "elite"
+    },
+    {
+     "name": "Blood Seeker",
+     "id": 3868,
+     "minLevel": 23,
+     "maxLevel": 24,
+     "classification": "elite"
+    },
+    {
+     "name": "Shadowfang Ragetooth",
+     "id": null,
+     "minLevel": 23,
+     "maxLevel": 24,
+     "classification": "elite"
+    },
+    {
+     "name": "Tormented Officer",
+     "id": null,
+     "minLevel": 23,
+     "maxLevel": 24,
+     "classification": "elite"
+    },
+    {
+     "name": "Lupine Delusion",
+     "id": 5097,
+     "minLevel": 24,
+     "maxLevel": 25,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "Forever: level changed"
+    },
+    {
+     "name": "Lupine Horror",
+     "id": null,
+     "minLevel": 24,
+     "maxLevel": 25,
+     "classification": "elite"
+    },
+    {
+     "name": "Son of Arugal",
+     "id": null,
+     "minLevel": 24,
+     "maxLevel": 25,
+     "classification": "elite"
+    },
+    {
+     "name": "Arugal's Voidwalker",
+     "id": 4627,
+     "minLevel": 24,
+     "maxLevel": 25,
+     "classification": "normal"
+    },
+    {
+     "name": "Sever",
+     "id": null,
+     "minLevel": 25,
+     "maxLevel": 25,
+     "classification": "elite"
+    },
+    {
+     "name": "Gefell",
+     "id": 211764,
+     "minLevel": 21,
+     "maxLevel": 22,
+     "classification": "rare"
+    },
+    {
+     "name": "Gemela",
+     "id": 211765,
+     "minLevel": 21,
+     "maxLevel": 22,
+     "classification": "rare"
+    },
+    {
+     "name": "Deathsworn Captain",
+     "id": 3872,
+     "minLevel": 25,
+     "maxLevel": 25,
+     "classification": "rare"
+    },
+    {
+     "name": "Rethilgore",
+     "id": 3914,
+     "minLevel": 20,
+     "maxLevel": 20,
+     "classification": "boss"
+    },
+    {
+     "name": "Razorclaw the Butcher",
+     "id": 3886,
+     "minLevel": 22,
+     "maxLevel": 22,
+     "classification": "boss"
+    },
+    {
+     "name": "Baron Silverlaine",
+     "id": 3887,
+     "minLevel": 24,
+     "maxLevel": 24,
+     "classification": "boss"
+    },
+    {
+     "name": "Commander Springvale",
+     "id": 4278,
+     "minLevel": 24,
+     "maxLevel": 24,
+     "classification": "boss"
+    },
+    {
+     "name": "Odo the Blindwatcher",
+     "id": 4279,
+     "minLevel": 24,
+     "maxLevel": 24,
+     "classification": "boss"
+    },
+    {
+     "name": "Fenrus the Devourer",
+     "id": 4274,
+     "minLevel": 25,
+     "maxLevel": 25,
+     "classification": "boss"
+    },
+    {
+     "name": "Wolf Master Nandos",
+     "id": 3927,
+     "minLevel": 25,
+     "maxLevel": 25,
+     "classification": "boss"
+    },
+    {
+     "name": "Archmage Arugal",
+     "id": 4275,
+     "minLevel": 26,
+     "maxLevel": 26,
+     "classification": "boss"
+    },
+    {
+     "name": "Arugal",
+     "id": 10000,
+     "minLevel": 26,
+     "maxLevel": 26,
+     "classification": "elite",
+     "excludedFromRange": true,
+     "note": "event version"
+    }
+   ],
+   "trashMin": 18,
+   "trashMax": 25,
+   "bossMin": 20,
+   "bossMax": 26,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=209",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "Trash 18-25 (Whitescalps at 18-19 near entrance - low pocket vs rec 22). Prisoners Sorcerer Ashcrombe/Deathstalker Adamant (18) are friendly and excluded.",
+   "eliteShareTrashTypes": 0.88,
+   "oldEstimate": {
+    "min": 19,
+    "max": 30
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": -1,
+    "overallMax": -4
+   }
+  },
+  {
+   "key": "STOCKS",
+   "name": "The Stockade",
+   "wing": null,
+   "recommendedRange": {
+    "min": 22,
+    "max": 30,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "wowheadZoneInfobox": "22-32",
+    "warcraftTavern": "24-32"
+   },
+   "npcs": [
+    {
+     "name": "Defias Prisoner",
+     "id": 1706,
+     "minLevel": 23,
+     "maxLevel": 24,
+     "classification": "elite"
+    },
+    {
+     "name": "Defias Captive",
+     "id": 1707,
+     "minLevel": 23,
+     "maxLevel": 24,
+     "classification": "elite"
+    },
+    {
+     "name": "Defias Convict",
+     "id": 1711,
+     "minLevel": 24,
+     "maxLevel": 25,
+     "classification": "elite"
+    },
+    {
+     "name": "Defias Inmate",
+     "id": 1708,
+     "minLevel": 24,
+     "maxLevel": 25,
+     "classification": "elite"
+    },
+    {
+     "name": "Defias Insurgent",
+     "id": 1715,
+     "minLevel": 25,
+     "maxLevel": 26,
+     "classification": "elite"
+    },
+    {
+     "name": "Bruegal Ironknuckle",
+     "id": 1720,
+     "minLevel": 26,
+     "maxLevel": 26,
+     "classification": "rare"
+    },
+    {
+     "name": "Targorr the Dread",
+     "id": 1696,
+     "minLevel": 24,
+     "maxLevel": 24,
+     "classification": "boss"
+    },
+    {
+     "name": "Dextren Ward",
+     "id": 1663,
+     "minLevel": 26,
+     "maxLevel": 26,
+     "classification": "boss"
+    },
+    {
+     "name": "Kam Deepfury",
+     "id": 1666,
+     "minLevel": 27,
+     "maxLevel": 27,
+     "classification": "boss"
+    },
+    {
+     "name": "Hamhock",
+     "id": 1717,
+     "minLevel": 28,
+     "maxLevel": 28,
+     "classification": "boss"
+    },
+    {
+     "name": "Bazil Thredd",
+     "id": 1716,
+     "minLevel": 29,
+     "maxLevel": 29,
+     "classification": "boss"
+    }
+   ],
+   "trashMin": 23,
+   "trashMax": 26,
+   "bossMin": 24,
+   "bossMax": 29,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=717",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "All Unchanged. Trash 23-26.",
+   "eliteShareTrashTypes": 1.0,
+   "oldEstimate": {
+    "min": 19,
+    "max": 30
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 4,
+    "overallMax": -1
+   }
+  },
+  {
+   "key": "EXCAV",
+   "name": "Excavation Site: Wetlands",
+   "wing": null,
+   "recommendedRange": {
+    "min": 24,
+    "max": 29,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "warcraftTavern": "26-33",
+    "icyVeins": "24-29"
+   },
+   "npcs": [
+    {
+     "name": "(trash, unnamed in sources)",
+     "id": null,
+     "minLevel": 24,
+     "maxLevel": 28,
+     "classification": "elite",
+     "note": "estimated"
+    },
+    {
+     "name": "Saltspine",
+     "id": null,
+     "minLevel": 26,
+     "maxLevel": 29,
+     "classification": "boss",
+     "note": "estimated"
+    },
+    {
+     "name": "Shadetooth",
+     "id": null,
+     "minLevel": 26,
+     "maxLevel": 29,
+     "classification": "boss",
+     "note": "estimated"
+    },
+    {
+     "name": "Highland Horror",
+     "id": null,
+     "minLevel": 26,
+     "maxLevel": 29,
+     "classification": "boss",
+     "note": "estimated"
+    },
+    {
+     "name": "Relic Guardian",
+     "id": null,
+     "minLevel": 26,
+     "maxLevel": 29,
+     "classification": "boss",
+     "note": "estimated"
+    }
+   ],
+   "trashMin": 24,
+   "trashMax": 28,
+   "bossMin": 26,
+   "bossMax": 29,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=16732",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+    "https://www.warcrafttavern.com/forever/guides/excavation-site-wetlands/"
+   ],
+   "source_kind": "guide_estimate",
+   "notes": "NEW dungeon; no published mob levels. Wowhead comment references 'average level of the instance is level 27'. Estimate only.",
+   "eliteShareTrashTypes": 1.0,
+   "oldEstimate": {
+    "min": 21,
+    "max": 29
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 3,
+    "overallMax": 0
+   }
+  },
+  {
+   "key": "BFD",
+   "name": "Blackfathom Deeps",
+   "wing": null,
+   "recommendedRange": {
+    "min": 24,
+    "max": 32,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "wowheadZoneInfobox": "22-32",
+    "warcraftTavern": "24-32"
+   },
+   "npcs": [
+    {
+     "name": "Blackfathom Myrmidon",
+     "id": 4807,
+     "minLevel": 22,
+     "maxLevel": 25,
+     "classification": "elite"
+    },
+    {
+     "name": "Blindlight Murloc",
+     "id": null,
+     "minLevel": 22,
+     "maxLevel": 25,
+     "classification": "elite"
+    },
+    {
+     "name": "Murkshallow Snapclaw",
+     "id": null,
+     "minLevel": 22,
+     "maxLevel": 25,
+     "classification": "elite"
+    },
+    {
+     "name": "Skittering Crustacean",
+     "id": null,
+     "minLevel": 22,
+     "maxLevel": 25,
+     "classification": "elite"
+    },
+    {
+     "name": "Aqua Guardian",
+     "id": 6047,
+     "minLevel": 22,
+     "maxLevel": 25,
+     "classification": "normal"
+    },
+    {
+     "name": "Aku'mai Fisher",
+     "id": 4824,
+     "minLevel": 23,
+     "maxLevel": 24,
+     "classification": "elite"
+    },
+    {
+     "name": "Blackfathom Sea Witch",
+     "id": 4805,
+     "minLevel": 23,
+     "maxLevel": 25,
+     "classification": "elite"
+    },
+    {
+     "name": "Snapping Crustacean",
+     "id": null,
+     "minLevel": 23,
+     "maxLevel": 25,
+     "classification": "elite"
+    },
+    {
+     "name": "Fallenroot Shadowstalker",
+     "id": null,
+     "minLevel": 23,
+     "maxLevel": 25,
+     "classification": "elite"
+    },
+    {
+     "name": "Fallenroot Hellcaller",
+     "id": null,
+     "minLevel": 24,
+     "maxLevel": 25,
+     "classification": "elite"
+    },
+    {
+     "name": "Twilight Acolyte",
+     "id": null,
+     "minLevel": 24,
+     "maxLevel": 25,
+     "classification": "elite"
+    },
+    {
+     "name": "Twilight Loreseeker",
+     "id": null,
+     "minLevel": 24,
+     "maxLevel": 25,
+     "classification": "elite"
+    },
+    {
+     "name": "Deep Pool Threshfin",
+     "id": null,
+     "minLevel": 24,
+     "maxLevel": 26,
+     "classification": "elite"
+    },
+    {
+     "name": "Barbed Crustacean",
+     "id": 4823,
+     "minLevel": 25,
+     "maxLevel": 26,
+     "classification": "elite"
+    },
+    {
+     "name": "Blindlight Muckdweller",
+     "id": null,
+     "minLevel": 25,
+     "maxLevel": 26,
+     "classification": "elite"
+    },
+    {
+     "name": "Blindlight Oracle",
+     "id": null,
+     "minLevel": 25,
+     "maxLevel": 26,
+     "classification": "elite"
+    },
+    {
+     "name": "Twilight Aquamancer",
+     "id": null,
+     "minLevel": 25,
+     "maxLevel": 26,
+     "classification": "elite"
+    },
+    {
+     "name": "Twilight Reaver",
+     "id": null,
+     "minLevel": 25,
+     "maxLevel": 26,
+     "classification": "elite"
+    },
+    {
+     "name": "Aku'mai Servant",
+     "id": 4978,
+     "minLevel": 26,
+     "maxLevel": 26,
+     "classification": "elite"
+    },
+    {
+     "name": "Aku'mai Snapjaw",
+     "id": 4825,
+     "minLevel": 26,
+     "maxLevel": 27,
+     "classification": "elite"
+    },
+    {
+     "name": "Twilight Elementalist",
+     "id": null,
+     "minLevel": 26,
+     "maxLevel": 27,
+     "classification": "elite"
+    },
+    {
+     "name": "Twilight Shadowmage",
+     "id": null,
+     "minLevel": 26,
+     "maxLevel": 27,
+     "classification": "elite"
+    },
+    {
+     "name": "Ghamoo-ra",
+     "id": null,
+     "minLevel": 25,
+     "maxLevel": 25,
+     "classification": "boss"
+    },
+    {
+     "name": "Lady Sarevess",
+     "id": null,
+     "minLevel": 25,
+     "maxLevel": 25,
+     "classification": "boss"
+    },
+    {
+     "name": "Gelihast",
+     "id": null,
+     "minLevel": 26,
+     "maxLevel": 26,
+     "classification": "boss"
+    },
+    {
+     "name": "Lorgus Jett",
+     "id": null,
+     "minLevel": 26,
+     "maxLevel": 26,
+     "classification": "boss"
+    },
+    {
+     "name": "Old Serra'kis",
+     "id": null,
+     "minLevel": 26,
+     "maxLevel": 26,
+     "classification": "boss"
+    },
+    {
+     "name": "Twilight Lord Kelris",
+     "id": null,
+     "minLevel": 27,
+     "maxLevel": 27,
+     "classification": "boss"
+    },
+    {
+     "name": "Baron Aquanis",
+     "id": 12876,
+     "minLevel": 28,
+     "maxLevel": 28,
+     "classification": "boss",
+     "note": "Horde quest summon"
+    },
+    {
+     "name": "Aku'mai",
+     "id": 4829,
+     "minLevel": 28,
+     "maxLevel": 28,
+     "classification": "boss"
+    }
+   ],
+   "trashMin": 22,
+   "trashMax": 27,
+   "bossMin": 25,
+   "bossMax": 28,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=719",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "Forever DB also lists Season-of-Discovery BFD raid NPCs (ids >200000, '??' bosses, Phantasmal*, Blackfathom Elite/Tide Priestess etc. at 25-27); excluded as non-Forever leftovers. Trash 22-27.",
+   "eliteShareTrashTypes": 0.95,
+   "oldEstimate": {
+    "min": 21,
+    "max": 32
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 1,
+    "overallMax": -4
+   }
+  },
+  {
+   "key": "DALARAN",
+   "name": "City of Dalaran",
+   "wing": null,
+   "recommendedRange": {
+    "min": 28,
+    "max": 33,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "warcraftTavern": "28-35",
+    "icyVeins": "28-33"
+   },
+   "npcs": [
+    {
+     "name": "(trash, unnamed in sources)",
+     "id": null,
+     "minLevel": 28,
+     "maxLevel": 31,
+     "classification": "elite",
+     "note": "estimated"
+    },
+    {
+     "name": "(bosses, unnamed in sources)",
+     "id": null,
+     "minLevel": 30,
+     "maxLevel": 33,
+     "classification": "boss",
+     "note": "estimated"
+    }
+   ],
+   "trashMin": 28,
+   "trashMax": 31,
+   "bossMin": 30,
+   "bossMax": 33,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=16560",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "guide_estimate",
+   "notes": "NEW dungeon; Wowhead has two zone records (16560 dungeon, 16544 sanctuary) and no NPC levels. Estimate only.",
+   "eliteShareTrashTypes": 1.0,
+   "oldEstimate": {
+    "min": 25,
+    "max": 33
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 3,
+    "overallMax": 0
+   }
+  },
+  {
+   "key": "SM_GY",
+   "name": "Scarlet Monastery",
+   "wing": "Graveyard",
+   "recommendedRange": {
+    "min": 28,
+    "max": 38,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "warcraftTavern": "30-38",
+    "wowheadZoneInfobox": "26-45 (whole complex)"
+   },
+   "npcs": [
+    {
+     "name": "Scarlet Scryer",
+     "id": null,
+     "minLevel": 30,
+     "maxLevel": 31,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarlet Torturer",
+     "id": null,
+     "minLevel": 30,
+     "maxLevel": 31,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarlet Sentry",
+     "id": null,
+     "minLevel": 30,
+     "maxLevel": 31,
+     "classification": "elite",
+     "note": "also outside in Tirisfal"
+    },
+    {
+     "name": "Anguished Dead",
+     "id": 6426,
+     "minLevel": 31,
+     "maxLevel": 33,
+     "classification": "elite"
+    },
+    {
+     "name": "Unfettered Spirit",
+     "id": null,
+     "minLevel": 31,
+     "maxLevel": 32,
+     "classification": "normal"
+    },
+    {
+     "name": "Haunting Phantasm",
+     "id": 6427,
+     "minLevel": 32,
+     "maxLevel": 33,
+     "classification": "elite"
+    },
+    {
+     "name": "Illusionary Phantasm",
+     "id": 6493,
+     "minLevel": 32,
+     "maxLevel": 33,
+     "classification": "elite"
+    },
+    {
+     "name": "Suffering Victim",
+     "id": null,
+     "minLevel": 25,
+     "maxLevel": 25,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "torture victim, hostility uncertain"
+    },
+    {
+     "name": "Ironspine",
+     "id": 6489,
+     "minLevel": 33,
+     "maxLevel": 33,
+     "classification": "rare"
+    },
+    {
+     "name": "Azshir the Sleepless",
+     "id": 6490,
+     "minLevel": 33,
+     "maxLevel": 33,
+     "classification": "rare"
+    },
+    {
+     "name": "Fallen Champion",
+     "id": 6488,
+     "minLevel": 33,
+     "maxLevel": 33,
+     "classification": "rare"
+    },
+    {
+     "name": "Scorn",
+     "id": null,
+     "minLevel": 34,
+     "maxLevel": 34,
+     "classification": "elite",
+     "excludedFromRange": true,
+     "note": "Scourge-invasion era event mob"
+    },
+    {
+     "name": "Interrogator Vishas",
+     "id": 3983,
+     "minLevel": 32,
+     "maxLevel": 32,
+     "classification": "boss"
+    },
+    {
+     "name": "Bloodmage Thalnos",
+     "id": 4543,
+     "minLevel": 34,
+     "maxLevel": 34,
+     "classification": "boss"
+    }
+   ],
+   "trashMin": 30,
+   "trashMax": 33,
+   "bossMin": 32,
+   "bossMax": 34,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=796",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "Single Wowhead zone for all wings; wing assignment by Classic layout. Trash 30-33. Excluded SoD/other leftovers: Highlord Mograine 242499 & Will of the Ashbringer ('?? Boss'), Aeonas, Beldruk Doombrow (50).",
+   "eliteShareTrashTypes": 0.9,
+   "oldEstimate": {
+    "min": 25,
+    "max": 38
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 5,
+    "overallMax": -4
+   }
+  },
+  {
+   "key": "SM_LIB",
+   "name": "Scarlet Monastery",
+   "wing": "Library",
+   "recommendedRange": {
+    "min": 29,
+    "max": 39,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "warcraftTavern": "33-41",
+    "wowheadZoneInfobox": "26-45 (whole complex)"
+   },
+   "npcs": [
+    {
+     "name": "Scarlet Adept",
+     "id": null,
+     "minLevel": 33,
+     "maxLevel": 34,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarlet Gallant",
+     "id": null,
+     "minLevel": 33,
+     "maxLevel": 34,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarlet Tracking Hound",
+     "id": null,
+     "minLevel": 33,
+     "maxLevel": 34,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarlet Beastmaster",
+     "id": null,
+     "minLevel": 34,
+     "maxLevel": 35,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarlet Diviner",
+     "id": null,
+     "minLevel": 34,
+     "maxLevel": 35,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarlet Chaplain",
+     "id": null,
+     "minLevel": 34,
+     "maxLevel": 36,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarlet Monk",
+     "id": null,
+     "minLevel": 35,
+     "maxLevel": 36,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarlet Conjuror",
+     "id": null,
+     "minLevel": 35,
+     "maxLevel": 36,
+     "classification": "elite"
+    },
+    {
+     "name": "Fire Elemental",
+     "id": 575,
+     "minLevel": 35,
+     "maxLevel": 36,
+     "classification": "normal",
+     "note": "Conjuror pet"
+    },
+    {
+     "name": "Houndmaster Loksey",
+     "id": 3974,
+     "minLevel": 34,
+     "maxLevel": 34,
+     "classification": "boss"
+    },
+    {
+     "name": "Arcanist Doan",
+     "id": 6487,
+     "minLevel": 37,
+     "maxLevel": 37,
+     "classification": "boss"
+    }
+   ],
+   "trashMin": 33,
+   "trashMax": 36,
+   "bossMin": 34,
+   "bossMax": 37,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=796",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "Single Wowhead zone for all wings; wing assignment by Classic layout. Trash 33-36. Excluded SoD/other leftovers: Highlord Mograine 242499 & Will of the Ashbringer ('?? Boss'), Aeonas, Beldruk Doombrow (50).",
+   "eliteShareTrashTypes": 0.89,
+   "oldEstimate": {
+    "min": 26,
+    "max": 39
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 7,
+    "overallMax": -2
+   }
+  },
+  {
+   "key": "SM_ARM",
+   "name": "Scarlet Monastery",
+   "wing": "Armory",
+   "recommendedRange": {
+    "min": 32,
+    "max": 42,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "warcraftTavern": "36-44",
+    "wowheadZoneInfobox": "26-45 (whole complex)"
+   },
+   "npcs": [
+    {
+     "name": "Scarlet Soldier",
+     "id": null,
+     "minLevel": 35,
+     "maxLevel": 36,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarlet Evoker",
+     "id": null,
+     "minLevel": 36,
+     "maxLevel": 37,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarlet Guardsman",
+     "id": null,
+     "minLevel": 36,
+     "maxLevel": 37,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarlet Protector",
+     "id": null,
+     "minLevel": 36,
+     "maxLevel": 37,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarlet Defender",
+     "id": null,
+     "minLevel": 37,
+     "maxLevel": 38,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarlet Myrmidon",
+     "id": null,
+     "minLevel": 37,
+     "maxLevel": 38,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarlet Trainee",
+     "id": null,
+     "minLevel": 30,
+     "maxLevel": 30,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "spawn after Herod dies"
+    },
+    {
+     "name": "Herod",
+     "id": 3975,
+     "minLevel": 40,
+     "maxLevel": 40,
+     "classification": "boss"
+    }
+   ],
+   "trashMin": 35,
+   "trashMax": 38,
+   "bossMin": 40,
+   "bossMax": 40,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=796",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "Single Wowhead zone for all wings; wing assignment by Classic layout. Trash 35-38; Herod 40. Herod's post-death Scarlet Trainees are level 30 (event-only). Excluded SoD/other leftovers: Highlord Mograine 242499 & Will of the Ashbringer ('?? Boss'), Aeonas, Beldruk Doombrow (50).",
+   "eliteShareTrashTypes": 1.0,
+   "oldEstimate": {
+    "min": 29,
+    "max": 42
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 6,
+    "overallMax": -2
+   }
+  },
+  {
+   "key": "SM_CATH",
+   "name": "Scarlet Monastery",
+   "wing": "Cathedral",
+   "recommendedRange": {
+    "min": 35,
+    "max": 45,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "warcraftTavern": "38-46",
+    "wowheadZoneInfobox": "26-45 (whole complex)"
+   },
+   "npcs": [
+    {
+     "name": "Scarlet Sorcerer",
+     "id": null,
+     "minLevel": 37,
+     "maxLevel": 38,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarlet Centurion",
+     "id": null,
+     "minLevel": 38,
+     "maxLevel": 39,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarlet Wizard",
+     "id": null,
+     "minLevel": 38,
+     "maxLevel": 39,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarlet Champion",
+     "id": null,
+     "minLevel": 39,
+     "maxLevel": 40,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarlet Abbot",
+     "id": null,
+     "minLevel": 39,
+     "maxLevel": 40,
+     "classification": "elite"
+    },
+    {
+     "name": "High Inquisitor Fairbanks",
+     "id": 4542,
+     "minLevel": 40,
+     "maxLevel": 40,
+     "classification": "boss"
+    },
+    {
+     "name": "Scarlet Commander Mograine",
+     "id": null,
+     "minLevel": 42,
+     "maxLevel": 42,
+     "classification": "boss"
+    },
+    {
+     "name": "High Inquisitor Whitemane",
+     "id": 3977,
+     "minLevel": 42,
+     "maxLevel": 42,
+     "classification": "boss"
+    }
+   ],
+   "trashMin": 37,
+   "trashMax": 40,
+   "bossMin": 40,
+   "bossMax": 42,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=796",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "Single Wowhead zone for all wings; wing assignment by Classic layout. Trash 37-40; bosses 40-42. Excluded SoD/other leftovers: Highlord Mograine 242499 & Will of the Ashbringer ('?? Boss'), Aeonas, Beldruk Doombrow (50).",
+   "eliteShareTrashTypes": 1.0,
+   "oldEstimate": {
+    "min": 32,
+    "max": 45
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 5,
+    "overallMax": -3
+   }
+  },
+  {
+   "key": "GNOMER",
+   "name": "Gnomeregan",
+   "wing": null,
+   "recommendedRange": {
+    "min": 29,
+    "max": 38,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "wowheadZoneInfobox": "26-36",
+    "warcraftTavern": "29-38"
+   },
+   "npcs": [
+    {
+     "name": "Caverndeep Burrower",
+     "id": 6206,
+     "minLevel": 25,
+     "maxLevel": 26,
+     "classification": "elite",
+     "note": "Forever DB shows 25-40 (max polluted by SoD lvl40 raid)"
+    },
+    {
+     "name": "Irradiated Pillager",
+     "id": null,
+     "minLevel": 25,
+     "maxLevel": 26,
+     "classification": "elite",
+     "note": "DB 25-40"
+    },
+    {
+     "name": "Caverndeep Ambusher",
+     "id": 6207,
+     "minLevel": 25,
+     "maxLevel": 26,
+     "classification": "normal",
+     "note": "DB 25-40"
+    },
+    {
+     "name": "Mobile Alert System",
+     "id": null,
+     "minLevel": 25,
+     "maxLevel": 26,
+     "classification": "normal",
+     "note": "DB 25-40"
+    },
+    {
+     "name": "Caverndeep Reaver",
+     "id": 6211,
+     "minLevel": 27,
+     "maxLevel": 28,
+     "classification": "elite",
+     "note": "DB 27-40"
+    },
+    {
+     "name": "Irradiated Slime",
+     "id": null,
+     "minLevel": 27,
+     "maxLevel": 28,
+     "classification": "elite",
+     "note": "DB 27-40"
+    },
+    {
+     "name": "Corrosive Lurker",
+     "id": 6219,
+     "minLevel": 28,
+     "maxLevel": 29,
+     "classification": "elite",
+     "note": "DB 28-40"
+    },
+    {
+     "name": "Irradiated Horror",
+     "id": null,
+     "minLevel": 28,
+     "maxLevel": 29,
+     "classification": "elite",
+     "note": "DB 28-40"
+    },
+    {
+     "name": "Leprous Defender",
+     "id": null,
+     "minLevel": 28,
+     "maxLevel": 29,
+     "classification": "elite",
+     "note": "DB 28-40"
+    },
+    {
+     "name": "Leprous Assistant",
+     "id": null,
+     "minLevel": 28,
+     "maxLevel": 29,
+     "classification": "normal",
+     "note": "DB 28-40"
+    },
+    {
+     "name": "Mechanized Sentry",
+     "id": null,
+     "minLevel": 28,
+     "maxLevel": 29,
+     "classification": "elite",
+     "note": "DB 28-40"
+    },
+    {
+     "name": "Holdout Warrior",
+     "id": null,
+     "minLevel": 29,
+     "maxLevel": 30,
+     "classification": "elite",
+     "note": "DB 29-41"
+    },
+    {
+     "name": "Leprous Technician",
+     "id": null,
+     "minLevel": 29,
+     "maxLevel": 30,
+     "classification": "normal",
+     "note": "DB 29-41"
+    },
+    {
+     "name": "Leprous Machinesmith",
+     "id": null,
+     "minLevel": 29,
+     "maxLevel": 30,
+     "classification": "normal",
+     "note": "DB 29-41"
+    },
+    {
+     "name": "Mechano-Tank",
+     "id": null,
+     "minLevel": 29,
+     "maxLevel": 30,
+     "classification": "elite",
+     "note": "Forever: level changed"
+    },
+    {
+     "name": "Mechano-Flamewalker",
+     "id": null,
+     "minLevel": 30,
+     "maxLevel": 31,
+     "classification": "elite",
+     "note": "DB 30-41"
+    },
+    {
+     "name": "Peacekeeper Security Suit",
+     "id": null,
+     "minLevel": 30,
+     "maxLevel": 31,
+     "classification": "elite",
+     "note": "DB 30-41"
+    },
+    {
+     "name": "Walking Bomb",
+     "id": null,
+     "minLevel": 30,
+     "maxLevel": 30,
+     "classification": "normal"
+    },
+    {
+     "name": "Mechanized Guardian",
+     "id": null,
+     "minLevel": 31,
+     "maxLevel": 32,
+     "classification": "elite",
+     "note": "DB 31-41"
+    },
+    {
+     "name": "Mechano-Frostwalker",
+     "id": null,
+     "minLevel": 31,
+     "maxLevel": 32,
+     "classification": "elite",
+     "note": "DB 31-41"
+    },
+    {
+     "name": "Arcane Nullifier X-21",
+     "id": 6232,
+     "minLevel": 32,
+     "maxLevel": 33,
+     "classification": "elite",
+     "note": "DB 32-41"
+    },
+    {
+     "name": "Dark Iron Agent",
+     "id": 6212,
+     "minLevel": 32,
+     "maxLevel": 33,
+     "classification": "elite",
+     "note": "DB 32-41"
+    },
+    {
+     "name": "Dark Iron Ambassador",
+     "id": 6228,
+     "minLevel": 33,
+     "maxLevel": 34,
+     "classification": "rare",
+     "note": "DB 33-41"
+    },
+    {
+     "name": "Viscous Fallout",
+     "id": 7079,
+     "minLevel": 30,
+     "maxLevel": 30,
+     "classification": "boss"
+    },
+    {
+     "name": "Grubbis",
+     "id": 7361,
+     "minLevel": 32,
+     "maxLevel": 32,
+     "classification": "boss"
+    },
+    {
+     "name": "Electrocutioner 6000",
+     "id": 6235,
+     "minLevel": 32,
+     "maxLevel": 32,
+     "classification": "boss"
+    },
+    {
+     "name": "Crowd Pummeler 9-60",
+     "id": 6229,
+     "minLevel": 32,
+     "maxLevel": 32,
+     "classification": "boss"
+    },
+    {
+     "name": "Mekgineer Thermaplugg",
+     "id": 7800,
+     "minLevel": 34,
+     "maxLevel": 34,
+     "classification": "boss"
+    }
+   ],
+   "trashMin": 25,
+   "trashMax": 34,
+   "bossMin": 30,
+   "bossMax": 34,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=721",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "WARNING: Wowhead Forever (and Classic) ranges for Gnomeregan NPCs have their MAX polluted by Season-of-Discovery raid data (level 40-42, same NPC ids; even the Forever tooltip says 'Level 25 - 40'). Minimum levels are Forever data; maxima here are inferred as min+1 (normal Classic spread). Trash ~25-33, bosses 30-34. ids >200000 (SoD) excluded.",
+   "eliteShareTrashTypes": 0.74,
+   "oldEstimate": {
+    "min": 26,
+    "max": 38
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": -1,
+    "overallMax": -4
+   }
+  },
+  {
+   "key": "RFK",
+   "name": "Razorfen Kraul",
+   "wing": null,
+   "recommendedRange": {
+    "min": 30,
+    "max": 40,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "wowheadZoneInfobox": "32-42",
+    "warcraftTavern": "29-38"
+   },
+   "npcs": [
+    {
+     "name": "Razorfen Warrior",
+     "id": null,
+     "minLevel": 24,
+     "maxLevel": 25,
+     "classification": "elite"
+    },
+    {
+     "name": "Agam'ar",
+     "id": 4511,
+     "minLevel": 24,
+     "maxLevel": 25,
+     "classification": "elite"
+    },
+    {
+     "name": "Raging Agam'ar",
+     "id": 4514,
+     "minLevel": 25,
+     "maxLevel": 26,
+     "classification": "elite"
+    },
+    {
+     "name": "Razorfen Geomancer",
+     "id": null,
+     "minLevel": 25,
+     "maxLevel": 26,
+     "classification": "elite"
+    },
+    {
+     "name": "Razorfen Handler",
+     "id": null,
+     "minLevel": 25,
+     "maxLevel": 26,
+     "classification": "elite"
+    },
+    {
+     "name": "Razorfen Quilguard",
+     "id": null,
+     "minLevel": 25,
+     "maxLevel": 26,
+     "classification": "elite"
+    },
+    {
+     "name": "Razorfen Warden",
+     "id": null,
+     "minLevel": 25,
+     "maxLevel": 26,
+     "classification": "elite"
+    },
+    {
+     "name": "Wind Howler",
+     "id": null,
+     "minLevel": 25,
+     "maxLevel": 26,
+     "classification": "elite"
+    },
+    {
+     "name": "Tamed Battleboar",
+     "id": null,
+     "minLevel": 22,
+     "maxLevel": 26,
+     "classification": "elite"
+    },
+    {
+     "name": "Death's Head Priest",
+     "id": 4517,
+     "minLevel": 26,
+     "maxLevel": 27,
+     "classification": "elite"
+    },
+    {
+     "name": "Blood of Agamaggan",
+     "id": 4541,
+     "minLevel": 27,
+     "maxLevel": 27,
+     "classification": "elite"
+    },
+    {
+     "name": "Death's Head Adept",
+     "id": 4516,
+     "minLevel": 27,
+     "maxLevel": 28,
+     "classification": "elite"
+    },
+    {
+     "name": "Razorfen Defender",
+     "id": null,
+     "minLevel": 27,
+     "maxLevel": 28,
+     "classification": "elite"
+    },
+    {
+     "name": "Razorfen Groundshaker",
+     "id": null,
+     "minLevel": 27,
+     "maxLevel": 28,
+     "classification": "elite"
+    },
+    {
+     "name": "Tamed Hyena",
+     "id": null,
+     "minLevel": 27,
+     "maxLevel": 28,
+     "classification": "elite"
+    },
+    {
+     "name": "Rotting Agam'ar",
+     "id": null,
+     "minLevel": 28,
+     "maxLevel": 28,
+     "classification": "elite"
+    },
+    {
+     "name": "Death's Head Acolyte",
+     "id": 4515,
+     "minLevel": 28,
+     "maxLevel": 29,
+     "classification": "elite"
+    },
+    {
+     "name": "Death's Head Seer",
+     "id": 4519,
+     "minLevel": 28,
+     "maxLevel": 29,
+     "classification": "elite"
+    },
+    {
+     "name": "Razorfen Beast Trainer",
+     "id": 4531,
+     "minLevel": 28,
+     "maxLevel": 29,
+     "classification": "elite"
+    },
+    {
+     "name": "Razorfen Dustweaver",
+     "id": null,
+     "minLevel": 28,
+     "maxLevel": 29,
+     "classification": "elite"
+    },
+    {
+     "name": "Razorfen Stalker",
+     "id": null,
+     "minLevel": 28,
+     "maxLevel": 29,
+     "classification": "elite"
+    },
+    {
+     "name": "Razorfen Totemic",
+     "id": null,
+     "minLevel": 29,
+     "maxLevel": 29,
+     "classification": "elite"
+    },
+    {
+     "name": "Death's Head Sage",
+     "id": 4518,
+     "minLevel": 29,
+     "maxLevel": 30,
+     "classification": "elite"
+    },
+    {
+     "name": "Razorfen Spearhide",
+     "id": null,
+     "minLevel": 29,
+     "maxLevel": 30,
+     "classification": "elite",
+     "note": "Forever: type changed"
+    },
+    {
+     "name": "Kraul Bat",
+     "id": 4538,
+     "minLevel": 30,
+     "maxLevel": 31,
+     "classification": "elite"
+    },
+    {
+     "name": "Quilguard Champion",
+     "id": 4623,
+     "minLevel": 30,
+     "maxLevel": 31,
+     "classification": "elite"
+    },
+    {
+     "name": "Razorfen Beastmaster",
+     "id": 4532,
+     "minLevel": 30,
+     "maxLevel": 31,
+     "classification": "elite"
+    },
+    {
+     "name": "Razorfen Earthbreaker",
+     "id": null,
+     "minLevel": 30,
+     "maxLevel": 31,
+     "classification": "elite"
+    },
+    {
+     "name": "Ward Guardian",
+     "id": null,
+     "minLevel": 31,
+     "maxLevel": 31,
+     "classification": "elite"
+    },
+    {
+     "name": "Greater Kraul Bat",
+     "id": 4539,
+     "minLevel": 32,
+     "maxLevel": 32,
+     "classification": "elite"
+    },
+    {
+     "name": "Stone Rumbler",
+     "id": null,
+     "minLevel": 21,
+     "maxLevel": 28,
+     "classification": "elite",
+     "excludedFromRange": true,
+     "note": "Geomancer summon"
+    },
+    {
+     "name": "Boar Spirit",
+     "id": 6021,
+     "minLevel": 16,
+     "maxLevel": 20,
+     "classification": "elite",
+     "excludedFromRange": true,
+     "note": "summon"
+    },
+    {
+     "name": "Death's Head Ward Keeper",
+     "id": 4625,
+     "minLevel": 15,
+     "maxLevel": 15,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "ward object NPC"
+    },
+    {
+     "name": "Blind Hunter",
+     "id": 4425,
+     "minLevel": 32,
+     "maxLevel": 32,
+     "classification": "rare"
+    },
+    {
+     "name": "Earthcaller Halmgar",
+     "id": 4842,
+     "minLevel": 32,
+     "maxLevel": 32,
+     "classification": "rare"
+    },
+    {
+     "name": "Roogug",
+     "id": null,
+     "minLevel": 28,
+     "maxLevel": 28,
+     "classification": "boss"
+    },
+    {
+     "name": "Aggem Thorncurse",
+     "id": 4424,
+     "minLevel": 30,
+     "maxLevel": 30,
+     "classification": "boss"
+    },
+    {
+     "name": "Death Speaker Jargba",
+     "id": 4428,
+     "minLevel": 30,
+     "maxLevel": 30,
+     "classification": "boss"
+    },
+    {
+     "name": "Overlord Ramtusk",
+     "id": 4420,
+     "minLevel": 32,
+     "maxLevel": 32,
+     "classification": "boss"
+    },
+    {
+     "name": "Agathelos the Raging",
+     "id": 4422,
+     "minLevel": 33,
+     "maxLevel": 33,
+     "classification": "boss"
+    },
+    {
+     "name": "Charlga Razorflank",
+     "id": 4421,
+     "minLevel": 33,
+     "maxLevel": 33,
+     "classification": "boss"
+    }
+   ],
+   "trashMin": 22,
+   "trashMax": 32,
+   "bossMin": 28,
+   "bossMax": 33,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=491",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "BIG MISMATCH: recommended 30-40 but trash is 24-32 and last boss 33. Entrance pulls are 24-26. Willix/Heralath (friendly) excluded.",
+   "eliteShareTrashTypes": 1.0,
+   "oldEstimate": {
+    "min": 27,
+    "max": 40
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": -5,
+    "overallMax": -7
+   }
+  },
+  {
+   "key": "DROWNED",
+   "name": "The Drowned City",
+   "wing": null,
+   "recommendedRange": {
+    "min": 35,
+    "max": 40,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "warcraftTavern": "35-42",
+    "icyVeins": "35-40"
+   },
+   "npcs": [
+    {
+     "name": "(trash, unnamed in sources)",
+     "id": null,
+     "minLevel": 35,
+     "maxLevel": 38,
+     "classification": "elite",
+     "note": "estimated"
+    },
+    {
+     "name": "(bosses, unnamed in sources)",
+     "id": null,
+     "minLevel": 37,
+     "maxLevel": 40,
+     "classification": "boss",
+     "note": "estimated"
+    }
+   ],
+   "trashMin": 35,
+   "trashMax": 38,
+   "bossMin": 37,
+   "bossMax": 40,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=16550",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "guide_estimate",
+   "notes": "NEW dungeon; no published mob levels (Wowhead commenter asks why levels are missing). Estimate only.",
+   "eliteShareTrashTypes": 1.0,
+   "oldEstimate": {
+    "min": 32,
+    "max": 40
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 3,
+    "overallMax": 0
+   }
+  },
+  {
+   "key": "RFD",
+   "name": "Razorfen Downs",
+   "wing": null,
+   "recommendedRange": {
+    "min": 40,
+    "max": 50,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "wowheadGuideHeading": "37-46",
+    "wowheadZoneInfobox": "37-47",
+    "warcraftTavern": "37-46"
+   },
+   "npcs": [
+    {
+     "name": "Withered Battle Boar",
+     "id": null,
+     "minLevel": 34,
+     "maxLevel": 34,
+     "classification": "normal"
+    },
+    {
+     "name": "Withered Spearhide",
+     "id": null,
+     "minLevel": 34,
+     "maxLevel": 35,
+     "classification": "elite"
+    },
+    {
+     "name": "Withered Warrior",
+     "id": null,
+     "minLevel": 34,
+     "maxLevel": 35,
+     "classification": "elite"
+    },
+    {
+     "name": "Splinterbone Skeleton",
+     "id": 7343,
+     "minLevel": 35,
+     "maxLevel": 35,
+     "classification": "normal"
+    },
+    {
+     "name": "Tomb Fiend",
+     "id": null,
+     "minLevel": 35,
+     "maxLevel": 35,
+     "classification": "normal"
+    },
+    {
+     "name": "Death's Head Geomancer",
+     "id": 7335,
+     "minLevel": 35,
+     "maxLevel": 36,
+     "classification": "elite",
+     "note": "also outside in Barrens"
+    },
+    {
+     "name": "Withered Quilguard",
+     "id": null,
+     "minLevel": 35,
+     "maxLevel": 36,
+     "classification": "elite"
+    },
+    {
+     "name": "Withered Reaver",
+     "id": null,
+     "minLevel": 35,
+     "maxLevel": 36,
+     "classification": "elite"
+    },
+    {
+     "name": "Skeletal Shadowcaster",
+     "id": 7340,
+     "minLevel": 36,
+     "maxLevel": 36,
+     "classification": "normal"
+    },
+    {
+     "name": "Death's Head Necromancer",
+     "id": 7337,
+     "minLevel": 36,
+     "maxLevel": 37,
+     "classification": "elite"
+    },
+    {
+     "name": "Battle Boar Horror",
+     "id": 7334,
+     "minLevel": 37,
+     "maxLevel": 37,
+     "classification": "normal"
+    },
+    {
+     "name": "Tomb Reaver",
+     "id": null,
+     "minLevel": 37,
+     "maxLevel": 37,
+     "classification": "elite"
+    },
+    {
+     "name": "Frozen Soul",
+     "id": 7352,
+     "minLevel": 37,
+     "maxLevel": 38,
+     "classification": "elite"
+    },
+    {
+     "name": "Skeletal Frostweaver",
+     "id": 7341,
+     "minLevel": 37,
+     "maxLevel": 38,
+     "classification": "elite"
+    },
+    {
+     "name": "Splinterbone Warrior",
+     "id": null,
+     "minLevel": 37,
+     "maxLevel": 38,
+     "classification": "normal"
+    },
+    {
+     "name": "Thorn Eater Ghoul",
+     "id": null,
+     "minLevel": 37,
+     "maxLevel": 38,
+     "classification": "elite"
+    },
+    {
+     "name": "Boneflayer Ghoul",
+     "id": 7347,
+     "minLevel": 38,
+     "maxLevel": 39,
+     "classification": "elite"
+    },
+    {
+     "name": "Splinterbone Centurion",
+     "id": 7346,
+     "minLevel": 38,
+     "maxLevel": 39,
+     "classification": "normal"
+    },
+    {
+     "name": "Freezing Spirit",
+     "id": 7353,
+     "minLevel": 39,
+     "maxLevel": 40,
+     "classification": "elite"
+    },
+    {
+     "name": "Skeletal Summoner",
+     "id": 7342,
+     "minLevel": 39,
+     "maxLevel": 40,
+     "classification": "elite"
+    },
+    {
+     "name": "Splinterbone Captain",
+     "id": 7345,
+     "minLevel": 39,
+     "maxLevel": 40,
+     "classification": "elite"
+    },
+    {
+     "name": "Frost Spectre",
+     "id": 8585,
+     "minLevel": 41,
+     "maxLevel": 41,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "Amnennar add"
+    },
+    {
+     "name": "Skeletal Servant",
+     "id": 8477,
+     "minLevel": 33,
+     "maxLevel": 58,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "summon"
+    },
+    {
+     "name": "Virulent Blood of Agamaggan",
+     "id": null,
+     "minLevel": 42,
+     "maxLevel": 42,
+     "classification": "elite",
+     "note": "NEW in Forever (also Barrens)"
+    },
+    {
+     "name": "Ragglesnout",
+     "id": 7354,
+     "minLevel": 40,
+     "maxLevel": 40,
+     "classification": "rare"
+    },
+    {
+     "name": "Mordresh Fire Eye",
+     "id": 7357,
+     "minLevel": 39,
+     "maxLevel": 39,
+     "classification": "boss"
+    },
+    {
+     "name": "Tuten'kash",
+     "id": null,
+     "minLevel": 40,
+     "maxLevel": 40,
+     "classification": "boss"
+    },
+    {
+     "name": "Glutton",
+     "id": 8567,
+     "minLevel": 40,
+     "maxLevel": 40,
+     "classification": "boss"
+    },
+    {
+     "name": "Plaguemaw the Rotting",
+     "id": 7356,
+     "minLevel": 40,
+     "maxLevel": 40,
+     "classification": "boss"
+    },
+    {
+     "name": "Lady Falther'ess",
+     "id": 14686,
+     "minLevel": 40,
+     "maxLevel": 40,
+     "classification": "boss",
+     "note": "quest summon"
+    },
+    {
+     "name": "Amnennar the Coldbringer",
+     "id": 7358,
+     "minLevel": 41,
+     "maxLevel": 41,
+     "classification": "boss"
+    }
+   ],
+   "trashMin": 34,
+   "trashMax": 42,
+   "bossMin": 39,
+   "bossMax": 41,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=722",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "Confirmed low-level pocket: entrance Withered quilboars are 34-35 (normal boars 34) vs recommended 40-50 (guide body) / 37-46 (heading). Spirit of Agamaggan 222522 (61, SoD) excluded.",
+   "eliteShareTrashTypes": 0.7,
+   "oldEstimate": {
+    "min": 37,
+    "max": 50
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": -3,
+    "overallMax": -8
+   }
+  },
+  {
+   "key": "KROLDOK",
+   "name": "Krol'dok Stronghold",
+   "wing": null,
+   "recommendedRange": {
+    "min": 40,
+    "max": 45,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "warcraftTavern": "40-47",
+    "icyVeins": "40-45",
+    "note": "originally mislisted 40-55, corrected to 40-45"
+   },
+   "npcs": [
+    {
+     "name": "(trash, unnamed in sources)",
+     "id": null,
+     "minLevel": 40,
+     "maxLevel": 44,
+     "classification": "elite",
+     "note": "estimated"
+    },
+    {
+     "name": "(bosses, unnamed in sources)",
+     "id": null,
+     "minLevel": 42,
+     "maxLevel": 45,
+     "classification": "boss",
+     "note": "estimated"
+    }
+   ],
+   "trashMin": 40,
+   "trashMax": 44,
+   "bossMin": 42,
+   "bossMax": 45,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=16842",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+    "https://www.warcrafttavern.com/forever/news/kroldok-stronghold-dungeon-level-range-corrected/"
+   ],
+   "source_kind": "guide_estimate",
+   "notes": "NEW dungeon; Wowhead has no NPC levels. Boss levels 42-45 come from a Wowhead user comment ('The bosses are lvl 42-45 elite mobs'); trash is an estimate.",
+   "eliteShareTrashTypes": 1.0,
+   "oldEstimate": {
+    "min": 37,
+    "max": 45
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 3,
+    "overallMax": 0
+   }
+  },
+  {
+   "key": "ULDA",
+   "name": "Uldaman",
+   "wing": null,
+   "recommendedRange": {
+    "min": 42,
+    "max": 52,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "wowheadZoneInfobox": "42-52",
+    "warcraftTavern": "41-51"
+   },
+   "npcs": [
+    {
+     "name": "Cleft Scorpid",
+     "id": 7078,
+     "minLevel": 35,
+     "maxLevel": 36,
+     "classification": "normal"
+    },
+    {
+     "name": "Stonevault Ambusher",
+     "id": null,
+     "minLevel": 35,
+     "maxLevel": 35,
+     "classification": "normal"
+    },
+    {
+     "name": "Stonevault Rockchewer",
+     "id": null,
+     "minLevel": 36,
+     "maxLevel": 37,
+     "classification": "elite",
+     "note": "also Badlands outside"
+    },
+    {
+     "name": "Stonevault Oracle",
+     "id": null,
+     "minLevel": 37,
+     "maxLevel": 38,
+     "classification": "elite"
+    },
+    {
+     "name": "Shrike Bat",
+     "id": null,
+     "minLevel": 38,
+     "maxLevel": 39,
+     "classification": "elite"
+    },
+    {
+     "name": "Stonevault Cave Lurker",
+     "id": null,
+     "minLevel": 38,
+     "maxLevel": 39,
+     "classification": "elite"
+    },
+    {
+     "name": "Jadespine Basilisk",
+     "id": 4863,
+     "minLevel": 39,
+     "maxLevel": 40,
+     "classification": "elite"
+    },
+    {
+     "name": "Shadowforge Relic Hunter",
+     "id": null,
+     "minLevel": 39,
+     "maxLevel": 40,
+     "classification": "elite"
+    },
+    {
+     "name": "Venomlash Scorpid",
+     "id": null,
+     "minLevel": 39,
+     "maxLevel": 40,
+     "classification": "elite"
+    },
+    {
+     "name": "Shadowforge Geologist",
+     "id": null,
+     "minLevel": 40,
+     "maxLevel": 41,
+     "classification": "elite"
+    },
+    {
+     "name": "Deadly Cleft Scorpid",
+     "id": 7405,
+     "minLevel": 42,
+     "maxLevel": 43,
+     "classification": "normal"
+    },
+    {
+     "name": "Shadowforge Ambusher",
+     "id": null,
+     "minLevel": 43,
+     "maxLevel": 44,
+     "classification": "normal"
+    },
+    {
+     "name": "Shadowforge Archaeologist",
+     "id": null,
+     "minLevel": 43,
+     "maxLevel": 44,
+     "classification": "elite"
+    },
+    {
+     "name": "Shadowforge Darkcaster",
+     "id": null,
+     "minLevel": 43,
+     "maxLevel": 44,
+     "classification": "elite"
+    },
+    {
+     "name": "Shadowforge Sharpshooter",
+     "id": null,
+     "minLevel": 43,
+     "maxLevel": 44,
+     "classification": "elite"
+    },
+    {
+     "name": "Stonevault Brawler",
+     "id": null,
+     "minLevel": 43,
+     "maxLevel": 44,
+     "classification": "elite"
+    },
+    {
+     "name": "Stonevault Geomancer",
+     "id": null,
+     "minLevel": 43,
+     "maxLevel": 44,
+     "classification": "elite"
+    },
+    {
+     "name": "Stone Steward",
+     "id": null,
+     "minLevel": 44,
+     "maxLevel": 44,
+     "classification": "elite"
+    },
+    {
+     "name": "Stonevault Flameweaver",
+     "id": null,
+     "minLevel": 44,
+     "maxLevel": 45,
+     "classification": "elite"
+    },
+    {
+     "name": "Stonevault Mauler",
+     "id": null,
+     "minLevel": 44,
+     "maxLevel": 45,
+     "classification": "elite"
+    },
+    {
+     "name": "Vault Warder",
+     "id": null,
+     "minLevel": 45,
+     "maxLevel": 45,
+     "classification": "elite"
+    },
+    {
+     "name": "Stone Keeper",
+     "id": 4857,
+     "minLevel": 46,
+     "maxLevel": 46,
+     "classification": "elite"
+    },
+    {
+     "name": "Earthen Rocksmasher",
+     "id": 7011,
+     "minLevel": 42,
+     "maxLevel": 43,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "Archaedas event add"
+    },
+    {
+     "name": "Earthen Sculptor",
+     "id": 7012,
+     "minLevel": 42,
+     "maxLevel": 43,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "Archaedas event add"
+    },
+    {
+     "name": "Earthen Custodian",
+     "id": 7309,
+     "minLevel": 44,
+     "maxLevel": 45,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "Archaedas event add"
+    },
+    {
+     "name": "Earthen Guardian",
+     "id": 7076,
+     "minLevel": 44,
+     "maxLevel": 45,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "Archaedas event add"
+    },
+    {
+     "name": "Obsidian Shard",
+     "id": 7209,
+     "minLevel": 35,
+     "maxLevel": 35,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "Sentinel add"
+    },
+    {
+     "name": "Remains of a Paladin",
+     "id": null,
+     "minLevel": 35,
+     "maxLevel": 35,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "quest NPC"
+    },
+    {
+     "name": "Revelosh",
+     "id": 6910,
+     "minLevel": 40,
+     "maxLevel": 40,
+     "classification": "boss"
+    },
+    {
+     "name": "Ironaya",
+     "id": 7228,
+     "minLevel": 40,
+     "maxLevel": 40,
+     "classification": "boss"
+    },
+    {
+     "name": "Eric \"The Swift\"",
+     "id": 6907,
+     "minLevel": 40,
+     "maxLevel": 40,
+     "classification": "boss"
+    },
+    {
+     "name": "Olaf",
+     "id": 6908,
+     "minLevel": 40,
+     "maxLevel": 40,
+     "classification": "boss"
+    },
+    {
+     "name": "Baelog",
+     "id": 6906,
+     "minLevel": 41,
+     "maxLevel": 41,
+     "classification": "boss"
+    },
+    {
+     "name": "Obsidian Sentinel",
+     "id": 7023,
+     "minLevel": 42,
+     "maxLevel": 42,
+     "classification": "boss"
+    },
+    {
+     "name": "Ancient Stone Keeper",
+     "id": 7206,
+     "minLevel": 44,
+     "maxLevel": 44,
+     "classification": "boss"
+    },
+    {
+     "name": "Galgann Firehammer",
+     "id": 7291,
+     "minLevel": 45,
+     "maxLevel": 45,
+     "classification": "boss"
+    },
+    {
+     "name": "Grimlok",
+     "id": 4854,
+     "minLevel": 45,
+     "maxLevel": 45,
+     "classification": "boss"
+    },
+    {
+     "name": "Archaedas",
+     "id": 2748,
+     "minLevel": 47,
+     "maxLevel": 47,
+     "classification": "boss"
+    }
+   ],
+   "trashMin": 35,
+   "trashMax": 46,
+   "bossMin": 40,
+   "bossMax": 47,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=1337",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "Trash 35-46 (front section normals 35-36, elites from 36). Annora/Lore Keeper (friendly) excluded.",
+   "eliteShareTrashTypes": 0.82,
+   "oldEstimate": {
+    "min": 39,
+    "max": 52
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": -4,
+    "overallMax": -5
+   }
+  },
+  {
+   "key": "ZF",
+   "name": "Zul'Farrak",
+   "wing": null,
+   "recommendedRange": {
+    "min": 44,
+    "max": 54,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "wowheadZoneInfobox": "46-56",
+    "warcraftTavern": "44-54"
+   },
+   "npcs": [
+    {
+     "name": "Sandfury Acolyte",
+     "id": 8876,
+     "minLevel": 42,
+     "maxLevel": 44,
+     "classification": "normal"
+    },
+    {
+     "name": "Sandfury Cretin",
+     "id": 7789,
+     "minLevel": 43,
+     "maxLevel": 45,
+     "classification": "elite"
+    },
+    {
+     "name": "Sandfury Shadowcaster",
+     "id": null,
+     "minLevel": 43,
+     "maxLevel": 44,
+     "classification": "elite"
+    },
+    {
+     "name": "Sandfury Slave",
+     "id": null,
+     "minLevel": 43,
+     "maxLevel": 44,
+     "classification": "normal"
+    },
+    {
+     "name": "Zul'Farrak Zombie",
+     "id": null,
+     "minLevel": 43,
+     "maxLevel": 44,
+     "classification": "elite"
+    },
+    {
+     "name": "Sandfury Blood Drinker",
+     "id": 5649,
+     "minLevel": 44,
+     "maxLevel": 45,
+     "classification": "elite"
+    },
+    {
+     "name": "Sandfury Drudge",
+     "id": 7788,
+     "minLevel": 44,
+     "maxLevel": 45,
+     "classification": "normal"
+    },
+    {
+     "name": "Sandfury Witch Doctor",
+     "id": null,
+     "minLevel": 44,
+     "maxLevel": 45,
+     "classification": "elite"
+    },
+    {
+     "name": "Sandfury Zealot",
+     "id": null,
+     "minLevel": 44,
+     "maxLevel": 45,
+     "classification": "normal"
+    },
+    {
+     "name": "Scarab",
+     "id": null,
+     "minLevel": 44,
+     "maxLevel": 46,
+     "classification": "normal"
+    },
+    {
+     "name": "Sandfury Guardian",
+     "id": null,
+     "minLevel": 45,
+     "maxLevel": 46,
+     "classification": "elite"
+    },
+    {
+     "name": "Sandfury Shadowhunter",
+     "id": null,
+     "minLevel": 45,
+     "maxLevel": 46,
+     "classification": "elite"
+    },
+    {
+     "name": "Sandfury Soul Eater",
+     "id": null,
+     "minLevel": 45,
+     "maxLevel": 46,
+     "classification": "elite"
+    },
+    {
+     "name": "Zul'Farrak Dead Hero",
+     "id": null,
+     "minLevel": 45,
+     "maxLevel": 46,
+     "classification": "normal"
+    },
+    {
+     "name": "Sul'lithuz Sandcrawler",
+     "id": null,
+     "minLevel": 45,
+     "maxLevel": 47,
+     "classification": "elite"
+    },
+    {
+     "name": "Sul'lithuz Abomination",
+     "id": null,
+     "minLevel": 47,
+     "maxLevel": 47,
+     "classification": "elite",
+     "note": "Forever: type changed"
+    },
+    {
+     "name": "Servant of Antu'sul",
+     "id": null,
+     "minLevel": 48,
+     "maxLevel": 48,
+     "classification": "elite",
+     "excludedFromRange": true,
+     "note": "boss add"
+    },
+    {
+     "name": "Sul'lithuz Hatchling",
+     "id": null,
+     "minLevel": 30,
+     "maxLevel": 35,
+     "classification": "elite",
+     "excludedFromRange": true,
+     "note": "egg spawn"
+    },
+    {
+     "name": "Sul'lithuz Broodling",
+     "id": null,
+     "minLevel": 39,
+     "maxLevel": 39,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "summon"
+    },
+    {
+     "name": "Skeleton of Zum'rah",
+     "id": null,
+     "minLevel": 35,
+     "maxLevel": 35,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "summon"
+    },
+    {
+     "name": "Weegli Blastfuse",
+     "id": null,
+     "minLevel": 43,
+     "maxLevel": 43,
+     "classification": "elite",
+     "excludedFromRange": true,
+     "note": "pyramid event NPC"
+    },
+    {
+     "name": "Murta Grimgut",
+     "id": 7608,
+     "minLevel": 44,
+     "maxLevel": 44,
+     "classification": "elite",
+     "excludedFromRange": true,
+     "note": "pyramid event NPC"
+    },
+    {
+     "name": "Oro Eyegouge",
+     "id": 7606,
+     "minLevel": 44,
+     "maxLevel": 44,
+     "classification": "elite",
+     "excludedFromRange": true,
+     "note": "pyramid event NPC"
+    },
+    {
+     "name": "Raven",
+     "id": 7605,
+     "minLevel": 44,
+     "maxLevel": 44,
+     "classification": "elite",
+     "excludedFromRange": true,
+     "note": "pyramid event NPC"
+    },
+    {
+     "name": "Sergeant Bly",
+     "id": null,
+     "minLevel": 45,
+     "maxLevel": 45,
+     "classification": "elite",
+     "excludedFromRange": true,
+     "note": "pyramid event NPC"
+    },
+    {
+     "name": "Dustwraith",
+     "id": 10081,
+     "minLevel": 45,
+     "maxLevel": 45,
+     "classification": "rare"
+    },
+    {
+     "name": "Sandarr Dunereaver",
+     "id": 10080,
+     "minLevel": 45,
+     "maxLevel": 45,
+     "classification": "rare"
+    },
+    {
+     "name": "Zerillis",
+     "id": 10082,
+     "minLevel": 45,
+     "maxLevel": 45,
+     "classification": "rare"
+    },
+    {
+     "name": "Theka the Martyr",
+     "id": 7272,
+     "minLevel": 45,
+     "maxLevel": 46,
+     "classification": "boss"
+    },
+    {
+     "name": "Nekrum Gutchewer",
+     "id": 7796,
+     "minLevel": 45,
+     "maxLevel": 46,
+     "classification": "boss"
+    },
+    {
+     "name": "Gahz'rilla",
+     "id": 7273,
+     "minLevel": 46,
+     "maxLevel": 46,
+     "classification": "boss"
+    },
+    {
+     "name": "Hydromancer Velratha",
+     "id": 7795,
+     "minLevel": 46,
+     "maxLevel": 46,
+     "classification": "boss"
+    },
+    {
+     "name": "Ruuzlu",
+     "id": 7797,
+     "minLevel": 46,
+     "maxLevel": 46,
+     "classification": "boss"
+    },
+    {
+     "name": "Witch Doctor Zum'rah",
+     "id": 7271,
+     "minLevel": 46,
+     "maxLevel": 46,
+     "classification": "boss"
+    },
+    {
+     "name": "Sandfury Executioner",
+     "id": 7274,
+     "minLevel": 46,
+     "maxLevel": 46,
+     "classification": "boss"
+    },
+    {
+     "name": "Shadowpriest Sezz'ziz",
+     "id": 7275,
+     "minLevel": 47,
+     "maxLevel": 47,
+     "classification": "boss"
+    },
+    {
+     "name": "Antu'sul",
+     "id": 8127,
+     "minLevel": 48,
+     "maxLevel": 48,
+     "classification": "boss"
+    },
+    {
+     "name": "Chief Ukorz Sandscalp",
+     "id": 7267,
+     "minLevel": 48,
+     "maxLevel": 48,
+     "classification": "boss"
+    }
+   ],
+   "trashMin": 42,
+   "trashMax": 47,
+   "bossMin": 45,
+   "bossMax": 48,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=1176",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "Trash 42-47, bosses 45-48 - far below the 54 recommended max. Delirious Ancient 222573 (52, SoD) excluded.",
+   "eliteShareTrashTypes": 0.68,
+   "oldEstimate": {
+    "min": 41,
+    "max": 54
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 1,
+    "overallMax": -6
+   }
+  },
+  {
+   "key": "MARA_WG",
+   "name": "Maraudon",
+   "wing": "Wicked Grotto",
+   "recommendedRange": {
+    "min": 45,
+    "max": 53,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "wowheadZoneInfobox": "42-52 (whole)",
+    "warcraftTavern": "46-55 (whole)"
+   },
+   "npcs": [
+    {
+     "name": "Corruptor",
+     "id": 12217,
+     "minLevel": 42,
+     "maxLevel": 43,
+     "classification": "normal"
+    },
+    {
+     "name": "Poison Sprite",
+     "id": null,
+     "minLevel": 42,
+     "maxLevel": 43,
+     "classification": "normal"
+    },
+    {
+     "name": "Putridus Shadowstalker",
+     "id": null,
+     "minLevel": 42,
+     "maxLevel": 44,
+     "classification": "elite"
+    },
+    {
+     "name": "Putridus Satyr",
+     "id": null,
+     "minLevel": 43,
+     "maxLevel": 44,
+     "classification": "elite"
+    },
+    {
+     "name": "Deeprot Stomper",
+     "id": 13141,
+     "minLevel": 43,
+     "maxLevel": 44,
+     "classification": "elite"
+    },
+    {
+     "name": "Putridus Trickster",
+     "id": null,
+     "minLevel": 44,
+     "maxLevel": 45,
+     "classification": "elite"
+    },
+    {
+     "name": "Deeprot Tangler",
+     "id": 13142,
+     "minLevel": 44,
+     "maxLevel": 45,
+     "classification": "elite"
+    },
+    {
+     "name": "Corrupt Force of Nature",
+     "id": 13743,
+     "minLevel": 44,
+     "maxLevel": 44,
+     "classification": "normal"
+    },
+    {
+     "name": "Celebrian Dryad",
+     "id": 11793,
+     "minLevel": 45,
+     "maxLevel": 46,
+     "classification": "elite"
+    },
+    {
+     "name": "Sister of Celebrian",
+     "id": null,
+     "minLevel": 46,
+     "maxLevel": 47,
+     "classification": "elite"
+    },
+    {
+     "name": "Spirit of Veng",
+     "id": null,
+     "minLevel": 47,
+     "maxLevel": 47,
+     "classification": "elite"
+    },
+    {
+     "name": "Lord Vyletongue",
+     "id": 12236,
+     "minLevel": 47,
+     "maxLevel": 47,
+     "classification": "boss"
+    },
+    {
+     "name": "Celebras the Cursed",
+     "id": 12225,
+     "minLevel": 49,
+     "maxLevel": 49,
+     "classification": "boss"
+    }
+   ],
+   "trashMin": 42,
+   "trashMax": 47,
+   "bossMin": 47,
+   "bossMax": 49,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=2100",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "Single Wowhead zone; wing assignment by Classic/LFD layout (a few trash types approximate). Trash 42-47. Delirious Ancient 223264 (52, SoD) excluded.",
+   "eliteShareTrashTypes": 0.73,
+   "oldEstimate": {
+    "min": 42,
+    "max": 53
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 0,
+    "overallMax": -4
+   }
+  },
+  {
+   "key": "MARA_FC",
+   "name": "Maraudon",
+   "wing": "Foulspore Cavern",
+   "recommendedRange": {
+    "min": 45,
+    "max": 53,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "wowheadZoneInfobox": "42-52 (whole)",
+    "warcraftTavern": "46-55 (whole)"
+   },
+   "npcs": [
+    {
+     "name": "Barbed Lasher",
+     "id": 12219,
+     "minLevel": 44,
+     "maxLevel": 45,
+     "classification": "elite"
+    },
+    {
+     "name": "Constrictor Vine",
+     "id": 12220,
+     "minLevel": 45,
+     "maxLevel": 46,
+     "classification": "elite"
+    },
+    {
+     "name": "Creeping Sludge",
+     "id": 12222,
+     "minLevel": 45,
+     "maxLevel": 46,
+     "classification": "elite"
+    },
+    {
+     "name": "Cavern Lurker",
+     "id": 12223,
+     "minLevel": 45,
+     "maxLevel": 46,
+     "classification": "elite"
+    },
+    {
+     "name": "Noxious Slime",
+     "id": 12221,
+     "minLevel": 46,
+     "maxLevel": 47,
+     "classification": "elite"
+    },
+    {
+     "name": "Cavern Shambler",
+     "id": 12224,
+     "minLevel": 46,
+     "maxLevel": 47,
+     "classification": "elite"
+    },
+    {
+     "name": "Spirit of Maraudos",
+     "id": null,
+     "minLevel": 46,
+     "maxLevel": 46,
+     "classification": "elite"
+    },
+    {
+     "name": "Noxxion's Spawn",
+     "id": null,
+     "minLevel": 46,
+     "maxLevel": 46,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "boss add"
+    },
+    {
+     "name": "Meshlok the Harvester",
+     "id": 12237,
+     "minLevel": 48,
+     "maxLevel": 48,
+     "classification": "rare"
+    },
+    {
+     "name": "Noxxion",
+     "id": 13282,
+     "minLevel": 48,
+     "maxLevel": 48,
+     "classification": "boss"
+    },
+    {
+     "name": "Razorlash",
+     "id": 12258,
+     "minLevel": 48,
+     "maxLevel": 48,
+     "classification": "boss"
+    }
+   ],
+   "trashMin": 44,
+   "trashMax": 48,
+   "bossMin": 48,
+   "bossMax": 48,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=2100",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "Single Wowhead zone; wing assignment by Classic/LFD layout (a few trash types approximate). Trash 44-47. Delirious Ancient 223264 (52, SoD) excluded.",
+   "eliteShareTrashTypes": 1.0,
+   "oldEstimate": {
+    "min": 42,
+    "max": 53
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 2,
+    "overallMax": -5
+   }
+  },
+  {
+   "key": "MARA_ESF",
+   "name": "Maraudon",
+   "wing": "Earth Song Falls",
+   "recommendedRange": {
+    "min": 48,
+    "max": 57,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "wowheadZoneInfobox": "42-52 (whole)",
+    "warcraftTavern": "46-55 (whole)"
+   },
+   "npcs": [
+    {
+     "name": "Spewed Larva",
+     "id": null,
+     "minLevel": 45,
+     "maxLevel": 47,
+     "classification": "elite"
+    },
+    {
+     "name": "Vile Larva",
+     "id": null,
+     "minLevel": 45,
+     "maxLevel": 47,
+     "classification": "normal"
+    },
+    {
+     "name": "Theradrim Shardling",
+     "id": null,
+     "minLevel": 46,
+     "maxLevel": 46,
+     "classification": "normal"
+    },
+    {
+     "name": "Thessala Hydra",
+     "id": null,
+     "minLevel": 46,
+     "maxLevel": 47,
+     "classification": "elite",
+     "note": "Forever: type changed"
+    },
+    {
+     "name": "Stolid Snapjaw",
+     "id": null,
+     "minLevel": 46,
+     "maxLevel": 47,
+     "classification": "normal"
+    },
+    {
+     "name": "Subterranean Diemetradon",
+     "id": null,
+     "minLevel": 46,
+     "maxLevel": 48,
+     "classification": "elite"
+    },
+    {
+     "name": "Deep Borer",
+     "id": 11789,
+     "minLevel": 46,
+     "maxLevel": 48,
+     "classification": "normal"
+    },
+    {
+     "name": "Theradrim Guardian",
+     "id": null,
+     "minLevel": 47,
+     "maxLevel": 48,
+     "classification": "elite"
+    },
+    {
+     "name": "Primordial Behemoth",
+     "id": null,
+     "minLevel": 48,
+     "maxLevel": 49,
+     "classification": "elite"
+    },
+    {
+     "name": "Noxxious Scion",
+     "id": null,
+     "minLevel": 46,
+     "maxLevel": 46,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "Theradras add"
+    },
+    {
+     "name": "Tinkerer Gizlock",
+     "id": 13601,
+     "minLevel": 50,
+     "maxLevel": 50,
+     "classification": "boss"
+    },
+    {
+     "name": "Rotgrip",
+     "id": 13596,
+     "minLevel": 50,
+     "maxLevel": 50,
+     "classification": "boss"
+    },
+    {
+     "name": "Landslide",
+     "id": 12203,
+     "minLevel": 50,
+     "maxLevel": 50,
+     "classification": "boss"
+    },
+    {
+     "name": "Princess Theradras",
+     "id": 12201,
+     "minLevel": 51,
+     "maxLevel": 51,
+     "classification": "boss"
+    }
+   ],
+   "trashMin": 45,
+   "trashMax": 49,
+   "bossMin": 50,
+   "bossMax": 51,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=2100",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "Single Wowhead zone; wing assignment by Classic/LFD layout (a few trash types approximate). Trash 45-49. Delirious Ancient 223264 (52, SoD) excluded.",
+   "eliteShareTrashTypes": 0.56,
+   "oldEstimate": {
+    "min": 45,
+    "max": 57
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 0,
+    "overallMax": -6
+   }
+  },
+  {
+   "key": "ALCAZ",
+   "name": "Alcaz Prison",
+   "wing": null,
+   "recommendedRange": {
+    "min": 48,
+    "max": 53,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "warcraftTavern": "48-55",
+    "icyVeins": "48-53"
+   },
+   "npcs": [
+    {
+     "name": "(trash, unnamed in sources)",
+     "id": null,
+     "minLevel": 48,
+     "maxLevel": 51,
+     "classification": "elite",
+     "note": "estimated"
+    },
+    {
+     "name": "(bosses, unnamed in sources)",
+     "id": null,
+     "minLevel": 50,
+     "maxLevel": 53,
+     "classification": "boss",
+     "note": "estimated"
+    }
+   ],
+   "trashMin": 48,
+   "trashMax": 51,
+   "bossMin": 50,
+   "bossMax": 53,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=16620",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "guide_estimate",
+   "notes": "NEW dungeon; no published mob levels (Wowhead commenter: levels shown as 'Elite' instead of numbers). Estimate only.",
+   "eliteShareTrashTypes": 1.0,
+   "oldEstimate": {
+    "min": 45,
+    "max": 53
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 3,
+    "overallMax": 0
+   }
+  },
+  {
+   "key": "ST",
+   "name": "Sunken Temple",
+   "wing": null,
+   "recommendedRange": {
+    "min": 50,
+    "max": 60,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "wowheadZoneInfobox": "50-60",
+    "warcraftTavern": "50-60"
+   },
+   "npcs": [
+    {
+     "name": "Hakkari Minion",
+     "id": null,
+     "minLevel": 45,
+     "maxLevel": 46,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "summon"
+    },
+    {
+     "name": "Slime Maggot",
+     "id": null,
+     "minLevel": 45,
+     "maxLevel": 46,
+     "classification": "normal"
+    },
+    {
+     "name": "Atal'ai Slave",
+     "id": 8318,
+     "minLevel": 46,
+     "maxLevel": 47,
+     "classification": "normal"
+    },
+    {
+     "name": "Atal'ai Skeleton",
+     "id": 8324,
+     "minLevel": 46,
+     "maxLevel": 50,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "summon"
+    },
+    {
+     "name": "Murk Worm",
+     "id": null,
+     "minLevel": 47,
+     "maxLevel": 50,
+     "classification": "elite"
+    },
+    {
+     "name": "Saturated Ooze",
+     "id": null,
+     "minLevel": 47,
+     "maxLevel": 48,
+     "classification": "elite"
+    },
+    {
+     "name": "Deep Lurker",
+     "id": null,
+     "minLevel": 47,
+     "maxLevel": 49,
+     "classification": "elite"
+    },
+    {
+     "name": "Atal'ai Warrior",
+     "id": 5256,
+     "minLevel": 48,
+     "maxLevel": 49,
+     "classification": "elite"
+    },
+    {
+     "name": "Unliving Atal'ai",
+     "id": null,
+     "minLevel": 48,
+     "maxLevel": 49,
+     "classification": "elite"
+    },
+    {
+     "name": "Atal'ai Corpse Eater",
+     "id": 5270,
+     "minLevel": 49,
+     "maxLevel": 50,
+     "classification": "elite"
+    },
+    {
+     "name": "Atal'ai Witch Doctor",
+     "id": null,
+     "minLevel": 49,
+     "maxLevel": 50,
+     "classification": "elite"
+    },
+    {
+     "name": "Hakkari Bloodkeeper",
+     "id": null,
+     "minLevel": 49,
+     "maxLevel": 50,
+     "classification": "elite",
+     "note": "Forever: type changed"
+    },
+    {
+     "name": "Hakkari Frostwing",
+     "id": null,
+     "minLevel": 49,
+     "maxLevel": 50,
+     "classification": "elite"
+    },
+    {
+     "name": "Hakkari Sapper",
+     "id": null,
+     "minLevel": 49,
+     "maxLevel": 50,
+     "classification": "elite"
+    },
+    {
+     "name": "Nightmare Suppressor",
+     "id": null,
+     "minLevel": 49,
+     "maxLevel": 50,
+     "classification": "elite"
+    },
+    {
+     "name": "Nightmare Wanderer",
+     "id": null,
+     "minLevel": 49,
+     "maxLevel": 50,
+     "classification": "elite"
+    },
+    {
+     "name": "Nightmare Whelp",
+     "id": null,
+     "minLevel": 49,
+     "maxLevel": 50,
+     "classification": "normal"
+    },
+    {
+     "name": "Shade of Hakkar",
+     "id": null,
+     "minLevel": 49,
+     "maxLevel": 50,
+     "classification": "elite"
+    },
+    {
+     "name": "Atal'ai Deathwalker",
+     "id": 5271,
+     "minLevel": 50,
+     "maxLevel": 51,
+     "classification": "elite"
+    },
+    {
+     "name": "Atal'ai Deathwalker's Spirit",
+     "id": 8317,
+     "minLevel": 50,
+     "maxLevel": 51,
+     "classification": "elite"
+    },
+    {
+     "name": "Atal'ai High Priest",
+     "id": 5273,
+     "minLevel": 50,
+     "maxLevel": 51,
+     "classification": "elite"
+    },
+    {
+     "name": "Nightmare Scalebane",
+     "id": null,
+     "minLevel": 50,
+     "maxLevel": 51,
+     "classification": "elite"
+    },
+    {
+     "name": "Nightmare Wyrmkin",
+     "id": null,
+     "minLevel": 50,
+     "maxLevel": 51,
+     "classification": "elite"
+    },
+    {
+     "name": "Spawn of Hakkar",
+     "id": null,
+     "minLevel": 50,
+     "maxLevel": 51,
+     "classification": "elite"
+    },
+    {
+     "name": "Atal'alarion",
+     "id": null,
+     "minLevel": 50,
+     "maxLevel": 50,
+     "classification": "boss"
+    },
+    {
+     "name": "Gasher",
+     "id": null,
+     "minLevel": 51,
+     "maxLevel": 51,
+     "classification": "boss"
+    },
+    {
+     "name": "Loro",
+     "id": null,
+     "minLevel": 51,
+     "maxLevel": 51,
+     "classification": "boss"
+    },
+    {
+     "name": "Zolo",
+     "id": null,
+     "minLevel": 51,
+     "maxLevel": 51,
+     "classification": "boss"
+    },
+    {
+     "name": "Weaver",
+     "id": 5720,
+     "minLevel": 51,
+     "maxLevel": 51,
+     "classification": "boss"
+    },
+    {
+     "name": "Hukku",
+     "id": null,
+     "minLevel": 52,
+     "maxLevel": 52,
+     "classification": "boss"
+    },
+    {
+     "name": "Mijan",
+     "id": null,
+     "minLevel": 52,
+     "maxLevel": 52,
+     "classification": "boss"
+    },
+    {
+     "name": "Zul'Lor",
+     "id": null,
+     "minLevel": 52,
+     "maxLevel": 52,
+     "classification": "boss"
+    },
+    {
+     "name": "Morphaz",
+     "id": 5719,
+     "minLevel": 52,
+     "maxLevel": 52,
+     "classification": "boss"
+    },
+    {
+     "name": "Dreamscythe",
+     "id": 5721,
+     "minLevel": 53,
+     "maxLevel": 53,
+     "classification": "boss"
+    },
+    {
+     "name": "Hazzas",
+     "id": 5722,
+     "minLevel": 53,
+     "maxLevel": 53,
+     "classification": "boss"
+    },
+    {
+     "name": "Ogom the Wretched",
+     "id": 5711,
+     "minLevel": 53,
+     "maxLevel": 53,
+     "classification": "boss"
+    },
+    {
+     "name": "Jammal'an the Prophet",
+     "id": 5710,
+     "minLevel": 54,
+     "maxLevel": 54,
+     "classification": "boss"
+    },
+    {
+     "name": "Shade of Eranikus",
+     "id": 5709,
+     "minLevel": 55,
+     "maxLevel": 55,
+     "classification": "boss"
+    },
+    {
+     "name": "Avatar of Hakkar",
+     "id": 8443,
+     "minLevel": 55,
+     "maxLevel": 55,
+     "classification": "boss",
+     "note": "Forever lists no level"
+    }
+   ],
+   "trashMin": 45,
+   "trashMax": 51,
+   "bossMin": 50,
+   "bossMax": 55,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=1477",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "Forever listing heavily polluted by SoD Sunken Temple raid duplicates (ids 22xxxx, single levels 50-52 or '??'); removed. Trash 45-51 (elites 47-51). Avatar of Hakkar shows no level in Forever (Classic 55).",
+   "eliteShareTrashTypes": 0.86,
+   "oldEstimate": {
+    "min": 47,
+    "max": 62
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": -2,
+    "overallMax": -7
+   }
+  },
+  {
+   "key": "BRD",
+   "name": "Blackrock Depths",
+   "wing": null,
+   "recommendedRange": {
+    "min": 52,
+    "max": 60,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "wowheadZoneInfobox": "52-60",
+    "warcraftTavern": "52-60"
+   },
+   "npcs": [
+    {
+     "name": "Anvilrage Overseer",
+     "id": null,
+     "minLevel": 48,
+     "maxLevel": 49,
+     "classification": "elite"
+    },
+    {
+     "name": "Grim Patron",
+     "id": null,
+     "minLevel": 48,
+     "maxLevel": 52,
+     "classification": "normal"
+    },
+    {
+     "name": "Guzzling Patron",
+     "id": null,
+     "minLevel": 48,
+     "maxLevel": 52,
+     "classification": "normal"
+    },
+    {
+     "name": "Hammered Patron",
+     "id": null,
+     "minLevel": 48,
+     "maxLevel": 52,
+     "classification": "elite"
+    },
+    {
+     "name": "Ribbly's Crony",
+     "id": 10043,
+     "minLevel": 48,
+     "maxLevel": 52,
+     "classification": "elite"
+    },
+    {
+     "name": "Anvilrage Warden",
+     "id": null,
+     "minLevel": 49,
+     "maxLevel": 50,
+     "classification": "elite"
+    },
+    {
+     "name": "Bloodhound",
+     "id": null,
+     "minLevel": 49,
+     "maxLevel": 50,
+     "classification": "normal"
+    },
+    {
+     "name": "Anvilrage Guardsman",
+     "id": null,
+     "minLevel": 50,
+     "maxLevel": 51,
+     "classification": "elite"
+    },
+    {
+     "name": "Anvilrage Patrol",
+     "id": null,
+     "minLevel": 50,
+     "maxLevel": 50,
+     "classification": "elite"
+    },
+    {
+     "name": "Twilight's Hammer Torturer",
+     "id": 8912,
+     "minLevel": 50,
+     "maxLevel": 51,
+     "classification": "elite"
+    },
+    {
+     "name": "Fireguard",
+     "id": null,
+     "minLevel": 50,
+     "maxLevel": 52,
+     "classification": "elite"
+    },
+    {
+     "name": "Fireguard Destroyer",
+     "id": null,
+     "minLevel": 50,
+     "maxLevel": 51,
+     "classification": "elite",
+     "note": "second spawn group 54-56"
+    },
+    {
+     "name": "Borer Beetle",
+     "id": null,
+     "minLevel": 50,
+     "maxLevel": 52,
+     "classification": "normal"
+    },
+    {
+     "name": "Burrowing Thundersnout",
+     "id": null,
+     "minLevel": 50,
+     "maxLevel": 52,
+     "classification": "normal"
+    },
+    {
+     "name": "Cave Creeper",
+     "id": null,
+     "minLevel": 50,
+     "maxLevel": 52,
+     "classification": "normal"
+    },
+    {
+     "name": "Dark Screecher",
+     "id": null,
+     "minLevel": 50,
+     "maxLevel": 52,
+     "classification": "normal"
+    },
+    {
+     "name": "Deep Stinger",
+     "id": null,
+     "minLevel": 50,
+     "maxLevel": 52,
+     "classification": "normal"
+    },
+    {
+     "name": "Dredge Worm",
+     "id": null,
+     "minLevel": 50,
+     "maxLevel": 52,
+     "classification": "normal"
+    },
+    {
+     "name": "Anvilrage Footman",
+     "id": null,
+     "minLevel": 51,
+     "maxLevel": 52,
+     "classification": "elite"
+    },
+    {
+     "name": "Anvilrage Medic",
+     "id": null,
+     "minLevel": 52,
+     "maxLevel": 53,
+     "classification": "elite"
+    },
+    {
+     "name": "Anvilrage Soldier",
+     "id": null,
+     "minLevel": 52,
+     "maxLevel": 53,
+     "classification": "elite"
+    },
+    {
+     "name": "Blazing Fireguard",
+     "id": null,
+     "minLevel": 52,
+     "maxLevel": 54,
+     "classification": "elite"
+    },
+    {
+     "name": "Doomforge Craftsman",
+     "id": null,
+     "minLevel": 52,
+     "maxLevel": 54,
+     "classification": "normal"
+    },
+    {
+     "name": "Shadowforge Peasant",
+     "id": 8896,
+     "minLevel": 52,
+     "maxLevel": 54,
+     "classification": "normal"
+    },
+    {
+     "name": "Arena Spectator",
+     "id": null,
+     "minLevel": 52,
+     "maxLevel": 54,
+     "classification": "normal"
+    },
+    {
+     "name": "Twilight Emissary",
+     "id": 8913,
+     "minLevel": 52,
+     "maxLevel": 53,
+     "classification": "elite"
+    },
+    {
+     "name": "Blackbreath Crony",
+     "id": null,
+     "minLevel": 53,
+     "maxLevel": 53,
+     "classification": "elite"
+    },
+    {
+     "name": "Dark Guard",
+     "id": null,
+     "minLevel": 53,
+     "maxLevel": 54,
+     "classification": "elite"
+    },
+    {
+     "name": "Twilight Bodyguard",
+     "id": 8914,
+     "minLevel": 53,
+     "maxLevel": 54,
+     "classification": "elite"
+    },
+    {
+     "name": "Warbringer Construct",
+     "id": 8905,
+     "minLevel": 53,
+     "maxLevel": 54,
+     "classification": "elite"
+    },
+    {
+     "name": "Anvilrage Officer",
+     "id": null,
+     "minLevel": 53,
+     "maxLevel": 54,
+     "classification": "elite"
+    },
+    {
+     "name": "Anvilrage Marshal",
+     "id": null,
+     "minLevel": 54,
+     "maxLevel": 55,
+     "classification": "elite"
+    },
+    {
+     "name": "Anvilrage Reservist",
+     "id": null,
+     "minLevel": 54,
+     "maxLevel": 55,
+     "classification": "normal"
+    },
+    {
+     "name": "Bloodhound Mastiff",
+     "id": null,
+     "minLevel": 54,
+     "maxLevel": 55,
+     "classification": "normal"
+    },
+    {
+     "name": "Doomforge Arcanasmith",
+     "id": null,
+     "minLevel": 54,
+     "maxLevel": 55,
+     "classification": "normal"
+    },
+    {
+     "name": "Doomforge Dragoon",
+     "id": null,
+     "minLevel": 54,
+     "maxLevel": 55,
+     "classification": "elite"
+    },
+    {
+     "name": "Ragereaver Golem",
+     "id": 8906,
+     "minLevel": 54,
+     "maxLevel": 55,
+     "classification": "elite"
+    },
+    {
+     "name": "Shadowforge Flame Keeper",
+     "id": 9956,
+     "minLevel": 54,
+     "maxLevel": 55,
+     "classification": "normal"
+    },
+    {
+     "name": "Twilight's Hammer Ambassador",
+     "id": 8915,
+     "minLevel": 54,
+     "maxLevel": 55,
+     "classification": "normal"
+    },
+    {
+     "name": "Crest Killer",
+     "id": null,
+     "minLevel": 54,
+     "maxLevel": 54,
+     "classification": "elite"
+    },
+    {
+     "name": "Shadowforge Citizen",
+     "id": 8902,
+     "minLevel": 54,
+     "maxLevel": 56,
+     "classification": "normal"
+    },
+    {
+     "name": "Weapon Technician",
+     "id": 8920,
+     "minLevel": 54,
+     "maxLevel": 56,
+     "classification": "normal"
+    },
+    {
+     "name": "Fireguard Destroyer (lower city)",
+     "id": null,
+     "minLevel": 54,
+     "maxLevel": 56,
+     "classification": "elite"
+    },
+    {
+     "name": "Anvilrage Captain",
+     "id": null,
+     "minLevel": 55,
+     "maxLevel": 56,
+     "classification": "elite"
+    },
+    {
+     "name": "Molten War Golem",
+     "id": null,
+     "minLevel": 55,
+     "maxLevel": 56,
+     "classification": "elite"
+    },
+    {
+     "name": "Shadowforge Senator",
+     "id": 8904,
+     "minLevel": 55,
+     "maxLevel": 56,
+     "classification": "normal"
+    },
+    {
+     "name": "Twilight's Hammer Executioner",
+     "id": 9398,
+     "minLevel": 55,
+     "maxLevel": 56,
+     "classification": "elite"
+    },
+    {
+     "name": "Wrath Hammer Construct",
+     "id": 8907,
+     "minLevel": 55,
+     "maxLevel": 56,
+     "classification": "elite"
+    },
+    {
+     "name": "Ograbisi",
+     "id": null,
+     "minLevel": 55,
+     "maxLevel": 55,
+     "classification": "elite"
+    },
+    {
+     "name": "Shill Dinger",
+     "id": 9678,
+     "minLevel": 56,
+     "maxLevel": 56,
+     "classification": "elite"
+    },
+    {
+     "name": "Spawn of Bael'Gar",
+     "id": 9436,
+     "minLevel": 50,
+     "maxLevel": 50,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "boss add"
+    },
+    {
+     "name": "Burning Spirit",
+     "id": null,
+     "minLevel": 30,
+     "maxLevel": 30,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "summon"
+    },
+    {
+     "name": "Warbringer Construct (new)",
+     "id": 278644,
+     "minLevel": 54,
+     "maxLevel": 54,
+     "classification": "elite",
+     "excludedFromRange": true,
+     "note": "NEW Forever NPC, no level listed"
+    },
+    {
+     "name": "Panzor the Invincible",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 57,
+     "classification": "rare"
+    },
+    {
+     "name": "Lord Roccor",
+     "id": 9025,
+     "minLevel": 51,
+     "maxLevel": 51,
+     "classification": "boss",
+     "note": "Forever: type changed"
+    },
+    {
+     "name": "High Interrogator Gerstahn",
+     "id": 9018,
+     "minLevel": 52,
+     "maxLevel": 52,
+     "classification": "boss"
+    },
+    {
+     "name": "Houndmaster Grebmar",
+     "id": 9319,
+     "minLevel": 52,
+     "maxLevel": 52,
+     "classification": "boss"
+    },
+    {
+     "name": "Hedrum the Creeper",
+     "id": 9032,
+     "minLevel": 53,
+     "maxLevel": 53,
+     "classification": "boss"
+    },
+    {
+     "name": "Ok'thor the Breaker",
+     "id": null,
+     "minLevel": 53,
+     "maxLevel": 53,
+     "classification": "boss"
+    },
+    {
+     "name": "Ribbly Screwspigot",
+     "id": null,
+     "minLevel": 53,
+     "maxLevel": 53,
+     "classification": "boss"
+    },
+    {
+     "name": "Anub'shiah",
+     "id": 9031,
+     "minLevel": 54,
+     "maxLevel": 54,
+     "classification": "boss"
+    },
+    {
+     "name": "Eviscerator",
+     "id": 9029,
+     "minLevel": 54,
+     "maxLevel": 54,
+     "classification": "boss"
+    },
+    {
+     "name": "Grizzle",
+     "id": 9028,
+     "minLevel": 54,
+     "maxLevel": 54,
+     "classification": "boss"
+    },
+    {
+     "name": "Bael'Gar",
+     "id": 9016,
+     "minLevel": 54,
+     "maxLevel": 54,
+     "classification": "boss"
+    },
+    {
+     "name": "Fineous Darkvire",
+     "id": 9056,
+     "minLevel": 54,
+     "maxLevel": 54,
+     "classification": "boss"
+    },
+    {
+     "name": "Mistress Nagmara",
+     "id": null,
+     "minLevel": 54,
+     "maxLevel": 54,
+     "classification": "boss"
+    },
+    {
+     "name": "Lord Incendius",
+     "id": 9017,
+     "minLevel": 55,
+     "maxLevel": 55,
+     "classification": "boss"
+    },
+    {
+     "name": "Hurley Blackbreath",
+     "id": 9537,
+     "minLevel": 55,
+     "maxLevel": 55,
+     "classification": "boss",
+     "note": "Forever: faction changed"
+    },
+    {
+     "name": "Phalanx",
+     "id": null,
+     "minLevel": 55,
+     "maxLevel": 55,
+     "classification": "boss"
+    },
+    {
+     "name": "Plugger Spazzring",
+     "id": null,
+     "minLevel": 55,
+     "maxLevel": 55,
+     "classification": "boss"
+    },
+    {
+     "name": "Verek",
+     "id": null,
+     "minLevel": 55,
+     "maxLevel": 55,
+     "classification": "boss",
+     "note": "Forever: type changed"
+    },
+    {
+     "name": "Watchman Doomgrip",
+     "id": null,
+     "minLevel": 55,
+     "maxLevel": 55,
+     "classification": "boss"
+    },
+    {
+     "name": "Anger'rel",
+     "id": 9035,
+     "minLevel": 55,
+     "maxLevel": 55,
+     "classification": "boss"
+    },
+    {
+     "name": "Hate'rel",
+     "id": 9034,
+     "minLevel": 55,
+     "maxLevel": 55,
+     "classification": "boss"
+    },
+    {
+     "name": "Dark Keeper Vorfalk",
+     "id": 9437,
+     "minLevel": 55,
+     "maxLevel": 55,
+     "classification": "boss"
+    },
+    {
+     "name": "Gorosh the Dervish",
+     "id": 9027,
+     "minLevel": 56,
+     "maxLevel": 56,
+     "classification": "boss"
+    },
+    {
+     "name": "Warder Stilgiss",
+     "id": null,
+     "minLevel": 56,
+     "maxLevel": 56,
+     "classification": "boss",
+     "note": "Forever: type changed"
+    },
+    {
+     "name": "Gloom'rel",
+     "id": 9037,
+     "minLevel": 56,
+     "maxLevel": 56,
+     "classification": "boss"
+    },
+    {
+     "name": "Seeth'rel",
+     "id": null,
+     "minLevel": 56,
+     "maxLevel": 56,
+     "classification": "boss"
+    },
+    {
+     "name": "Vile'rel",
+     "id": null,
+     "minLevel": 56,
+     "maxLevel": 56,
+     "classification": "boss"
+    },
+    {
+     "name": "Dope'rel",
+     "id": 9040,
+     "minLevel": 56,
+     "maxLevel": 56,
+     "classification": "boss"
+    },
+    {
+     "name": "Doom'rel",
+     "id": 9039,
+     "minLevel": 57,
+     "maxLevel": 57,
+     "classification": "boss"
+    },
+    {
+     "name": "General Angerforge",
+     "id": 9033,
+     "minLevel": 57,
+     "maxLevel": 57,
+     "classification": "boss"
+    },
+    {
+     "name": "Golem Lord Argelmach",
+     "id": 8983,
+     "minLevel": 57,
+     "maxLevel": 57,
+     "classification": "boss"
+    },
+    {
+     "name": "Magmus",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 57,
+     "classification": "boss"
+    },
+    {
+     "name": "Ambassador Flamelash",
+     "id": 9156,
+     "minLevel": 57,
+     "maxLevel": 57,
+     "classification": "boss"
+    },
+    {
+     "name": "Princess Moira Bronzebeard",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 58,
+     "classification": "boss",
+     "note": "Forever: faction changed"
+    },
+    {
+     "name": "Emperor Dagran Thaurissan",
+     "id": 9019,
+     "minLevel": 59,
+     "maxLevel": 59,
+     "classification": "boss"
+    },
+    {
+     "name": "Theldren",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss",
+     "excludedFromRange": true,
+     "note": "Ring of Law quest event"
+    }
+   ],
+   "trashMin": 48,
+   "trashMax": 57,
+   "bossMin": 51,
+   "bossMax": 59,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=1584",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "130 NPCs. Trash 48-56 (Detention Block/Grim Guzzler side 48-52, lower city 54-56). Bosses 51-59; Ring of Law Theldren-event champions are 60 (excluded from range). Ragged/Rugged Traveler & Delirious Ancient (SoD) and friendlies excluded.",
+   "eliteShareTrashTypes": 0.61,
+   "oldEstimate": {
+    "min": 49,
+    "max": 62
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": -1,
+    "overallMax": -3
+   }
+  },
+  {
+   "key": "BMH",
+   "name": "Blackmaw Hold",
+   "wing": null,
+   "recommendedRange": {
+    "min": 55,
+    "max": 60,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "warcraftTavern": "55-60",
+    "icyVeins": "55-60"
+   },
+   "npcs": [
+    {
+     "name": "(trash, unnamed in sources)",
+     "id": null,
+     "minLevel": 55,
+     "maxLevel": 59,
+     "classification": "elite",
+     "note": "estimated (LBRS analogue)"
+    },
+    {
+     "name": "(bosses)",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 60,
+     "classification": "boss",
+     "note": "estimated"
+    }
+   ],
+   "trashMin": 55,
+   "trashMax": 59,
+   "bossMin": 58,
+   "bossMax": 60,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=16554",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "guide_estimate",
+   "notes": "NEW dungeon (Azshara). Wowhead page has no NPC levels and no level comments. Estimate uses LBRS (same 55-60 band: trash 54-59, bosses 58-60).",
+   "eliteShareTrashTypes": 1.0,
+   "oldEstimate": {
+    "min": 52,
+    "max": 62
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 3,
+    "overallMax": -2
+   }
+  },
+  {
+   "key": "LBRS",
+   "name": "Blackrock Spire",
+   "wing": "Lower Blackrock Spire",
+   "recommendedRange": {
+    "min": 55,
+    "max": 60,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "warcraftTavern": "55-60",
+    "wowheadZoneInfobox": "55-60 (whole spire)"
+   },
+   "npcs": [
+    {
+     "name": "Bloodaxe Worg Pup",
+     "id": null,
+     "minLevel": 52,
+     "maxLevel": 53,
+     "classification": "normal"
+    },
+    {
+     "name": "Scarshield Worg",
+     "id": null,
+     "minLevel": 53,
+     "maxLevel": 54,
+     "classification": "normal"
+    },
+    {
+     "name": "Spirestone Enforcer",
+     "id": 9199,
+     "minLevel": 54,
+     "maxLevel": 55,
+     "classification": "elite"
+    },
+    {
+     "name": "Spirestone Ogre Magus",
+     "id": 9201,
+     "minLevel": 54,
+     "maxLevel": 55,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarshield Acolyte",
+     "id": null,
+     "minLevel": 54,
+     "maxLevel": 55,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarshield Infiltrator",
+     "id": null,
+     "minLevel": 54,
+     "maxLevel": 55,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarshield Legionnaire",
+     "id": null,
+     "minLevel": 54,
+     "maxLevel": 55,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarshield Spellbinder",
+     "id": null,
+     "minLevel": 54,
+     "maxLevel": 55,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarshield Warlock",
+     "id": null,
+     "minLevel": 54,
+     "maxLevel": 55,
+     "classification": "elite"
+    },
+    {
+     "name": "Urok Enforcer",
+     "id": 10601,
+     "minLevel": 54,
+     "maxLevel": 55,
+     "classification": "elite"
+    },
+    {
+     "name": "Urok Ogre Magus",
+     "id": 10602,
+     "minLevel": 54,
+     "maxLevel": 55,
+     "classification": "elite"
+    },
+    {
+     "name": "Burning Felhound",
+     "id": null,
+     "minLevel": 54,
+     "maxLevel": 55,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "summon"
+    },
+    {
+     "name": "Burning Imp",
+     "id": null,
+     "minLevel": 54,
+     "maxLevel": 55,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "summon"
+    },
+    {
+     "name": "Spirestone Mystic",
+     "id": 9198,
+     "minLevel": 55,
+     "maxLevel": 56,
+     "classification": "elite"
+    },
+    {
+     "name": "Spirestone Reaver",
+     "id": 9200,
+     "minLevel": 55,
+     "maxLevel": 56,
+     "classification": "elite"
+    },
+    {
+     "name": "Scarshield Raider",
+     "id": null,
+     "minLevel": 55,
+     "maxLevel": 56,
+     "classification": "elite"
+    },
+    {
+     "name": "Smolderthorn Axe Thrower",
+     "id": null,
+     "minLevel": 55,
+     "maxLevel": 56,
+     "classification": "elite"
+    },
+    {
+     "name": "Smolderthorn Mystic",
+     "id": null,
+     "minLevel": 55,
+     "maxLevel": 56,
+     "classification": "elite"
+    },
+    {
+     "name": "Smolderthorn Shadow Priest",
+     "id": null,
+     "minLevel": 55,
+     "maxLevel": 56,
+     "classification": "elite"
+    },
+    {
+     "name": "Spire Spiderling",
+     "id": null,
+     "minLevel": 55,
+     "maxLevel": 56,
+     "classification": "normal"
+    },
+    {
+     "name": "Smolderthorn Headhunter",
+     "id": null,
+     "minLevel": 56,
+     "maxLevel": 57,
+     "classification": "elite"
+    },
+    {
+     "name": "Smolderthorn Seer",
+     "id": null,
+     "minLevel": 56,
+     "maxLevel": 57,
+     "classification": "elite"
+    },
+    {
+     "name": "Smolderthorn Shadow Hunter",
+     "id": null,
+     "minLevel": 56,
+     "maxLevel": 57,
+     "classification": "elite"
+    },
+    {
+     "name": "Smolderthorn Witch Doctor",
+     "id": null,
+     "minLevel": 56,
+     "maxLevel": 57,
+     "classification": "elite"
+    },
+    {
+     "name": "Firebrand Darkweaver",
+     "id": null,
+     "minLevel": 56,
+     "maxLevel": 57,
+     "classification": "elite"
+    },
+    {
+     "name": "Firebrand Grunt",
+     "id": null,
+     "minLevel": 56,
+     "maxLevel": 57,
+     "classification": "elite"
+    },
+    {
+     "name": "Firebrand Invoker",
+     "id": null,
+     "minLevel": 56,
+     "maxLevel": 57,
+     "classification": "elite"
+    },
+    {
+     "name": "Bloodaxe Worg",
+     "id": null,
+     "minLevel": 56,
+     "maxLevel": 57,
+     "classification": "normal",
+     "note": "Forever: level changed"
+    },
+    {
+     "name": "Spirestone Battle Mage",
+     "id": 9197,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Spirestone Warlord",
+     "id": 9216,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Smolderthorn Berserker",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Firebrand Dreadweaver",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Firebrand Legionnaire",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Firebrand Pyromancer",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Bloodaxe Raider",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Bloodaxe Summoner",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Bloodaxe Warmonger",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Spire Spider",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Spire Scarab",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 58,
+     "classification": "normal"
+    },
+    {
+     "name": "Spire Scorpid",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 58,
+     "classification": "normal"
+    },
+    {
+     "name": "Bloodaxe Evoker",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Bloodaxe Veteran",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Bijou",
+     "id": 10257,
+     "minLevel": 58,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Burning Felguard",
+     "id": 10263,
+     "minLevel": 56,
+     "maxLevel": 57,
+     "classification": "rare"
+    },
+    {
+     "name": "Spirestone Butcher",
+     "id": 9219,
+     "minLevel": 57,
+     "maxLevel": 57,
+     "classification": "rare"
+    },
+    {
+     "name": "Spirestone Battle Lord",
+     "id": 9218,
+     "minLevel": 58,
+     "maxLevel": 58,
+     "classification": "rare"
+    },
+    {
+     "name": "Spirestone Lord Magus",
+     "id": 9217,
+     "minLevel": 58,
+     "maxLevel": 58,
+     "classification": "rare"
+    },
+    {
+     "name": "Bannok Grimaxe",
+     "id": 9596,
+     "minLevel": 59,
+     "maxLevel": 59,
+     "classification": "rare"
+    },
+    {
+     "name": "Ghok Bashguud",
+     "id": 9718,
+     "minLevel": 59,
+     "maxLevel": 59,
+     "classification": "rare"
+    },
+    {
+     "name": "Crystal Fang",
+     "id": 10376,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "rare"
+    },
+    {
+     "name": "Shadow Hunter Vosh'gajin",
+     "id": 9236,
+     "minLevel": 58,
+     "maxLevel": 58,
+     "classification": "boss"
+    },
+    {
+     "name": "Highlord Omokk",
+     "id": 9196,
+     "minLevel": 59,
+     "maxLevel": 59,
+     "classification": "boss"
+    },
+    {
+     "name": "War Master Voone",
+     "id": 9237,
+     "minLevel": 59,
+     "maxLevel": 59,
+     "classification": "boss"
+    },
+    {
+     "name": "Mother Smolderweb",
+     "id": 10596,
+     "minLevel": 59,
+     "maxLevel": 59,
+     "classification": "boss"
+    },
+    {
+     "name": "Quartermaster Zigris",
+     "id": 9736,
+     "minLevel": 59,
+     "maxLevel": 59,
+     "classification": "boss",
+     "note": "Forever: type changed"
+    },
+    {
+     "name": "Halycon",
+     "id": 10220,
+     "minLevel": 59,
+     "maxLevel": 59,
+     "classification": "boss"
+    },
+    {
+     "name": "Urok Doomhowl",
+     "id": 10584,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss"
+    },
+    {
+     "name": "Gizrul the Slavener",
+     "id": 10268,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss"
+    },
+    {
+     "name": "Overlord Wyrmthalak",
+     "id": 9568,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss"
+    }
+   ],
+   "trashMin": 52,
+   "trashMax": 60,
+   "bossMin": 58,
+   "bossMax": 60,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=1583",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "Single Wowhead zone for LBRS+UBRS; wing split by Classic layout. Trash 52-59 (elite 54-59). Excluded: Spirit of Lord Valthalak (63, quest), Vaelastrasz (62, event), Nefarius (event), Syndicate Infiltrator 231050 (SoD), Awbee, Warosh, Pip.",
+   "eliteShareTrashTypes": 0.88,
+   "oldEstimate": {
+    "min": 52,
+    "max": 62
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 0,
+    "overallMax": -2
+   }
+  },
+  {
+   "key": "UBRS",
+   "name": "Blackrock Spire",
+   "wing": "Upper Blackrock Spire",
+   "recommendedRange": {
+    "min": 58,
+    "max": 60,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "warcraftTavern": "59-60",
+    "wowheadZoneInfobox": "55-60 (whole spire)"
+   },
+   "npcs": [
+    {
+     "name": "Rookery Whelp",
+     "id": null,
+     "minLevel": 56,
+     "maxLevel": 57,
+     "classification": "normal"
+    },
+    {
+     "name": "Chromatic Whelp",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "normal"
+    },
+    {
+     "name": "Rage Talon Dragonspawn",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Rage Talon Flamescale",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Rookery Guardian",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Rookery Hatcher",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Blackhand Dragon Handler",
+     "id": 10742,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Blackhand Dreadweaver",
+     "id": 9817,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Blackhand Summoner",
+     "id": null,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Blackhand Veteran",
+     "id": null,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Blackhand Incarcerator",
+     "id": null,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "normal"
+    },
+    {
+     "name": "Chromatic Dragonspawn",
+     "id": null,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Chromatic Elite Guard",
+     "id": null,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Summoned Blackhand Dreadweaver",
+     "id": 10680,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Summoned Blackhand Veteran",
+     "id": 10681,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Blackhand Thug",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Rage Talon Quartermaster",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Blackhand Elite",
+     "id": 10317,
+     "minLevel": 60,
+     "maxLevel": 61,
+     "classification": "elite"
+    },
+    {
+     "name": "Blackhand Assassin",
+     "id": 10318,
+     "minLevel": 60,
+     "maxLevel": 61,
+     "classification": "elite"
+    },
+    {
+     "name": "Blackhand Iron Guard",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 61,
+     "classification": "elite"
+    },
+    {
+     "name": "Rage Talon Dragon Guard",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 61,
+     "classification": "elite"
+    },
+    {
+     "name": "Rage Talon Fire Tongue",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 61,
+     "classification": "elite"
+    },
+    {
+     "name": "Rage Talon Captain",
+     "id": null,
+     "minLevel": 62,
+     "maxLevel": 62,
+     "classification": "elite"
+    },
+    {
+     "name": "Jed Runewatcher",
+     "id": null,
+     "minLevel": 59,
+     "maxLevel": 59,
+     "classification": "rare"
+    },
+    {
+     "name": "Pyroguard Emberseer",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss",
+     "note": "Forever lists '?? Boss'"
+    },
+    {
+     "name": "Solakar Flamewreath",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss"
+    },
+    {
+     "name": "Goraluk Anvilcrack",
+     "id": null,
+     "minLevel": 61,
+     "maxLevel": 61,
+     "classification": "boss"
+    },
+    {
+     "name": "Gyth",
+     "id": null,
+     "minLevel": 62,
+     "maxLevel": 62,
+     "classification": "boss"
+    },
+    {
+     "name": "Warchief Rend Blackhand",
+     "id": 10429,
+     "minLevel": 62,
+     "maxLevel": 62,
+     "classification": "boss",
+     "note": "Forever lists '?? Boss'"
+    },
+    {
+     "name": "The Beast",
+     "id": 10430,
+     "minLevel": 62,
+     "maxLevel": 62,
+     "classification": "boss",
+     "note": "Forever lists '?? Boss'"
+    },
+    {
+     "name": "General Drakkisath",
+     "id": null,
+     "minLevel": 62,
+     "maxLevel": 62,
+     "classification": "boss",
+     "note": "Forever lists '?? Boss'"
+    },
+    {
+     "name": "Mor Grayhoof",
+     "id": 16080,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss",
+     "excludedFromRange": true,
+     "note": "summon event"
+    },
+    {
+     "name": "Lord Valthalak",
+     "id": null,
+     "minLevel": 62,
+     "maxLevel": 62,
+     "classification": "boss",
+     "excludedFromRange": true,
+     "note": "summon event, '??'"
+    }
+   ],
+   "trashMin": 56,
+   "trashMax": 62,
+   "bossMin": 60,
+   "bossMax": 62,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=1583",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "Single Wowhead zone for LBRS+UBRS; wing split by Classic layout. Trash 56-62 (elite 58-62). Several UBRS bosses are flagged 'Boss' (skull, '??') in Forever; numeric levels from Classic. Excluded: Spirit of Lord Valthalak (63, quest), Vaelastrasz (62, event), Nefarius (event), Syndicate Infiltrator 231050 (SoD), Awbee, Warosh, Pip.",
+   "eliteShareTrashTypes": 0.88,
+   "oldEstimate": {
+    "min": 55,
+    "max": 62
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 1,
+    "overallMax": 0
+   }
+  },
+  {
+   "key": "DM_E",
+   "name": "Dire Maul",
+   "wing": "East",
+   "recommendedRange": {
+    "min": 58,
+    "max": 60,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "warcraftTavern": "54-60",
+    "wowheadZoneInfobox": "44-54 (whole complex; looks wrong)"
+   },
+   "npcs": [
+    {
+     "name": "Warpwood Treant",
+     "id": 11462,
+     "minLevel": 54,
+     "maxLevel": 55,
+     "classification": "elite"
+    },
+    {
+     "name": "Whip Lasher",
+     "id": 13022,
+     "minLevel": 54,
+     "maxLevel": 54,
+     "classification": "normal"
+    },
+    {
+     "name": "Phase Lasher",
+     "id": null,
+     "minLevel": 54,
+     "maxLevel": 55,
+     "classification": "elite"
+    },
+    {
+     "name": "Warpwood Tangler",
+     "id": null,
+     "minLevel": 55,
+     "maxLevel": 56,
+     "classification": "elite"
+    },
+    {
+     "name": "Wildspawn Betrayer",
+     "id": 11454,
+     "minLevel": 55,
+     "maxLevel": 56,
+     "classification": "elite"
+    },
+    {
+     "name": "Wildspawn Felsworn",
+     "id": 11455,
+     "minLevel": 55,
+     "maxLevel": 56,
+     "classification": "elite"
+    },
+    {
+     "name": "Wildspawn Satyr",
+     "id": 11451,
+     "minLevel": 55,
+     "maxLevel": 56,
+     "classification": "elite"
+    },
+    {
+     "name": "Warpwood Crusher",
+     "id": null,
+     "minLevel": 56,
+     "maxLevel": 56,
+     "classification": "elite"
+    },
+    {
+     "name": "Wildspawn Shadowstalker",
+     "id": 11456,
+     "minLevel": 56,
+     "maxLevel": 56,
+     "classification": "elite"
+    },
+    {
+     "name": "Wildspawn Imp",
+     "id": 13276,
+     "minLevel": 56,
+     "maxLevel": 56,
+     "classification": "normal"
+    },
+    {
+     "name": "Fel Lash",
+     "id": null,
+     "minLevel": 56,
+     "maxLevel": 56,
+     "classification": "elite"
+    },
+    {
+     "name": "Wildspawn Hellcaller",
+     "id": 11457,
+     "minLevel": 56,
+     "maxLevel": 57,
+     "classification": "elite"
+    },
+    {
+     "name": "Wildspawn Rogue",
+     "id": 11452,
+     "minLevel": 56,
+     "maxLevel": 57,
+     "classification": "elite"
+    },
+    {
+     "name": "Wildspawn Trickster",
+     "id": 11453,
+     "minLevel": 56,
+     "maxLevel": 57,
+     "classification": "elite"
+    },
+    {
+     "name": "Warpwood Guardian",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Warpwood Stomper",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Death Lash",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Carrion Swarmer",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "normal"
+    },
+    {
+     "name": "Ironbark Protector",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Alzzin's Minion",
+     "id": 11460,
+     "minLevel": 56,
+     "maxLevel": 56,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "boss add"
+    },
+    {
+     "name": "Hydroling",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 57,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "boss add"
+    },
+    {
+     "name": "Empyrean",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "elite",
+     "excludedFromRange": true,
+     "note": "Isalien event"
+    },
+    {
+     "name": "Pusillin",
+     "id": 14354,
+     "minLevel": 57,
+     "maxLevel": 57,
+     "classification": "boss"
+    },
+    {
+     "name": "Zevrim Thornhoof",
+     "id": 11490,
+     "minLevel": 57,
+     "maxLevel": 57,
+     "classification": "boss"
+    },
+    {
+     "name": "Hydrospawn",
+     "id": 13280,
+     "minLevel": 57,
+     "maxLevel": 57,
+     "classification": "boss"
+    },
+    {
+     "name": "Lethtendris",
+     "id": 14327,
+     "minLevel": 57,
+     "maxLevel": 57,
+     "classification": "boss"
+    },
+    {
+     "name": "Old Ironbark",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 58,
+     "classification": "boss"
+    },
+    {
+     "name": "Alzzin the Wildshaper",
+     "id": 11492,
+     "minLevel": 58,
+     "maxLevel": 58,
+     "classification": "boss"
+    }
+   ],
+   "trashMin": 54,
+   "trashMax": 59,
+   "bossMin": 57,
+   "bossMax": 58,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=2557",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "Single Wowhead zone; wing split by Classic layout. Trash 54-59.",
+   "eliteShareTrashTypes": 0.84,
+   "oldEstimate": {
+    "min": 55,
+    "max": 62
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": -1,
+    "overallMax": -3
+   }
+  },
+  {
+   "key": "DM_W",
+   "name": "Dire Maul",
+   "wing": "West",
+   "recommendedRange": {
+    "min": 58,
+    "max": 60,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "warcraftTavern": "56-60",
+    "wowheadZoneInfobox": "44-54 (whole complex; looks wrong)"
+   },
+   "npcs": [
+    {
+     "name": "Highborne Summoner",
+     "id": null,
+     "minLevel": 55,
+     "maxLevel": 55,
+     "classification": "elite"
+    },
+    {
+     "name": "Shen'dralar Spirit",
+     "id": null,
+     "minLevel": 56,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Petrified Treant",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Petrified Guardian",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Eldreth Apparition",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Eldreth Spirit",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Skeletal Highborne",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "normal"
+    },
+    {
+     "name": "Mana Remnant",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Eldreth Darter",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Eldreth Phantasm",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Eldreth Seether",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Eldreth Sorcerer",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Eldreth Spectre",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Rotting Highborne",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "normal"
+    },
+    {
+     "name": "Arcane Aberration",
+     "id": 11480,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Arcane Torrent",
+     "id": 14399,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Arcane Feedback",
+     "id": 14400,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "normal"
+    },
+    {
+     "name": "Mana Burst",
+     "id": null,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "normal"
+    },
+    {
+     "name": "Residual Monstrosity",
+     "id": null,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Shen'dralar Zealot",
+     "id": null,
+     "minLevel": 59,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Doomguard Minion",
+     "id": null,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "normal"
+    },
+    {
+     "name": "Netherwalker",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Dread Guard",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Shen'dralar Ancient",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Wandering Eye of Kilrogg",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "Immol'thar add"
+    },
+    {
+     "name": "Eye of Immol'thar",
+     "id": null,
+     "minLevel": 61,
+     "maxLevel": 61,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "Immol'thar add"
+    },
+    {
+     "name": "Xorothian Imp",
+     "id": 14482,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "warlock mount event"
+    },
+    {
+     "name": "Xorothian Dreadsteed",
+     "id": 14502,
+     "minLevel": 62,
+     "maxLevel": 62,
+     "classification": "elite",
+     "excludedFromRange": true,
+     "note": "warlock mount event"
+    },
+    {
+     "name": "Tsu'zee",
+     "id": 11467,
+     "minLevel": 59,
+     "maxLevel": 59,
+     "classification": "rare"
+    },
+    {
+     "name": "Tendris Warpwood",
+     "id": 11489,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss"
+    },
+    {
+     "name": "Illyanna Ravenoak",
+     "id": 11488,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss"
+    },
+    {
+     "name": "Ferra",
+     "id": 14308,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "elite",
+     "excludedFromRange": true,
+     "note": "Illyanna's pet"
+    },
+    {
+     "name": "Magister Kalendris",
+     "id": 11487,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss"
+    },
+    {
+     "name": "Revanchion",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss",
+     "excludedFromRange": true,
+     "note": "event"
+    },
+    {
+     "name": "Immol'thar",
+     "id": 11496,
+     "minLevel": 61,
+     "maxLevel": 61,
+     "classification": "boss"
+    },
+    {
+     "name": "Prince Tortheldrin",
+     "id": 11486,
+     "minLevel": 61,
+     "maxLevel": 61,
+     "classification": "boss"
+    },
+    {
+     "name": "Lord Hel'nurath",
+     "id": 14506,
+     "minLevel": 62,
+     "maxLevel": 62,
+     "classification": "boss",
+     "excludedFromRange": true,
+     "note": "warlock event"
+    }
+   ],
+   "trashMin": 55,
+   "trashMax": 60,
+   "bossMin": 60,
+   "bossMax": 61,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=2557",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "Single Wowhead zone; wing split by Classic layout. Trash 55-60.",
+   "eliteShareTrashTypes": 0.8,
+   "oldEstimate": {
+    "min": 55,
+    "max": 62
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 0,
+    "overallMax": -1
+   }
+  },
+  {
+   "key": "DM_N",
+   "name": "Dire Maul",
+   "wing": "North",
+   "recommendedRange": {
+    "min": 58,
+    "max": 60,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "warcraftTavern": "56-60",
+    "wowheadZoneInfobox": "44-54 (whole complex; looks wrong)"
+   },
+   "npcs": [
+    {
+     "name": "Gordok Brute",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite",
+     "note": "Forever: level changed"
+    },
+    {
+     "name": "Gordok Mage-Lord",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Gordok Mastiff",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 59,
+     "classification": "normal",
+     "note": "Forever: level changed"
+    },
+    {
+     "name": "Gordok Bushwacker",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Gordok Reaver",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 61,
+     "classification": "elite"
+    },
+    {
+     "name": "Gordok Captain",
+     "id": null,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Gordok Warlock",
+     "id": null,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Gordok Spirit",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "elite",
+     "excludedFromRange": true,
+     "note": "summon"
+    },
+    {
+     "name": "Guard Mol'dar",
+     "id": 14326,
+     "minLevel": 59,
+     "maxLevel": 59,
+     "classification": "boss"
+    },
+    {
+     "name": "Stomper Kreeg",
+     "id": 14322,
+     "minLevel": 59,
+     "maxLevel": 59,
+     "classification": "boss"
+    },
+    {
+     "name": "Guard Fengus",
+     "id": 14321,
+     "minLevel": 59,
+     "maxLevel": 59,
+     "classification": "boss",
+     "note": "Forever: level changed"
+    },
+    {
+     "name": "Guard Slip'kik",
+     "id": 14323,
+     "minLevel": 59,
+     "maxLevel": 59,
+     "classification": "boss"
+    },
+    {
+     "name": "Cho'Rush the Observer",
+     "id": 14324,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss"
+    },
+    {
+     "name": "Captain Kromcrush",
+     "id": 14325,
+     "minLevel": 61,
+     "maxLevel": 61,
+     "classification": "boss"
+    },
+    {
+     "name": "King Gordok",
+     "id": 11501,
+     "minLevel": 62,
+     "maxLevel": 62,
+     "classification": "boss"
+    }
+   ],
+   "trashMin": 57,
+   "trashMax": 61,
+   "bossMin": 59,
+   "bossMax": 62,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=2557",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "Single Wowhead zone; wing split by Classic layout. Trash 57-61.",
+   "eliteShareTrashTypes": 0.86,
+   "oldEstimate": {
+    "min": 55,
+    "max": 62
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 2,
+    "overallMax": 0
+   }
+  },
+  {
+   "key": "SCHOLO",
+   "name": "Scholomance",
+   "wing": null,
+   "recommendedRange": {
+    "min": 58,
+    "max": 60,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "wowheadZoneInfobox": "55-60",
+    "warcraftTavern": "58-60"
+   },
+   "npcs": [
+    {
+     "name": "Risen Aberration",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "normal"
+    },
+    {
+     "name": "Scholomance Acolyte",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Scholomance Necrolyte",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Scholomance Neophyte",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Plagued Hatchling",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 59,
+     "classification": "normal"
+    },
+    {
+     "name": "Risen Guard",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Diseased Ghoul",
+     "id": 10495,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Reanimated Corpse",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "normal"
+    },
+    {
+     "name": "Unstable Corpse",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "normal"
+    },
+    {
+     "name": "Risen Bonewarder",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Scholomance Adept",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Scholomance Dark Summoner",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Scholomance Necromancer",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Scholomance Occultist",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Scholomance Student",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Necrofiend",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Risen Protector",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Spectral Projection",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 60,
+     "classification": "normal"
+    },
+    {
+     "name": "Spectral Researcher",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Spectral Tutor",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Spectral Teacher",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 61,
+     "classification": "elite"
+    },
+    {
+     "name": "Risen Construct",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 61,
+     "classification": "elite"
+    },
+    {
+     "name": "Scholomance Handler",
+     "id": null,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Splintered Skeleton",
+     "id": null,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Corrupted Spirit",
+     "id": 14512,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Malicious Spirit",
+     "id": null,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Risen Guardian",
+     "id": null,
+     "minLevel": 59,
+     "maxLevel": 61,
+     "classification": "normal"
+    },
+    {
+     "name": "Risen Warrior",
+     "id": null,
+     "minLevel": 59,
+     "maxLevel": 61,
+     "classification": "elite"
+    },
+    {
+     "name": "Shadowed Spirit",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Banal Spirit",
+     "id": 14514,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "normal"
+    },
+    {
+     "name": "Illusion of Jandice Barov",
+     "id": 11439,
+     "minLevel": 61,
+     "maxLevel": 61,
+     "classification": "elite",
+     "excludedFromRange": true,
+     "note": "boss add"
+    },
+    {
+     "name": "Risen Lackey",
+     "id": null,
+     "minLevel": 1,
+     "maxLevel": 56,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "summon"
+    },
+    {
+     "name": "Marduk Blackpool",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 58,
+     "classification": "boss"
+    },
+    {
+     "name": "Kirtonos the Herald",
+     "id": 10506,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss"
+    },
+    {
+     "name": "Vectus",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss"
+    },
+    {
+     "name": "Instructor Malicia",
+     "id": 10505,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss"
+    },
+    {
+     "name": "Doctor Theolen Krastinov",
+     "id": 11261,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss"
+    },
+    {
+     "name": "Lorekeeper Polkelt",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss"
+    },
+    {
+     "name": "The Ravenian",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss"
+    },
+    {
+     "name": "Lord Alexei Barov",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss"
+    },
+    {
+     "name": "Lady Illucia Barov",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss"
+    },
+    {
+     "name": "Jandice Barov",
+     "id": 10503,
+     "minLevel": 61,
+     "maxLevel": 61,
+     "classification": "boss"
+    },
+    {
+     "name": "Rattlegore",
+     "id": null,
+     "minLevel": 61,
+     "maxLevel": 61,
+     "classification": "boss"
+    },
+    {
+     "name": "Darkmaster Gandling",
+     "id": 1853,
+     "minLevel": 61,
+     "maxLevel": 61,
+     "classification": "boss"
+    },
+    {
+     "name": "Ras Frostwhisper",
+     "id": null,
+     "minLevel": 62,
+     "maxLevel": 62,
+     "classification": "boss"
+    },
+    {
+     "name": "Death Knight Darkreaver",
+     "id": 14516,
+     "minLevel": 62,
+     "maxLevel": 62,
+     "classification": "boss",
+     "excludedFromRange": true,
+     "note": "summon event"
+    },
+    {
+     "name": "Kormok",
+     "id": 16118,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss",
+     "excludedFromRange": true,
+     "note": "summon event"
+    },
+    {
+     "name": "Lord Blackwood",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss",
+     "excludedFromRange": true,
+     "note": "summon event"
+    }
+   ],
+   "trashMin": 57,
+   "trashMax": 61,
+   "bossMin": 58,
+   "bossMax": 62,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=2057",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "Trash 57-61, bosses 58-62. Event summons (Darkreaver + Aspects, Kormok, Blackwood) excluded from ranges.",
+   "eliteShareTrashTypes": 0.77,
+   "oldEstimate": {
+    "min": 55,
+    "max": 62
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 2,
+    "overallMax": 0
+   }
+  },
+  {
+   "key": "STRAT_LIVE",
+   "name": "Stratholme",
+   "wing": "Live (Main Gate)",
+   "recommendedRange": {
+    "min": 58,
+    "max": 60,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "warcraftTavern": "58-60",
+    "wowheadZoneInfobox": "48-58 (whole; looks wrong)"
+   },
+   "npcs": [
+    {
+     "name": "Spectral Citizen",
+     "id": null,
+     "minLevel": 55,
+     "maxLevel": 56,
+     "classification": "elite"
+    },
+    {
+     "name": "Skeletal Guardian",
+     "id": null,
+     "minLevel": 55,
+     "maxLevel": 56,
+     "classification": "normal"
+    },
+    {
+     "name": "Ghostly Citizen",
+     "id": null,
+     "minLevel": 56,
+     "maxLevel": 57,
+     "classification": "elite"
+    },
+    {
+     "name": "Skeletal Berserker",
+     "id": null,
+     "minLevel": 56,
+     "maxLevel": 57,
+     "classification": "normal"
+    },
+    {
+     "name": "Mindless Undead",
+     "id": null,
+     "minLevel": 56,
+     "maxLevel": 57,
+     "classification": "normal"
+    },
+    {
+     "name": "Vengeful Phantom",
+     "id": null,
+     "minLevel": 56,
+     "maxLevel": 57,
+     "classification": "normal"
+    },
+    {
+     "name": "Crimson Conjuror",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Crimson Guardsman",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Crimson Initiate",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Shrieking Banshee",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Rockwing Gargoyle",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Plague Ghoul",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Patchwork Horror",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Undead Postman",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Crimson Defender",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Crimson Priest",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Crimson Sorcerer",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Wailing Banshee",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Rockwing Screecher",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Spiteful Phantom",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "normal"
+    },
+    {
+     "name": "Crimson Monk",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Crimson Battle Mage",
+     "id": null,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Crimson Gallant",
+     "id": null,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Crimson Inquisitor",
+     "id": null,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Crimson Rifleman",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "normal"
+    },
+    {
+     "name": "Wrath Phantom",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 61,
+     "classification": "normal"
+    },
+    {
+     "name": "Summoned Water Elemental",
+     "id": null,
+     "minLevel": 55,
+     "maxLevel": 56,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "summon"
+    },
+    {
+     "name": "Hearthsinger Forresten",
+     "id": 10558,
+     "minLevel": 57,
+     "maxLevel": 57,
+     "classification": "rare"
+    },
+    {
+     "name": "Skul",
+     "id": 10393,
+     "minLevel": 58,
+     "maxLevel": 58,
+     "classification": "rare"
+    },
+    {
+     "name": "Timmy the Cruel",
+     "id": 10808,
+     "minLevel": 58,
+     "maxLevel": 58,
+     "classification": "rare"
+    },
+    {
+     "name": "The Unforgiven",
+     "id": 10516,
+     "minLevel": 57,
+     "maxLevel": 57,
+     "classification": "boss"
+    },
+    {
+     "name": "Stratholme Courier",
+     "id": 11082,
+     "minLevel": 57,
+     "maxLevel": 57,
+     "classification": "elite",
+     "excludedFromRange": true,
+     "note": "postbox event"
+    },
+    {
+     "name": "Postmaster Malown",
+     "id": 11143,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss",
+     "excludedFromRange": true,
+     "note": "postbox event"
+    },
+    {
+     "name": "Balzaphon",
+     "id": 14684,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss",
+     "excludedFromRange": true,
+     "note": "event"
+    },
+    {
+     "name": "Malor the Zealous",
+     "id": 11032,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss"
+    },
+    {
+     "name": "Cannon Master Willey",
+     "id": 10997,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss"
+    },
+    {
+     "name": "Archivist Galford",
+     "id": 10811,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss"
+    },
+    {
+     "name": "Crimson Hammersmith",
+     "id": 11120,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss",
+     "excludedFromRange": true,
+     "note": "event"
+    },
+    {
+     "name": "Ezra Grimm",
+     "id": 11058,
+     "minLevel": 61,
+     "maxLevel": 61,
+     "classification": "boss"
+    },
+    {
+     "name": "Balnazzar",
+     "id": 10813,
+     "minLevel": 62,
+     "maxLevel": 62,
+     "classification": "boss",
+     "note": "Forever lists no level"
+    },
+    {
+     "name": "Grand Crusader Dathrohan",
+     "id": null,
+     "minLevel": 62,
+     "maxLevel": 62,
+     "classification": "boss"
+    }
+   ],
+   "trashMin": 55,
+   "trashMax": 61,
+   "bossMin": 57,
+   "bossMax": 62,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=2017",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "Single Wowhead zone; side split by Classic layout. Trash 55-61. Excluded event '??' NPCs (Jarien, Sothos, Atiesh, Knights) and friendlies.",
+   "eliteShareTrashTypes": 0.76,
+   "oldEstimate": {
+    "min": 55,
+    "max": 62
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 0,
+    "overallMax": 0
+   }
+  },
+  {
+   "key": "STRAT_UD",
+   "name": "Stratholme",
+   "wing": "Undead (Service Gate)",
+   "recommendedRange": {
+    "min": 58,
+    "max": 60,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "warcraftTavern": "58-60",
+    "wowheadZoneInfobox": "48-58 (whole; looks wrong)"
+   },
+   "npcs": [
+    {
+     "name": "Mangled Cadaver",
+     "id": null,
+     "minLevel": 55,
+     "maxLevel": 56,
+     "classification": "elite"
+    },
+    {
+     "name": "Broken Cadaver",
+     "id": null,
+     "minLevel": 55,
+     "maxLevel": 56,
+     "classification": "normal"
+    },
+    {
+     "name": "Eye of Naxxramas",
+     "id": null,
+     "minLevel": 55,
+     "maxLevel": 57,
+     "classification": "normal"
+    },
+    {
+     "name": "Ravaged Cadaver",
+     "id": null,
+     "minLevel": 56,
+     "maxLevel": 57,
+     "classification": "elite"
+    },
+    {
+     "name": "Undead Scarab",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 57,
+     "classification": "normal"
+    },
+    {
+     "name": "Plague Ghoul",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Patchwork Horror",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Rockwing Gargoyle",
+     "id": null,
+     "minLevel": 57,
+     "maxLevel": 58,
+     "classification": "elite"
+    },
+    {
+     "name": "Ghoul Ravener",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Crypt Crawler",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Thuzadin Shadowcaster",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Black Guard Sentry",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Wailing Banshee",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 59,
+     "classification": "elite"
+    },
+    {
+     "name": "Fleshflayer Ghoul",
+     "id": null,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Crypt Beast",
+     "id": null,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Bile Slime",
+     "id": 10697,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "normal"
+    },
+    {
+     "name": "Bile Spewer",
+     "id": 10416,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "elite"
+    },
+    {
+     "name": "Thuzadin Acolyte",
+     "id": null,
+     "minLevel": 59,
+     "maxLevel": 60,
+     "classification": "normal"
+    },
+    {
+     "name": "Venom Belcher",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 61,
+     "classification": "elite"
+    },
+    {
+     "name": "Thuzadin Necromancer",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 61,
+     "classification": "elite"
+    },
+    {
+     "name": "Mindless Skeleton",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "normal",
+     "excludedFromRange": true,
+     "note": "Rivendare add"
+    },
+    {
+     "name": "Stonespine",
+     "id": 10809,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "rare"
+    },
+    {
+     "name": "Magistrate Barthilas",
+     "id": 10435,
+     "minLevel": 58,
+     "maxLevel": 58,
+     "classification": "boss"
+    },
+    {
+     "name": "Baroness Anastari",
+     "id": 10436,
+     "minLevel": 59,
+     "maxLevel": 59,
+     "classification": "boss"
+    },
+    {
+     "name": "Nerub'enkan",
+     "id": 10437,
+     "minLevel": 60,
+     "maxLevel": 60,
+     "classification": "boss"
+    },
+    {
+     "name": "Maleki the Pallid",
+     "id": 10438,
+     "minLevel": 61,
+     "maxLevel": 61,
+     "classification": "boss"
+    },
+    {
+     "name": "Ramstein the Gorger",
+     "id": 10439,
+     "minLevel": 61,
+     "maxLevel": 61,
+     "classification": "boss"
+    },
+    {
+     "name": "Black Guard Swordsmith",
+     "id": 11121,
+     "minLevel": 61,
+     "maxLevel": 62,
+     "classification": "elite",
+     "excludedFromRange": true,
+     "note": "event"
+    },
+    {
+     "name": "Baron Rivendare",
+     "id": 10440,
+     "minLevel": 62,
+     "maxLevel": 62,
+     "classification": "boss"
+    }
+   ],
+   "trashMin": 55,
+   "trashMax": 61,
+   "bossMin": 58,
+   "bossMax": 62,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=2017",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "forever",
+   "notes": "Single Wowhead zone; side split by Classic layout. Trash 55-61. Excluded event '??' NPCs (Jarien, Sothos, Atiesh, Knights) and friendlies.",
+   "eliteShareTrashTypes": 0.76,
+   "oldEstimate": {
+    "min": 55,
+    "max": 62
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 0,
+    "overallMax": 0
+   }
+  },
+  {
+   "key": "SHAPER",
+   "name": "Shaper's Terrace",
+   "wing": null,
+   "recommendedRange": {
+    "min": 58,
+    "max": 60,
+    "source": "Wowhead Forever dungeon overview guide (Blizzard ranges)"
+   },
+   "otherRanges": {
+    "warcraftTavern": "58-60",
+    "icyVeins": "58-60"
+   },
+   "npcs": [
+    {
+     "name": "(trash, unnamed in sources)",
+     "id": null,
+     "minLevel": 58,
+     "maxLevel": 60,
+     "classification": "elite",
+     "note": "estimated"
+    },
+    {
+     "name": "(bosses, unnamed in sources)",
+     "id": null,
+     "minLevel": 60,
+     "maxLevel": 62,
+     "classification": "boss",
+     "note": "estimated"
+    }
+   ],
+   "trashMin": 58,
+   "trashMax": 60,
+   "bossMin": 60,
+   "bossMax": 62,
+   "source_url": [
+    "https://www.wowhead.com/forever/zone=16667",
+    "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details"
+   ],
+   "source_kind": "guide_estimate",
+   "notes": "NEW dungeon (Un'Goro). No published NPC levels. Estimate uses Scholomance/Stratholme analogue (same 58-60 band: trash 57-61, bosses 60-62).",
+   "eliteShareTrashTypes": 1.0,
+   "oldEstimate": {
+    "min": 55,
+    "max": 62
+   },
+   "deltaVsOldEstimate": {
+    "trashMin": 3,
+    "overallMax": 0
+   }
+  }
+ ]
+}
